@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Automata Workers · Verify AI patches in fresh VMs</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#f6f5ff;--muted:#b6b9d2;--accent:#c2b0ff;--line:#30334b;--aqua:#79e4d1}
+body{margin:0;background:#0c0d16;color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{width:min(1440px,94%);margin:0 auto 60px}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:1.35rem 0}
+header .reports{display:flex;flex-wrap:wrap;gap:.5rem 1.7rem}
+header .reports a:first-child{color:var(--aqua)}
+h1{font-size:1.22rem;font-weight:720;letter-spacing:-.05em;margin:0;display:flex;align-items:center;gap:8px}
+img{width:32px;height:32px}
+h1 span{font-weight:520}
+a,button{color:var(--accent);font:inherit}
+a{text-underline-offset:4px}
+a:hover,button:hover{color:white}
+:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
+.watch{display:grid;grid-template-columns:minmax(0,1fr) minmax(252px,23%);gap:clamp(18px,2.5vw,40px);align-items:start}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;box-shadow:0 0 0 1px var(--line);background:black}
+h2{font-size:.76rem;margin:0;color:var(--muted);text-transform:uppercase;letter-spacing:.11em;font-weight:600}
+ol{list-style:none;padding:0;margin:12px 0 0}
+button{display:flex;align-items:baseline;gap:12px;padding:13px 10px;text-align:left;background:transparent;border:0;color:var(--ink);width:100%;cursor:pointer;border-radius:6px}
+button:hover{background:#191a29}
+button[aria-current]{background:#27223e;color:#dacfff}
+time{font:13px/1.4 ui-monospace,monospace;color:var(--muted);display:inline-block;min-width:3.4em}
+button[aria-current] time{color:var(--aqua)}
+footer{border-bottom:1px solid var(--line);color:var(--muted);font-size:.93rem}
+footer div{display:flex;flex-wrap:wrap;gap:18px}
+details{max-width:78ch;margin-top:24px}
+summary{font-weight:650;cursor:pointer}
+li+li{margin-top:3px}
+@media(max-width:990px){.watch{display:block}nav{margin-top:24px}nav ol{display:grid;grid-template-columns:1fr 1fr}header,footer{gap:12px;padding:1rem 0}}
+@media(max-width:620px){nav ol{display:block}main{width:92%}button{padding:9px}header a{font-size:.92rem}}
+[hidden]{display:none!important}
+.lab{margin:2.4rem 0 0;border-top:1px solid var(--line);padding:2rem 0 0;--warm:#ffbd8f}
+.lab h2{color:var(--aqua)}
+.lab h3{font-size:clamp(1.28rem,2vw,1.72rem);line-height:1.21;margin:0;letter-spacing:-.035em}
+.labGrid{display:grid;gap:clamp(1.8rem,5vw,6rem);grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:1rem}
+.labGrid>section{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:1rem;align-content:start}
+.labGrid .links{display:flex;flex-wrap:wrap;gap:.65rem 0;margin-top:1rem}
+.lab p{margin:0;color:var(--muted);max-width:64ch;text-wrap:pretty}
+.lab code{font: .91em/1.4 ui-monospace,monospace;color:var(--ink);overflow-wrap:anywhere}
+.lab a{display:inline-block;margin-right:1.3em;font-size:.96rem;justify-self:start}
+.labGrid .finding{font-size:.95rem}
+.labGrid>section:first-child .finding{margin:1rem 0 0}
+.compare{align-self:start;width:100%;font-variant-numeric:tabular-nums}
+.choices{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:1.35rem}
+.choices button{width:auto;flex:1 1 auto;justify-content:center;align-items:center;text-align:center;padding:10px 8px;font-size:.93rem;font-weight:570;line-height:1.35;border-radius:7px 7px 0 0;color:var(--muted);border-bottom:3px solid transparent;min-height:46px}
+.choices [aria-pressed=true]{border-bottom-color:var(--accent);color:#f0ecff;background:#26213e}
+.outcome{display:flex;align-items:center;gap:1rem;line-height:1.32;color:var(--ink);min-height:3rem}
+.outcome strong{font-size:clamp(1.9rem,3vw,2.6rem);font-weight:640;letter-spacing:-.055em;line-height:1.1;white-space:nowrap}
+.observed{margin:1.3rem 0 .75rem;border-top:1px solid var(--line)}
+.observed li{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:4.85rem;padding:.72rem 0;border-bottom:1px solid var(--line)}
+.observed li+li{margin:0}
+.observed b{font:600 .9rem/1.3 system-ui,sans-serif}
+.observed small{display:block;color:var(--muted);font: .82rem/1.5 ui-monospace,monospace;margin-top:.18rem}
+.pass{color:var(--aqua)}
+.warn{color:var(--warm)}
+.tiles{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;flex:1 1 auto;max-width:60%}
+.tiles i{display:block;background:#191a29;border-radius:4px;box-shadow:inset 0 0 0 1px #3c405f;block-size:1.4rem}
+.tiles i.on{background:var(--accent);box-shadow:none}
+.placement li+li i.on{background:var(--aqua)}
+.reading>p:first-of-type{font-size:.91rem}
+.reading .finding,.reading a{margin-top:1rem}
+.measures .measureTrack{flex:1;margin-inline:clamp(.25rem,2vw,1rem);overflow:hidden;display:grid;grid-template-rows:1.4rem 1.4rem;align-items:center}
+.measures .measureTrack span{background:#27293f;border-radius:2px;overflow:hidden}
+.measures .measureTrack i{background:var(--aqua);height:.65rem;display:block}
+.measures .measureTrack span+span i{background:var(--accent)}
+.measures b{min-width:6.2em;text-align:right;line-height:1.4rem;font-variant-numeric:tabular-nums}
+.measures b span{display:block;color:var(--aqua)}
+.measures b em{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.bestTimes{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;color:var(--aqua);font-size:.94rem}
+.bestTimes strong{display:block;margin-top:.35rem;font-size:clamp(1.68rem,2.6vw,2.35rem)}
+.measures b span+span,.secondStudy{color:var(--accent)}
+.measures li>span:first-child{min-width:4.6rem}
+.labGrid.recovery{margin-top:clamp(2rem,4vw,3.5rem);border-top:1px solid var(--line);padding-top:2rem}
+.lab .repeat{max-width:none;margin:2rem 0 0;padding:1.1rem 0;border-top:1px solid var(--line)}
+@media(max-width:850px){.labGrid{display:block}.labGrid>section{display:block}.labGrid>section+section{margin-top:2.4rem}.lab h3{margin-bottom:.6rem}.lab p{margin-bottom:1rem}.choices{margin-bottom:1rem}}
+@media(max-width:490px){[data-experiment=handoff] .choices{display:grid;grid-template-columns:1fr 1fr}[aria-labelledby=receiptsTitle] .observed li{display:grid;grid-template-columns:1fr auto;align-items:start}[aria-labelledby=receiptsTitle] .observed li>span{display:contents}[aria-labelledby=receiptsTitle] .observed small{grid-area:2/1/3/3;margin-top:0}[aria-labelledby=receiptsTitle] .observed b{grid-area:1/2;white-space:nowrap}.choices{gap:2px}.choices button{font-size:.85rem;padding:8px 4px}.outcome{gap:.75rem;font-size:.9rem}.tiles{gap:3px}.observed small{font-size:.74rem}.observed li{flex-wrap:wrap}.observed b{font-size:.83rem}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1><img src="app/web/logo.svg" alt=""><b>Automata<span> Workers</span></b></h1>
+<div class="reports">
+<a href="docs/patch-review.html">Review a patch <span aria-hidden="true">→</span></a>
+<a href="docs/agent-operations.html">Replay a VM failure <span aria-hidden="true">→</span></a>
+<a href="docs/node-matrix.html">Explore the 64-project run <span aria-hidden="true">→</span></a>
+</div>
+</header>
+<section class="watch" aria-label="Demonstration">
+<video controls playsinline preload="metadata" poster="media/cover.png" src="media/demo.mp4" aria-label="Verify AI patches in fresh Virtax VMs, English narration and open captions">
+<a href="media/demo.mp4">Open the film</a>
+</video>
+<nav aria-label="Video chapters">
+<h2>Chapters</h2>
+<ol><li><button type="button" data-at="0"><time datetime="PT0S">00:00</time>AI patch review</button></li>
+<li><button type="button" data-at="12.5"><time datetime="PT12.5S">00:12</time>One more test</button></li>
+<li><button type="button" data-at="38"><time datetime="PT38S">00:38</time>Inside a Virtax worker</button></li>
+<li><button type="button" data-at="54.5"><time datetime="PT54.5S">00:54</time>Why split the tests?</button></li>
+<li><button type="button" data-at="72.5"><time datetime="PT72.5S">01:12</time>64 GitHub projects</button></li>
+<li><button type="button" data-at="111.5"><time datetime="PT111.5S">01:51</time>Failure recovery</button></li>
+<li><button type="button" data-at="146.5"><time datetime="PT146.5S">02:26</time>What passed</button></li>
+<li><button type="button" data-at="163"><time datetime="PT163S">02:43</time>Try it yourself</button></li></ol>
+</nav>
+</section>
+<footer>
+<span>Virtax Holiday Hackathon · 2 min 56 s · English audio and open captions</span>
+<div><a href="media/demo.mp4">Open MP4</a><a download="demo.vtt" href="data:application/octet-stream;base64,V0VCVlRUCgoxCjAwOjAwOjAwLjAwMCAtLT4gMDA6MDA6MDQuNTAwCkFuIEFJIHBhdGNoIHBhc3NlZCB0d2ljZS4gSXQgc3RpbGwgZHJvcHBlZCBhbiBhcmd1bWVudC4KCjIKMDA6MDA6MDQuNTAwIC0tPiAwMDowMDoxMi41MDAKUXdlbiBmaXhlZCB0aGUgZmFpbGluZyB0ZXN0IGluIG5wbS9hYmJyZXYtanMuCkFsbCBmaXZlIHRlc3RzIHBhc3NlZCBhZ2FpbiBpbiBhIGZyZXNoIFZNLgoKMwowMDowMDoxMi41MDAgLS0+IDAwOjAwOjE5LjAwMApXaGF0IGlmIHRoZSBmaXJzdCBhcmd1bWVudCBpcyBhbiBhcnJheT8gV2UgYWRkZWQKdHdvIGNoZWNrcyB3aXRob3V0IGNoYW5naW5nIHRoZSB1cHN0cmVhbSB0ZXN0cy4KCjQKMDA6MDA6MTkuMDAwIC0tPiAwMDowMDoyNi4wMDAKVGhlIHBhdGNoIGlnbm9yZWQgdGhlIHNlY29uZCBhcmd1bWVudC4gSXQgcGFzc2VkIG9ubHkKc2l4IG9mIHNldmVuIGNoZWNrcywgc28gdGhlIHNlcnZlciBibG9ja2VkIHRoZSBkb3dubG9hZC4KCjUKMDA6MDA6MjYuMDAwIC0tPiAwMDowMDozMS4wMDAKV2F0Y2ggYm90aCBob3N0cyBjb21wYXJlIHRoZQpvcmlnaW5hbCwgdGhlIGRyYWZ0IGFuZCBhIGNvcnJlY3Rpb24uCgo2CjAwOjAwOjMxLjAwMCAtLT4gMDA6MDA6MzguMDAwCk9ubHkgdGhlIGNvcnJlY3Rpb24gcGFzc2VkIGFsbCBzZXZlbiB0ZXN0cyB0d2ljZS4gVGhlCmRvd25sb2FkIG1hdGNoZWQgdGhlIHNlbGVjdGVkIHBhdGNoIGJ5dGUgZm9yIGJ5dGUuCgo3CjAwOjAwOjM4LjAwMCAtLT4gMDA6MDA6NDcuMDAwCkVhY2ggd29ya2VyIGNhcHR1cmVzIGEgcnVubmluZyBOb2RlLmpzIHRlc3QgaGFybmVzcyBhcyBhIFZpcnRheApQb2ludC4gSXQgY2FuIHByZXBhcmUgYSBzZWNvbmQgUG9pbnQgd2l0aCB0aGUgZml4ZWQgdGVzdHMuCgo4CjAwOjAwOjQ3LjAwMCAtLT4gMDA6MDA6NTQuNTAwCkVhY2ggdmVyc2lvbiBnZXRzIGEgcHJpdmF0ZSBkaXNrLiBBIHBhdGNoIG11c3QgcGFzcwphZ2FpbiBpbiBhIGZyZXNoIFZNIGJlZm9yZSB3ZSByZWxlYXNlIGl0IGZvciByZXZpZXcuCgo5CjAwOjAwOjU0LjUwMCAtLT4gMDA6MDE6MDQuMDAwCldoeSBzcGxpdCB0aGUgdGVzdHM/IEluIG91ciBleHBlcmltZW50LCB0d28gTm9kZSBwcm9jZXNzZXMgc2hhcmVkCm9uZSBWTS4gVGhlIHNlY29uZCB0cmllZCB0byBjcmVhdGUgYSBmaWxlIHRoYXQgYWxyZWFkeSBleGlzdGVkLgoKMTAKMDA6MDE6MDQuMDAwIC0tPiAwMDowMToxMi41MDAKV2UgcmFuIHRoZSBzYW1lIGZpbGVzIGluIHNlcGFyYXRlIFZpcnRheCBjbG9uZXMuIEFsbCBmb3VyCmNoZWNrcyBwYXNzZWQsIGFuZCB3ZSBrZXB0IHRoZSBvcmlnaW5hbCBmYWlsdXJlIG9uIHJlY29yZC4KCjExCjAwOjAxOjEyLjUwMCAtLT4gMDA6MDE6MjEuMDAwCk5vdyBmb2xsb3cgNjQgZGlzdGluY3QgR2l0SHViIHByb2plY3RzIHRocm91Z2ggMTYgc2xvdHMgb24KdHdvIGhvc3RzLiBUaGlzIGlzIGEgcmVhbCBydW4gcmVwbGF5ZWQgYXQgbm9ybWFsIHNwZWVkLgoKMTIKMDA6MDE6MjEuMDAwIC0tPiAwMDowMToyOC41MDAKRWFjaCBiYXIgZm9sbG93cyBvbmUgdGFzayBmcm9tIGFzc2lnbm1lbnQgdGhyb3VnaApjbGVhbnVwLiBFbXB0eSBzbG90cyB0YWtlIHRoZSBuZXh0IHByb2plY3QuCgoxMwowMDowMToyOC41MDAgLS0+IDAwOjAxOjM2LjAwMApUd28gcHJvamVjdHMgbWlzc2VkIHRpbWluZyBsaW1pdHMuIEFsbCA2NCB0YXNrClZNcyB3ZXJlIHJlY2xhaW1lZCwgaW5jbHVkaW5nIHRoZSBmYWlsdXJlcy4KCjE0CjAwOjAxOjM2LjAwMCAtLT4gMDA6MDE6NDQuMDAwCkZvciBvbmUtdXNlIHN1aXRlcywgd2Ugc2tpcHBlZCB0aGUgZXh0cmEgcHJvamVjdApzbmFwc2hvdC4gTWVkaWFuIHRpbWUgZmVsbCAyOC40JSBhY3Jvc3Mgc2l4IHBhaXJlZCB0cmlhbHMuCgoxNQowMDowMTo0NC4wMDAgLS0+IDAwOjAxOjUxLjUwMApPbmUgZmFpbHVyZSBwZXJzaXN0ZWQgaW4gdGhyZWUgcXVpZXQgcmVydW5zLiBBIENvZGV4CmVkaXQgcGFzc2VkIHRoZSBvcmlnaW5hbCBjaGVja3MgYW5kIGFuIGV4dGVuZGVkIHN1aXRlLgoKMTYKMDA6MDE6NTEuNTAwIC0tPiAwMDowMTo1OS41MDAKUG9zdGdyZVNRTCBrZWVwcyB0aGUgam9iLiBSZWRpcyBxdWV1ZXMgaXRzIElELiBBIGxhdGUKcmVzcG9uc2UgZnJvbSBhbiBleHBpcmVkIGxlYXNlIGNhbm5vdCBvdmVyd3JpdGUgYSByZXRyeS4KCjE3CjAwOjAxOjU5LjUwMCAtLT4gMDA6MDI6MDUuNTAwCkluIGEgc2VwYXJhdGUgcnVuLCB3ZSBzdG9wcGVkIGEgVk0gb24gaG9zdAoyIGFmdGVyIHRoZSBmaXJzdCBmaWxlIG9mIGEgZml2ZS1maWxlIGJhdGNoLgoKMTgKMDA6MDI6MDUuNTAwIC0tPiAwMDowMjoxMi41MDAKSG9zdCAxIHJlc3RhcnRlZCB0aGF0IGJhdGNoLiBUaGUgb3RoZXIgZWxldmVuCnJhbiBvbmNlLiBDbGVhbnVwIGNvdmVyZWQgYWxsIHRoaXJ0ZWVuIGF0dGVtcHRzLgoKMTkKMDA6MDI6MTIuNTAwIC0tPiAwMDowMjoxOS4wMDAKSW4gYSBzZXBhcmF0ZSBsYWIsIHRoZSBjb250cm9sbGVyIGFjY2VwdGVkIGEgam9iLgpXZSBkcm9wcGVkIHRoZSByZXBseSBhbmQgc3RvcHBlZCB0aGUgY29udHJvbGxlci4KCjIwCjAwOjAyOjE5LjAwMCAtLT4gMDA6MDI6MjYuNTAwCkhvc3QgMiB0b29rIG92ZXIuIFJldHJ5aW5nIHdpdGggdGhlIHNhbWUga2V5IHJldHVybmVkCnRoZSBvcmlnaW5hbCBqb2IsIHdpdGhvdXQgY3JlYXRpbmcgYSBkdXBsaWNhdGUuCgoyMQowMDowMjoyNi41MDAgLS0+IDAwOjAyOjM0LjUwMApBZnRlciBmb3VyIGd1aWRlZCByb3VuZHMsIHRoZSA3QiBtb2RlbCBwYXNzZWQgZWlnaHQgb2YKdGVuIHN1aXRlcy4gT25lIG9mIHRob3NlIHBhdGNoZXMgZmFpbGVkIG91ciBleHRyYSBjaGVjay4KCjIyCjAwOjAyOjM0LjUwMCAtLT4gMDA6MDI6NDMuMDAwCkluIGEgc2VwYXJhdGUgY2hlY2ssIGFsbCAxNSBoaXN0b3JpY2FsIGZpeGVzIHBhc3NlZApyZXBsYXkuIEV2ZXJ5IGV4cG9ydGVkIGVkaXQgbWF0Y2hlZCB0aGUgdXBzdHJlYW0gZmlsZXMuCgoyMwowMDowMjo0My4wMDAgLS0+IDAwOjAyOjUwLjUwMApUcnkgYSByZWFsIHJldmlldyBvbiBhIHNpbmdsZSBWaXJ0YXggaG9zdC4gVGhpcwpwYXRoIG5lZWRzIG5vIGNvbnRyb2xsZXIsIGRhdGFiYXNlIG9yIG1vZGVsLgoKMjQKMDA6MDI6NTAuNTAwIC0tPiAwMDowMjo1Ni4wMDAKT3BlbiB0aGUgQXV0b21hdGEgV29ya2VycyByZXBvcnQgdG8gaW5zcGVjdApldmVyeSBwcm9qZWN0LCBpbmNsdWRpbmcgdGhlIGZhaWx1cmVzLgo=">Captions</a><a href="docs/admission.html">Worker replay</a><a href="docs/starts.html">Starting limits</a><a href="EVIDENCE.md">Evidence</a></div>
+</footer>
+<details>
+<summary>Read the transcript</summary>
+<ol><li><button type="button" data-at="0"><time datetime="PT0S">00:00</time>An AI patch passed twice. It still dropped an argument.</button></li>
+<li><button type="button" data-at="4.5"><time datetime="PT4.5S">00:04</time>Qwen fixed the failing test in npm/abbrev-js. All five tests passed again in a fresh VM.</button></li>
+<li><button type="button" data-at="12.5"><time datetime="PT12.5S">00:12</time>What if the first argument is an array? We added two checks without changing the upstream tests.</button></li>
+<li><button type="button" data-at="19"><time datetime="PT19S">00:19</time>The patch ignored the second argument. It passed only six of seven checks, so the server blocked the download.</button></li>
+<li><button type="button" data-at="26"><time datetime="PT26S">00:26</time>Watch both hosts compare the original, the draft and a correction.</button></li>
+<li><button type="button" data-at="31"><time datetime="PT31S">00:31</time>Only the correction passed all seven tests twice. The download matched the selected patch byte for byte.</button></li>
+<li><button type="button" data-at="38"><time datetime="PT38S">00:38</time>Each worker captures a running Node.js test harness as a Virtax Point. It can prepare a second Point with the fixed tests.</button></li>
+<li><button type="button" data-at="47"><time datetime="PT47S">00:47</time>Each version gets a private disk. A patch must pass again in a fresh VM before we release it for review.</button></li>
+<li><button type="button" data-at="54.5"><time datetime="PT54.5S">00:54</time>Why split the tests? In our experiment, two Node processes shared one VM. The second tried to create a file that already existed.</button></li>
+<li><button type="button" data-at="64"><time datetime="PT64S">01:04</time>We ran the same files in separate Virtax clones. All four checks passed, and we kept the original failure on record.</button></li>
+<li><button type="button" data-at="72.5"><time datetime="PT72.5S">01:12</time>Now follow 64 distinct GitHub projects through 16 slots on two hosts. This is a real run replayed at normal speed.</button></li>
+<li><button type="button" data-at="81"><time datetime="PT81S">01:21</time>Each bar follows one task from assignment through cleanup. Empty slots take the next project.</button></li>
+<li><button type="button" data-at="88.5"><time datetime="PT88.5S">01:28</time>Two projects missed timing limits. All 64 task VMs were reclaimed, including the failures.</button></li>
+<li><button type="button" data-at="96"><time datetime="PT96S">01:36</time>For one-use suites, we skipped the extra project snapshot. Median time fell 28.4% across six paired trials.</button></li>
+<li><button type="button" data-at="104"><time datetime="PT104S">01:44</time>One failure persisted in three quiet reruns. A Codex edit passed the original checks and an extended suite.</button></li>
+<li><button type="button" data-at="111.5"><time datetime="PT111.5S">01:51</time>PostgreSQL keeps the job. Redis queues its ID. A late response from an expired lease cannot overwrite a retry.</button></li>
+<li><button type="button" data-at="119.5"><time datetime="PT119.5S">01:59</time>In a separate run, we stopped a VM on host 2 after the first file of a five-file batch.</button></li>
+<li><button type="button" data-at="125.5"><time datetime="PT125.5S">02:05</time>Host 1 restarted that batch. The other eleven ran once. Cleanup covered all thirteen attempts.</button></li>
+<li><button type="button" data-at="132.5"><time datetime="PT132.5S">02:12</time>In a separate lab, the controller accepted a job. We dropped the reply and stopped the controller.</button></li>
+<li><button type="button" data-at="139"><time datetime="PT139S">02:19</time>Host 2 took over. Retrying with the same key returned the original job, without creating a duplicate.</button></li>
+<li><button type="button" data-at="146.5"><time datetime="PT146.5S">02:26</time>After four guided rounds, the 7B model passed eight of ten suites. One of those patches failed our extra check.</button></li>
+<li><button type="button" data-at="154.5"><time datetime="PT154.5S">02:34</time>In a separate check, all 15 historical fixes passed replay. Every exported edit matched the upstream files.</button></li>
+<li><button type="button" data-at="163"><time datetime="PT163S">02:43</time>Try a real review on a single Virtax host. This path needs no controller, database or model.</button></li>
+<li><button type="button" data-at="170.5"><time datetime="PT170.5S">02:50</time>Open the Automata Workers report to inspect every project, including the failures.</button></li></ol>
+</details>
+<section class="lab" aria-labelledby="labTitle">
+  <h2 id="labTitle">Explore the recorded runs</h2>
+  <div class="labGrid"><section aria-labelledby="scratchTitle">
+    <h3 id="scratchTitle">Does a new process get a clean disk?</h3>
+    <p>Each process checks a read-only npm helper and tries to create the same temporary file. Compare two runs with identical inputs.</p>
+    <div><div class="compare" data-experiment="scratch"><div class="choices" role="group" aria-label="Isolation boundary"><button type="button" aria-pressed="true" aria-controls="scratch-shared">One shared VM</button><button type="button" aria-pressed="false" aria-controls="scratch-separate">Separate VMs</button></div><div aria-live="polite" aria-atomic="true"><div class="reading" id="scratch-shared"><div class="outcome"><strong class="warn">3/4</strong><span>The first file was still there.</span></div>
+      <ol class="observed"><li>
+      <span>First process<small>VM 7b7fb0f · disk 2279488</small></span>
+      <b class="pass">File created</b>
+      </li><li>
+      <span>Second process<small>VM 7b7fb0f · disk 2279488</small></span>
+      <b class="warn">EEXIST</b>
+      </li></ol>
+      <p>1 VM reclaimed · No patch from either control</p></div><div class="reading" id="scratch-separate" hidden><div class="outcome"><strong class="pass">4/4</strong><span>Each clone had a clean path.</span></div>
+      <ol class="observed"><li>
+      <span>First process<small>VM 4bbe4dd · disk 2424413</small></span>
+      <b class="pass">File created</b>
+      </li><li>
+      <span>Second process<small>VM 5fa74ca · disk 9c0cf55</small></span>
+      <b class="pass">File created</b>
+      </li></ol>
+      <p>2 VMs reclaimed · No patch from either control</p></div></div></div>
+    <p class="finding">The labels are short hashes. We added the same two checks to 73 Pino tests. In three reviews, the original passed 74/75. The fix and replay each passed 75/75.</p>
+    <div class="links"><a download="scratch.test.mjs" href="data:application/octet-stream;base64,Ly8gQ29udHJvbGxlZCByZXZpZXdlciBwcm9iZS4gRWFjaCBmaWxlIHJ1bnMgaW4gaXRzIG93biBOb2RlIHByb2Nlc3MuCi8vIFRoZSBtYXJrZXIgbGl2ZXMgb25seSBpbnNpZGUgdGhlIGd1ZXN0IGFuZCBpcyBuZXZlciBhZGRlZCB0byBhIFBvaW50LgppbXBvcnQgdGVzdCBmcm9tICJub2RlOnRlc3QiOwppbXBvcnQgYXNzZXJ0IGZyb20gIm5vZGU6YXNzZXJ0L3N0cmljdCI7CmltcG9ydCB7IHdyaXRlRmlsZVN5bmMsIHN0YXRTeW5jIH0gZnJvbSAibm9kZTpmcyI7CmltcG9ydCB7IGNyZWF0ZVJlcXVpcmUgfSBmcm9tICJub2RlOm1vZHVsZSI7CgpmdW5jdGlvbiBndWVzdCgpIHsKICBhc3NlcnQuZXF1YWwocHJvY2Vzcy5jd2QoKSwgIi93b3JrIik7CiAgYXNzZXJ0LmVxdWFsKHByb2Nlc3MuZ2V0dWlkKCksIDY1NTM0KTsKfQoKdGVzdCgidGhlIHBpbm5lZCB0ZXN0IGhlbHBlciBpcyByZWFkLW9ubHkiLCAoKSA9PiB7CiAgZ3Vlc3QoKTsKICBjb25zdCBlbnRyeSA9IGNyZWF0ZVJlcXVpcmUoaW1wb3J0Lm1ldGEudXJsKS5yZXNvbHZlKCJAbWF0dGVvLmNvbGxpbmEvdHNwbCIpOwogIGFzc2VydC5lcXVhbChzdGF0U3luYyhlbnRyeSkubW9kZSAmIDBvNzc3LCAwbzQ0NCk7Cn0pOwoKdGVzdCgidGhlIHNoYXJlZCB0ZW1wb3JhcnkgbmFtZSBzdGFydHMgdW51c2VkIiwgKCkgPT4gewogIGd1ZXN0KCk7CiAgd3JpdGVGaWxlU3luYygiL3RtcC9hdy1yZXZpZXctc2NyYXRjaCIsICJjcmVhdGVkIGJ5IGEgdGVzdFxuIiwgewogICAgZmxhZzogInd4IiwKICAgIG1vZGU6IDBvNjAwLAogIH0pOwp9KTsK">Get the test</a><a href="results/node-boundary.json">Inspect 12 task VMs</a></div></div>
+    </section><section aria-labelledby="placementTitle">
+    <h3 id="placementTitle">Where did the six projects run?</h3>
+    <p>Compare slots per host before and after balancing. Each filled square is one project VM. All 185 checks passed in each run. Times exclude downloads.</p>
+    <div class="compare" data-experiment="placement"><div class="choices" role="group" aria-label="Worker capacity and allocation"><button type="button" aria-pressed="false" aria-controls="placement-dependencies">8 slots</button><button type="button" aria-pressed="false" aria-controls="placement-capacity">3 slots</button><button type="button" aria-pressed="true" aria-controls="placement-balanced">8 balanced</button></div><div aria-live="polite" aria-atomic="true"><div class="reading" id="placement-dependencies" hidden><div class="outcome"><strong>3.697 s</strong><span>Median for six projects</span></div>
+      <ol class="observed placement"><li><span>Host 1</span><span class="tiles" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span><b>6 VMs</b></li><li><span>Host 2</span><span class="tiles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><b>0 VMs</b></li></ol>
+      <p>One VM per file · 3.545 s median · 4.067 s slowest</p>
+      <p class="finding">The first worker could claim all six jobs. The other host stayed idle for these project runs.</p><a href="results/node-dependencies.json">Inspect all 12 runs</a></div><div class="reading" id="placement-capacity" hidden><div class="outcome"><strong>2.628 s</strong><span>Median for six projects</span></div>
+      <ol class="observed placement"><li><span>Host 1</span><span class="tiles" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><b>3 VMs</b></li><li><span>Host 2</span><span class="tiles" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><b>3 VMs</b></li></ol>
+      <p>One VM per file · 4.401 s median · 4.576 s slowest</p>
+      <p class="finding">Both workers filled three slots. The 12 file VMs had to run in waves.</p><a href="results/node-capacity.json">Inspect all 12 runs</a></div><div class="reading" id="placement-balanced"><div class="outcome"><strong>2.559 s</strong><span>Median for six projects</span></div>
+      <ol class="observed placement"><li><span>Host 1</span><span class="tiles" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><b>3 VMs</b></li><li><span>Host 2</span><span class="tiles" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span><b>3 VMs</b></li></ol>
+      <p>One VM per file · 3.524 s median · 6.792 s slowest</p>
+      <p class="finding">Each worker received three projects in all six runs. Each host could still accept up to eight tasks.</p><a href="results/node-balanced.json">Inspect all 12 runs</a></div></div></div>
+    </section></div>
+  <div class="labGrid recovery"><section aria-labelledby="pressureTitle">
+    <h3 id="pressureTitle">Do more slots save time?</h3>
+    <p>We ran 64 projects six times per limit with 256 MiB per slot. Compare the lowest medians across two studies. Each row shows the first study above the repeat.</p>
+    <div><div class="compare" data-experiment="pressure"><div class="choices" role="group" aria-label="Compare fleet limits"><button type="button" aria-pressed="true" aria-controls="pressure-elapsed">Wall time</button><button type="button" aria-pressed="false" aria-controls="pressure-occupied">Slot time</button><button type="button" aria-pressed="false" aria-controls="pressure-boot">VM start</button></div><div aria-live="polite" aria-atomic="true"><div class="reading" id="pressure-elapsed"><div class="outcome bestTimes">
+        <span>First · 12 slots<strong>22.937 s</strong></span>
+        <span class="secondStudy">Repeat · 12 slots<strong>21.837 s</strong></span>
+      </div>
+      <ol class="observed measures"><li><span>8 slots<small>2 GiB</small></span>
+      <span class="measureTrack" aria-hidden="true"><span><i style="width:98.0%"></i></span><span><i style="width:91.8%"></i></span></span>
+      <b><span><em>First study </em>23.378 s</span><span><em>Repeat </em>21.915 s</span></b></li><li><span>12 slots<small>3 GiB</small></span>
+      <span class="measureTrack" aria-hidden="true"><span><i style="width:96.1%"></i></span><span><i style="width:91.5%"></i></span></span>
+      <b><span><em>First study </em>22.937 s</span><span><em>Repeat </em>21.837 s</span></b></li><li><span>16 slots<small>4 GiB</small></span>
+      <span class="measureTrack" aria-hidden="true"><span><i style="width:97.5%"></i></span><span><i style="width:100.0%"></i></span></span>
+      <b><span><em>First study </em>23.256 s</span><span><em>Repeat </em>23.860 s</span></b></li></ol>
+      <p>Time from the first submission through the final result and cleanup. All 36 runs reused the same downloaded files.</p></div><div class="reading" id="pressure-occupied" hidden><div class="outcome bestTimes">
+        <span>First · 8 slots<strong>168.6 s</strong></span>
+        <span class="secondStudy">Repeat · 8 slots<strong>165.9 s</strong></span>
+      </div>
+      <ol class="observed measures"><li><span>8 slots<small>2 GiB</small></span>
+      <span class="measureTrack" aria-hidden="true"><span><i style="width:51.8%"></i></span><span><i style="width:51.0%"></i></span></span>
+      <b><span><em>First study </em>168.6 s</span><span><em>Repeat </em>165.9 s</span></b></li><li><span>12 slots<small>3 GiB</small></span>
+      <span class="measureTrack" aria-hidden="true"><span><i style="width:74.8%"></i></span><span><i style="width:74.2%"></i></span></span>
+      <b><span><em>First study </em>243.6 s</span><span><em>Repeat </em>241.6 s</span></b></li><li><span>16 slots<small>4 GiB</small></span>
+      <span class="measureTrack" aria-hidden="true"><span><i style="width:99.2%"></i></span><span><i style="width:100.0%"></i></span></span>
+      <b><span><em>First study </em>322.9 s</span><span><em>Repeat </em>325.5 s</span></b></li></ol>
+      <p>We added the time each task held a slot. Concurrent tasks add to the total. This measures slot reservations. CPU use and cloud charges were not measured.</p></div><div class="reading" id="pressure-boot" hidden><div class="outcome bestTimes">
+        <span>First · 8 slots<strong>240.8 ms</strong></span>
+        <span class="secondStudy">Repeat · 8 slots<strong>234.8 ms</strong></span>
+      </div>
+      <ol class="observed measures"><li><span>8 slots<small>2 GiB</small></span>
+      <span class="measureTrack" aria-hidden="true"><span><i style="width:44.5%"></i></span><span><i style="width:43.4%"></i></span></span>
+      <b><span><em>First study </em>240.8 ms</span><span><em>Repeat </em>234.8 ms</span></b></li><li><span>12 slots<small>3 GiB</small></span>
+      <span class="measureTrack" aria-hidden="true"><span><i style="width:72.5%"></i></span><span><i style="width:70.8%"></i></span></span>
+      <b><span><em>First study </em>391.8 ms</span><span><em>Repeat </em>382.5 ms</span></b></li><li><span>16 slots<small>4 GiB</small></span>
+      <span class="measureTrack" aria-hidden="true"><span><i style="width:95.0%"></i></span><span><i style="width:100.0%"></i></span></span>
+      <b><span><em>First study </em>513.5 ms</span><span><em>Repeat </em>540.5 ms</span></b></li></ol>
+      <p>Each run has 64 VM start times. We took their median, then the median of six runs. Runtime Points were already available.</p></div></div></div>
+    <div class="links"><a href="results/node-pressure.json">First study · 1,152 VMs</a><a href="results/node-pressure-repeat.json">Repeat · 1,152 VMs</a></div></div>
+    </section><section aria-labelledby="recheckTitle">
+    <h3 id="recheckTitle">Which failures came back?</h3>
+    <p>Run 15 of the first study had three failures, including an unexpected Promise result. We repeated each suite in three pairs on an otherwise idle fleet.</p>
+    <div><div class="compare" data-experiment="recheck"><div class="choices" role="group" aria-label="Compare repeat outcomes"><button type="button" aria-pressed="true" aria-controls="recheck-p-some">p-some</button><button type="button" aria-pressed="false" aria-controls="recheck-decamelize">decamelize</button><button type="button" aria-pressed="false" aria-controls="recheck-trim-lines">trim-lines</button></div><div aria-live="polite" aria-atomic="true"><div class="reading" id="recheck-p-some"><div class="outcome"><strong>100/101</strong><span>Original · host 1</span></div>
+      <ol class="observed"><li><span>Host 1<small>3 matched runs</small></span><b class="pass">101/101 · 101/101 · 101/101</b></li><li><span>Host 2<small>3 matched runs</small></span><b class="pass">101/101 · 101/101 · 101/101</b></li>
+      <li><span>Runs with no failures<small>Both hosts combined</small></span><b>6 of 6 runs</b></li></ol>
+      <p>The paired leases overlapped for at least 4.254 s. The original result stays on record.</p></div><div class="reading" id="recheck-decamelize" hidden><div class="outcome"><strong>31/32</strong><span>Original · host 2</span></div>
+      <ol class="observed"><li><span>Host 1<small>3 matched runs</small></span><b class="pass">32/32 · 32/32 · 32/32</b></li><li><span>Host 2<small>3 matched runs</small></span><b class="pass">32/32 · 32/32 · 32/32</b></li>
+      <li><span>Runs with no failures<small>Both hosts combined</small></span><b>6 of 6 runs</b></li></ol>
+      <p>The paired leases overlapped for at least 3.719 s. The original result stays on record.</p></div><div class="reading" id="recheck-trim-lines" hidden><div class="outcome"><strong>1/2</strong><span>Original · host 2</span></div>
+      <ol class="observed"><li><span>Host 1<small>3 matched runs</small></span><b class="warn">1/2 · 1/2 · 1/2</b></li><li><span>Host 2<small>3 matched runs</small></span><b class="warn">1/2 · 1/2 · 1/2</b></li>
+      <li><span>Runs with no failures<small>Both hosts combined</small></span><b>0 of 6 runs</b></li></ol>
+      <p>The paired leases overlapped for at least 1.441 s. The original result stays on record.</p></div></div></div><div class="links"><a href="results/node-paired.json">Inspect the paired checks</a></div></div>
+    </section></div>
+  <div class="labGrid recovery">
+    <section aria-labelledby="leaderTitle">
+    <h3 id="leaderTitle">When does the writer stop?</h3>
+    <p>We switched between temporary controllers on two hosts. One worker ran on host 2. An operator laptop relayed traffic and cast the third vote.</p>
+    <div><div class="compare" data-experiment="handoff"><div class="choices" role="group" aria-label="Controller failure"><button type="button" aria-pressed="true" aria-controls="handoff-stop">Stopped</button><button type="button" aria-pressed="false" aria-controls="handoff-split">Links cut</button><button type="button" aria-pressed="false" aria-controls="handoff-expiry">Expired</button><button type="button" aria-pressed="false" aria-controls="handoff-renew">Lost replies</button></div><div aria-live="polite" aria-atomic="true"><div class="reading" id="handoff-stop"><div class="outcome"><strong>14.141 s</strong><span>Controller 2 ready</span></div>
+      <ol class="observed">
+        <li><span>Worker reconnected<small>From fault on controller 1</small></span><b>17.398 s</b></li>
+        <li><span>Former endpoint<small>After the election</small></span><b class="warn">HTTP 503</b></li>
+      </ol>
+      <p>Before the stop, 2 batches were running, 11 were waiting and 2 had finished.</p></div><div class="reading" id="handoff-split" hidden><div class="outcome"><strong>13.310 s</strong><span>Controller 1 ready</span></div>
+      <ol class="observed">
+        <li><span>Worker reconnected<small>From fault on controller 2</small></span><b>14.819 s</b></li>
+        <li><span>Former endpoint<small>After the election</small></span><b class="warn">HTTP 503</b></li>
+      </ol>
+      <p>We disconnected only the test voting and replication links on host 2. The worker kept a separate route.</p></div><div class="reading" id="handoff-expiry" hidden><div class="outcome"><strong class="warn">5 → 6</strong><span>Controller 2 needed a new term</span></div>
+    <ol class="observed">
+      <li><span>Missed renewals<small>Before the lease expired</small></span><b class="warn">2 in a row</b></li>
+      <li><span>No confirmed writer<small>Sampled during catch-up</small></span><b>14 of 50</b></li>
+    </ol>
+    <p>An earlier mixed-workload drill failed the continuity check. Controller 2 stopped serving, then won a new term. The samples cannot tell us the exact downtime.</p>
+    <a href="results/controller-failover-observed.json">Inspect this failed check</a></div><div class="reading" id="handoff-renew" hidden><div class="outcome"><strong class="pass">2.646 s</strong><span>Until a fresh majority renewed the lease</span></div>
+    <ol class="observed">
+      <li><span>Replies discarded<small>During 2 renewal rounds</small></span><b>4 replies</b></li>
+      <li><span>Controller 2<small>After the new vote</small></span><b class="pass">Term 2 held</b></li>
+    </ol>
+    <p>In a separate Node.js drill we overlapped two renewal attempts. The original lease stayed valid. A later network split still stopped the old writer.</p>
+    <a href="results/node-handoff-reuse.json">Inspect the missed replies</a></div></div></div>
+    <div class="links"><a href="SETUP.md#5-optional-controller-handoff-drill">Run the Node.js drill</a><a href="EVIDENCE.md#what-a-handoff-does-not-prove">Read the limits</a></div></div>
+    </section>
+    <section aria-labelledby="receiptsTitle">
+    <h3 id="receiptsTitle">Did the decisions survive?</h3>
+    <p>Across five Node.js drills, both approved patches and notes stayed byte-identical. The rejected draft stayed blocked after every switch.</p>
+    <div>
+      <div class="outcome"><strong class="pass">3/3</strong><span>Reviews preserved</span></div>
+      <ol class="observed"><li><span>Fastify · initial review<small>20 batches · 24 → 24 → 25 → 25 of 25</small></span><b class="pass">HTTP 200</b></li><li><span>npm · AI draft<small>2 batches · 4 → 6 of 7</small></span><b class="warn">HTTP 409</b></li><li><span>npm · correction<small>4 batches · 4 → 6 → 7 → 7 of 7</small></span><b class="pass">HTTP 200</b></li></ol>
+      <p>130 task VMs reclaimed in 5 drills. The default service still has one controller.</p>
+      <div class="links"><a download="fix.patch" href="data:application/octet-stream;base64,ZGlmZiAtLWdpdCBhL2xpYi9pbmRleC5qcyBiL2xpYi9pbmRleC5qcwotLS0gYS9saWIvaW5kZXguanMKKysrIGIvbGliL2luZGV4LmpzCkBAIC0xLDcgKzEsNyBAQAogbW9kdWxlLmV4cG9ydHMgPSBhYmJyZXYKIAogZnVuY3Rpb24gYWJicmV2ICguLi5hcmdzKSB7Ci0gIGxldCBsaXN0ID0gYXJncy5sZW5ndGggPT09IDEgfHwgQXJyYXkuaXNBcnJheShhcmdzWzBdKSA/IGFyZ3NbMF0gOiBhcmdzCisgIGxldCBsaXN0ID0gYXJncy5sZW5ndGggPT09IDEgJiYgQXJyYXkuaXNBcnJheShhcmdzWzBdKSA/IFsuLi5hcmdzWzBdXSA6IGFyZ3MKIAogICBmb3IgKGxldCBpID0gMCwgbCA9IGxpc3QubGVuZ3RoOyBpIDwgbDsgaSsrKSB7CiAgICAgbGlzdFtpXSA9IHR5cGVvZiBsaXN0W2ldID09PSAnc3RyaW5nJyA/IGxpc3RbaV0gOiBTdHJpbmcobGlzdFtpXSkK">Get the correction</a><a download="node-review.md" href="data:application/octet-stream;base64,IyMgQXV0b21hdGEgV29ya2VycyDCtyBOb2RlLmpzIHBhdGNoIHJldmlldwoKYG5wbS9hYmJyZXYtanNgIMK3IDcgY2hlY2tzIHBhc3NlZCBvbiB0aGUgc2VsZWN0ZWQgcGF0Y2ggYW5kIG9uIGEgZnJlc2ggVmlydGF4IHJlcGxheS4KCnwgU3RhZ2UgfCBDaGVja3MgcGFzc2VkIHwgVGFzayBWTXMgfAp8LS0tfC0tLTp8LS0tOnwKfCBPcmlnaW5hbCB8IDQvNyB8IDEgfAp8IFNlbGVjdGVkIHBhdGNoIHwgNy83IHwgMSB8CnwgRnJlc2ggcmVwbGF5IHwgNy83IHwgMSB8CgpUaGVzZSB0aHJlZSBzdGFnZXMgdXNlZCAzIGRpc3RpbmN0IHRhc2sgVk1zIGFuZCAzIGRpc3RpbmN0IHdyaXRhYmxlIGRpc2tzLiBDbGVhbnVwIHdhcyBjb25maXJtZWQuCgojIyMgUmV2aWV3IHNjb3BlCgotIEJhc2UgY29tbWl0IGA3ZDI2YjAxMjM3YmVhOTg1NTI0ZTZkNDZmMmQ5ZTIxYjY1ODc4OGIxYAotIFRlc3QgY29tbWl0IGBkN2VmNWE5NjBjNDFmZDhhZTk5NmZkOGJlNjk3YjBmMWI5MGM4YzFiYAotIDIgdGVzdCBmaWxlcyB3aXRoIGEgMTAgcyBsaW1pdCBwZXIgZmlsZS4gSW5jbHVkZXMgMiBjaGVja3MgaW4gdGhlIHJldmlld2VyIGZpbGUgYGNvbnRyYWN0LnRlc3QubWpzYC4KLSBQaW5uZWQgbnBtIHBhY2thZ2VzIMK3IDAKLSBSZXZpZXcgaW5wdXRzIFNIQS0yNTYgYDg4N2Y5Y2QxNjVjOTk3MTdiY2VjZjk1YjY5NjU4Y2VmNDU1NDdmNmI5YTdjMDY3YjY4M2IyYTc1OWQ2OTM4ZmVgCi0gUGF0Y2ggU0hBLTI1NiBgOTg5NmIxMTE0NzRkNTE4MGMxMWM2YTBhOWE3YjljNTFmY2Y5MDBhM2U0Y2UzOGRlMTc3NjJiNGQ2MzNmMmFhYmAKCkNvbXBhcmUgdGhlIHBhdGNoIGhhc2ggd2l0aCBgc2hhc3VtIC1hIDI1NiBmaXgucGF0Y2hgICh1c2UgdGhlIGRvd25sb2FkZWQgZmlsZW5hbWUpIGJlZm9yZSBhcHBseWluZyBpdC4gVGhpcyBpcyBhbiBhcHBsaWNhdGlvbiByZXBvcnQuIEEgcGFzc2luZyByZXBsYXkgY292ZXJzIG9ubHkgdGhlIHNlbGVjdGVkIGNoZWNrcy4K">Get the note</a><a href="results/node-handoff.json">Inspect the handoff</a></div>
+    </div>
+    </section>
+    </div>
+  <p class="repeat">On one configured Virtax host, run <code>npm run proof -- --contract --run</code> for all three patch decisions. Run <code>npm run proof -- --boundary --run</code> for the file collision and the Pino review.</p>
+  </section>
+</main>
+<script>
+const film=document.querySelector("video")
+const chapters=[...document.querySelectorAll("nav button")]
+const cues=[...document.querySelectorAll("details button")]
+function update(){
+  for(const group of [chapters,cues]){
+    const selected=group.filter(b=>Number(b.dataset.at)<=film.currentTime).at(-1)
+    for(const button of group){
+      if(button===selected)button.setAttribute("aria-current","time")
+      else button.removeAttribute("aria-current")
+    }
+  }
+}
+for(const button of [...chapters,...cues]){
+  button.addEventListener("click",()=>{
+    film.currentTime=Number(button.dataset.at)
+    if(film.getBoundingClientRect().top<0)film.scrollIntoView({block:"start"})
+    film.play().catch(()=>film.focus())
+    update()
+  })
+}
+for(const demo of document.querySelectorAll(".compare")){
+  const switches=[...demo.querySelectorAll("button")]
+  for(const control of switches){
+    control.addEventListener("click",()=>{
+      for(const button of switches){
+        const active=button===control
+        button.setAttribute("aria-pressed",String(active))
+        document.getElementById(button.getAttribute("aria-controls")).hidden=!active
+      }
+    })
+  }
+}
+film.addEventListener("timeupdate",update)
+update()
+</script>
+</body>
+</html>

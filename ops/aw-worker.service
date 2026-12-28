@@ -1,0 +1,28 @@
+[Unit]
+Description=Automata Workers | Virtax execution node
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=aw-worker
+Group=aw-worker
+WorkingDirectory=/opt/automata-workers/current
+EnvironmentFile=/etc/automata-workers/worker.env
+LoadCredential=key:/etc/automata-workers/worker_ed25519
+LoadCredential=virtax:/root/automata-workers/virtax/.virtax-state/api-key
+ExecStart=/opt/automata-workers/node/bin/node app/worker/daemon.mjs
+Restart=always
+RestartSec=4s
+TimeoutStopSec=50
+UMask=0077
+PrivateTmp=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+CapabilityBoundingSet=
+MemoryMax=768M
+[Install]
+WantedBy=multi-user.target

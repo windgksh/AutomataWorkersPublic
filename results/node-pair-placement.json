@@ -1,0 +1,2278 @@
+{
+  "version": 1,
+  "wave": {
+    "projects": 64,
+    "slots": [
+      8,
+      8
+    ],
+    "tests": 9246,
+    "passed": 9242,
+    "elapsedMs": 22425,
+    "reclaimed": 64
+  },
+  "before": {
+    "series": null,
+    "matched": 5,
+    "attempts": 12,
+    "comparisons": [
+      {
+        "repo": "sindresorhus/decamelize",
+        "original": {
+          "job": "fc32c8ab0648f5613cdda1c1202a8680b4297e8a2d59d60b4bdb3406c3485c5e",
+          "passed": 29,
+          "tests": 32,
+          "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+          "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+          "attempts": [
+            {
+              "worker": "worker-1",
+              "vm": "ec22cef0639c16789661e166c2e61187e8a5600b79b87fbbbf4192b0607b3094",
+              "disk": "24bf57b0cc8b4c44e9de4ebd578fa30cf612b5ef3415db48676d87a28c85e9ba",
+              "start": 4938,
+              "end": 15178,
+              "reclaimed": 15178
+            }
+          ]
+        },
+        "finding": "not_reproduced",
+        "pairs": [
+          {
+            "state": "paired",
+            "workers": [
+              "worker-1",
+              "worker-2"
+            ],
+            "overlapMs": 3653,
+            "leasesMs": [
+              [
+                0,
+                3745
+              ],
+              [
+                92,
+                3871
+              ]
+            ],
+            "repeats": [
+              {
+                "job": "113c3618bf74db17905fc8c54677b5774749c9540ca0da70b05dfe0537fc6a6b",
+                "passed": 32,
+                "tests": 32,
+                "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                "attempts": [
+                  {
+                    "worker": "worker-1",
+                    "vm": "2b94a8ad66a77638965c9d3d76e26e0c725a1ec660de69230143a32ffc6382f0",
+                    "disk": "71114601f0baeebbbbc56810e549c608bd763ff6b1bc28941e5deea39e1881f6",
+                    "start": 67,
+                    "end": 3812,
+                    "reclaimed": 3812
+                  }
+                ]
+              },
+              {
+                "job": "66aeaae83e354d1bb8cb39d62219010d9ad67c43d1aa5ac034a410b2803a35b0",
+                "passed": 32,
+                "tests": 32,
+                "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                "attempts": [
+                  {
+                    "worker": "worker-2",
+                    "vm": "199c9c76d54b6944e3e434034c9d7426e330fa0eaee9262f5153ba5ddc7ed5d1",
+                    "disk": "2245c91ac2e7e0978f7f4d94ed6287850895addeb6995e0615f258fa8ea75006",
+                    "start": 159,
+                    "end": 3938,
+                    "reclaimed": 3938
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "state": "paired",
+            "workers": [
+              "worker-2",
+              "worker-1"
+            ],
+            "overlapMs": 3556,
+            "leasesMs": [
+              [
+                4,
+                3560
+              ],
+              [
+                0,
+                3868
+              ]
+            ],
+            "repeats": [
+              {
+                "job": "3f47af4e77f18a31a6d32024c111ceab73d15c3401b4f3e7c178bbd015d64076",
+                "passed": 32,
+                "tests": 32,
+                "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                "attempts": [
+                  {
+                    "worker": "worker-2",
+                    "vm": "5ece04b59287dadb925f25c1b6d9dae9183ee71246bba2d71e46af115b582570",
+                    "disk": "3fe488c30d0b4ff97c40b4b64e12b15bfce29ce4ff7f75e2b2745a9a47eb590a",
+                    "start": 55,
+                    "end": 3611,
+                    "reclaimed": 3611
+                  }
+                ]
+              },
+              {
+                "job": "8c8fdf5e65993e9ae347b2d5cb7fb8b332f5eb4d326b996c1adac709f20e8ea9",
+                "passed": 32,
+                "tests": 32,
+                "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                "attempts": [
+                  {
+                    "worker": "worker-1",
+                    "vm": "d5f0cbce2c61a1daebe5b04eef43d03e5e30d0c641b2a27b54679128c3758ff2",
+                    "disk": "2484d4384a45d73494e9df639aa9f4836101a0522c40e14646ed4564df9ce61d",
+                    "start": 51,
+                    "end": 3919,
+                    "reclaimed": 3919
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "state": "same_host",
+            "workers": [
+              "worker-1",
+              "worker-1"
+            ],
+            "overlapMs": 3545,
+            "leasesMs": [
+              [
+                114,
+                3659
+              ],
+              [
+                0,
+                3723
+              ]
+            ],
+            "repeats": [
+              {
+                "job": "67e6e4dcdd7ee88c238452edaa4018cfd19515a82c0d6e776eed0cc2af306c86",
+                "passed": 32,
+                "tests": 32,
+                "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                "attempts": [
+                  {
+                    "worker": "worker-1",
+                    "vm": "73faacf62d4518a343d55bb85f5acc1f6583a2ce8be54b0ba2abb3d1e7eaf27a",
+                    "disk": "9ea43b29cff71936977d4a042b93d9979ee30868433ddf1de6f73c0c0bee694c",
+                    "start": 149,
+                    "end": 3694,
+                    "reclaimed": 3694
+                  }
+                ]
+              },
+              {
+                "job": "1cfa13472aea6caa999668daf96ebc9c92088ca84d097924fb1ed09d69a499ad",
+                "passed": 32,
+                "tests": 32,
+                "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                "attempts": [
+                  {
+                    "worker": "worker-1",
+                    "vm": "9121c8b7cc0d7bbf4eff3c89d26c9c8e152d603625838ac578c9126d95fa9737",
+                    "disk": "67486555cfb4d0dce8a3f6490d857b4355f1be22b5018b74a9756a3ab46738b5",
+                    "start": 35,
+                    "end": 3758,
+                    "reclaimed": 3758
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repo": "wooorm/trim-lines",
+        "original": {
+          "job": "af7304dca8e0d5e13a67ba37d69f54f82711b4cbc31d694f5e268b8675135205",
+          "passed": 1,
+          "tests": 2,
+          "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+          "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+          "attempts": [
+            {
+              "worker": "worker-1",
+              "vm": "dcf1f835087f8b1d39bd7ddd75219e1474448b5871fc1ab9c111a402df87bef2",
+              "disk": "54520b2844f595af32f9778d09762dc67c000e51d0c3ed3fd55387276b287a45",
+              "start": 12292,
+              "end": 15562,
+              "reclaimed": 15562
+            }
+          ]
+        },
+        "finding": "same_counts",
+        "pairs": [
+          {
+            "state": "paired",
+            "workers": [
+              "worker-2",
+              "worker-1"
+            ],
+            "overlapMs": 1289,
+            "leasesMs": [
+              [
+                92,
+                1549
+              ],
+              [
+                0,
+                1381
+              ]
+            ],
+            "repeats": [
+              {
+                "job": "4801680fb5aea5e6c8031aaf43fd0c6bdba8c6d984d5f47195da2db3e4d59fa4",
+                "passed": 1,
+                "tests": 2,
+                "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                "attempts": [
+                  {
+                    "worker": "worker-2",
+                    "vm": "402ec43e28d4cbddb73e9e24304b217182fb0373d4cefcac32b7b2fa8330360b",
+                    "disk": "8079e47ddbca1694ceee3ef6a701ae2628b1b2d63a2d4b40ad0466e9c33db73f",
+                    "start": 218,
+                    "end": 1675,
+                    "reclaimed": 1675
+                  }
+                ]
+              },
+              {
+                "job": "afc78f34e706b65611ada34d7df42ff1fa1a27657c4f0056b4d45cf3c8304048",
+                "passed": 1,
+                "tests": 2,
+                "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                "attempts": [
+                  {
+                    "worker": "worker-1",
+                    "vm": "899d33a17340a9028de95d3e4ff4d7a6130d47067485fcef0f2e8acd407ec8e1",
+                    "disk": "843ae9d34c06792f4e7561c5f051093dd6899a4056a0845364db66146e84ebed",
+                    "start": 126,
+                    "end": 1507,
+                    "reclaimed": 1507
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "state": "paired",
+            "workers": [
+              "worker-2",
+              "worker-1"
+            ],
+            "overlapMs": 1457,
+            "leasesMs": [
+              [
+                0,
+                1471
+              ],
+              [
+                14,
+                1490
+              ]
+            ],
+            "repeats": [
+              {
+                "job": "46056a44b09ed66ef8565b64d78db98600001e90d8577ab0b5372721bdf70373",
+                "passed": 1,
+                "tests": 2,
+                "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                "attempts": [
+                  {
+                    "worker": "worker-2",
+                    "vm": "140d31252027762eea384c28c7a862bd702a2bec6ab7e94a3aa5616a43896e2f",
+                    "disk": "a60e49dd0a8cd1ffd3da46b39f1b37531071d69cba64f96534a51a95e38ccca2",
+                    "start": 11,
+                    "end": 1482,
+                    "reclaimed": 1482
+                  }
+                ]
+              },
+              {
+                "job": "cc224d4c02ad6d67a0e1233ccc9d923c7487c5705c26cd3c3d4ca83b5a3b65f9",
+                "passed": 1,
+                "tests": 2,
+                "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                "attempts": [
+                  {
+                    "worker": "worker-1",
+                    "vm": "d76cbb04b60dca3ce69966148176e4d529b39cbbda0a3b8c60eed12414f4a170",
+                    "disk": "9a56cd4fbdcf0415898722e687c1584ed4a21bf127ec1b63d9613c4d89070902",
+                    "start": 25,
+                    "end": 1501,
+                    "reclaimed": 1501
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "state": "paired",
+            "workers": [
+              "worker-2",
+              "worker-1"
+            ],
+            "overlapMs": 1482,
+            "leasesMs": [
+              [
+                0,
+                1482
+              ],
+              [
+                0,
+                1498
+              ]
+            ],
+            "repeats": [
+              {
+                "job": "93ef14c8265eb7b3ca28e123f054b41a15bc7806d2df3a1083f5edb03feb711c",
+                "passed": 1,
+                "tests": 2,
+                "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                "attempts": [
+                  {
+                    "worker": "worker-2",
+                    "vm": "8220648be9cf573f0c8ae6dba3dd11cd5a0fbc0451cb6cd9a7aa92635b5d5d92",
+                    "disk": "d01b1671dbadd8769784f84cacf3750e7a468d8823168978aef548e67df4c6ab",
+                    "start": 39,
+                    "end": 1521,
+                    "reclaimed": 1521
+                  }
+                ]
+              },
+              {
+                "job": "6af7ac0fe71ed55e2c9dae56cd5b0174ce911a94df5027d011470a0287c11753",
+                "passed": 1,
+                "tests": 2,
+                "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                "attempts": [
+                  {
+                    "worker": "worker-1",
+                    "vm": "08dfb262c23409119d4a86acfc1cd6a50aaf9ac69b39ec064da5c24d1231d224",
+                    "disk": "2289a9ef8f09e6e95d421d62e9ae6533e46613971a0c3404c07b5e4db9a4e402",
+                    "start": 39,
+                    "end": 1537,
+                    "reclaimed": 1537
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "after": [
+    {
+      "series": 1,
+      "matched": 6,
+      "attempts": 12,
+      "comparisons": [
+        {
+          "repo": "sindresorhus/decamelize",
+          "original": {
+            "job": "fc32c8ab0648f5613cdda1c1202a8680b4297e8a2d59d60b4bdb3406c3485c5e",
+            "passed": 29,
+            "tests": 32,
+            "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+            "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+            "attempts": [
+              {
+                "worker": "worker-1",
+                "vm": "ec22cef0639c16789661e166c2e61187e8a5600b79b87fbbbf4192b0607b3094",
+                "disk": "24bf57b0cc8b4c44e9de4ebd578fa30cf612b5ef3415db48676d87a28c85e9ba",
+                "start": 4938,
+                "end": 15178,
+                "reclaimed": 15178
+              }
+            ]
+          },
+          "finding": "not_reproduced",
+          "pairs": [
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 3378,
+              "leasesMs": [
+                [
+                  0,
+                  3801
+                ],
+                [
+                  423,
+                  4319
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "c8949b120a35cd976d16dd5cca37bf024e318a7480d114ecff83348b2b252fd8",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "603d3294ea344573dc3520c564edf388355402f721541329364c25bd2a81efee",
+                      "disk": "fbe3125809bf63f3217a126813ae11fdbfd6f043bd9f12009042991e40ad56da",
+                      "start": 77,
+                      "end": 3878,
+                      "reclaimed": 3878
+                    }
+                  ]
+                },
+                {
+                  "job": "d162cdb22f0a56af743a0c80b0a6874d71f91c694e1a531a2a42c23e62ca0e27",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "f1132de3fdfa4e7f0ebda941912bc5ad2db1fdf53cfb1d44f72bf5d90f25b611",
+                      "disk": "099d4eed4ca3ed653fc1aa9a906c704cecb87c6e00b048539716fceee226b5c9",
+                      "start": 54,
+                      "end": 3950,
+                      "reclaimed": 3950
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 3628,
+              "leasesMs": [
+                [
+                  0,
+                  3816
+                ],
+                [
+                  188,
+                  3917
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "480bfe5496c0252eaf9afc432f8a02224ca2ba78e0567218ab89c94c4f5f07cd",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "ea62bc6e2d7656df1e4cbc5be11e0d00bc289dfc8739343a92b9ba382718d55a",
+                      "disk": "c520adeb4ff2d676ba04160c322439498d5a134d81c81961e9623c530fd147e9",
+                      "start": 19,
+                      "end": 3835,
+                      "reclaimed": 3835
+                    }
+                  ]
+                },
+                {
+                  "job": "4b2603768bc2b5316d108334183a83e78c1ba722ce612b852434a6e1c3c55555",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "814dd02bd2b31a101f04054e615a1734eda8f003abe3b85c7b30874f8084dd22",
+                      "disk": "82e0062a0018d5568dded0a02636ceea29eddd367475e3dd01a91dd7846c03f6",
+                      "start": 205,
+                      "end": 3934,
+                      "reclaimed": 3934
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 3708,
+              "leasesMs": [
+                [
+                  0,
+                  3737
+                ],
+                [
+                  19,
+                  3727
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "5d62ac6804d274fcf1d384fd1875161e8252872fdcbe68b79fe03c23e095e29b",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "47ddf8ed7419bdb1a024a31457d1eacafb372f940b355adedc0f190a55b46438",
+                      "disk": "dc7486fbae68fa79f63b21e0fb09cdb01de3c87a739a1be22ac3eeee20673aa8",
+                      "start": 39,
+                      "end": 3776,
+                      "reclaimed": 3776
+                    }
+                  ]
+                },
+                {
+                  "job": "c0b78476d249c51c63592cb79dfabdcdb1bba6d6115e786af157d75ba05a8859",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "78cf9601c6f2bc686521f084c5828403f78b515cc834216c50317f86878d75b2",
+                      "disk": "6d69fbad19eb4b49f0479f8ef41c2178228d3b382df6422dfe15e4da8b0660f0",
+                      "start": 57,
+                      "end": 3765,
+                      "reclaimed": 3765
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "repo": "wooorm/trim-lines",
+          "original": {
+            "job": "af7304dca8e0d5e13a67ba37d69f54f82711b4cbc31d694f5e268b8675135205",
+            "passed": 1,
+            "tests": 2,
+            "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+            "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+            "attempts": [
+              {
+                "worker": "worker-1",
+                "vm": "dcf1f835087f8b1d39bd7ddd75219e1474448b5871fc1ab9c111a402df87bef2",
+                "disk": "54520b2844f595af32f9778d09762dc67c000e51d0c3ed3fd55387276b287a45",
+                "start": 12292,
+                "end": 15562,
+                "reclaimed": 15562
+              }
+            ]
+          },
+          "finding": "same_counts",
+          "pairs": [
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 1503,
+              "leasesMs": [
+                [
+                  23,
+                  1538
+                ],
+                [
+                  0,
+                  1526
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "a340af5ab41a91d898d199a0461d6d4251a3f8f5123c16ad579336e1c5557d54",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "4e06005f9023dd10b1c7b5970049ff21d07d2d77a7b002cd9b0dfbf470085db9",
+                      "disk": "d4fee96a2e2556bb7d0bcd2cfe78973c3a57c9f75a5593b78235370ab3b18746",
+                      "start": 57,
+                      "end": 1572,
+                      "reclaimed": 1572
+                    }
+                  ]
+                },
+                {
+                  "job": "20554e57d8b4670faa963af264f52fa30ec136e84a6bb6fd0b1419f8160e9a66",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "f699c344d2e494d10e4dfa35e9a41817283d44bd9201fa9f623ac0d8d54d8bd9",
+                      "disk": "45b0e6fad528ab5f6fb044f04c6fc375ba9a7139cae5d1478cb188aebf56ffa9",
+                      "start": 34,
+                      "end": 1560,
+                      "reclaimed": 1560
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 1444,
+              "leasesMs": [
+                [
+                  23,
+                  1467
+                ],
+                [
+                  0,
+                  1544
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "4d2b66b8d9a3bb49c808e93444229483d33a35fde8b91c8ed9377cd65b1590c6",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "913675c857003a16216836ac9cb0923dbe9cc8cac8cd8d3633bcde7742e44679",
+                      "disk": "afc2d8f50f41b3a4d2b4c5a48905c433818ab611a8b1b9b85948a4cda7a43206",
+                      "start": 77,
+                      "end": 1521,
+                      "reclaimed": 1521
+                    }
+                  ]
+                },
+                {
+                  "job": "c71b903e91a40503408b36c1189a4b8b205ed6bae6faa90057216aa036cb97c6",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "7ac3779c9b6bd5863cbd90db64bdaf04b7cc5d928e351d410c0a32cc9a46a6f3",
+                      "disk": "1ebd02cdfa4be8988b0b9e230dbc234d718a0a0bfff30b33c947c5c7c7ec3b57",
+                      "start": 54,
+                      "end": 1598,
+                      "reclaimed": 1598
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 1457,
+              "leasesMs": [
+                [
+                  0,
+                  1458
+                ],
+                [
+                  1,
+                  1462
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "d47ac6f8c3af48c6f204e54f6589507a036b08af607f44e58cd477ea4f7b0e55",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "93ed73477ada6035aa07953dcb7d517b82586307680c5b6b1aae410e9cef78aa",
+                      "disk": "91f973344458cee968ba23eb0f73394ef7db5b91c0c5e1c4ab67cbcedba7f135",
+                      "start": 67,
+                      "end": 1525,
+                      "reclaimed": 1525
+                    }
+                  ]
+                },
+                {
+                  "job": "c431b3f6a2aaf7f3040435b80ae1aaa55a5d91d61d9edefb964de28deedc6c88",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "d809000516633fe65cab48eff99f984408c07f2b0215b5c635b205e196a0953f",
+                      "disk": "f8d5f15717f53c9524d7d928b67a589d481df72cb1d8f0a17a66d1d489d923b0",
+                      "start": 68,
+                      "end": 1529,
+                      "reclaimed": 1529
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "series": 2,
+      "matched": 6,
+      "attempts": 12,
+      "comparisons": [
+        {
+          "repo": "sindresorhus/decamelize",
+          "original": {
+            "job": "fc32c8ab0648f5613cdda1c1202a8680b4297e8a2d59d60b4bdb3406c3485c5e",
+            "passed": 29,
+            "tests": 32,
+            "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+            "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+            "attempts": [
+              {
+                "worker": "worker-1",
+                "vm": "ec22cef0639c16789661e166c2e61187e8a5600b79b87fbbbf4192b0607b3094",
+                "disk": "24bf57b0cc8b4c44e9de4ebd578fa30cf612b5ef3415db48676d87a28c85e9ba",
+                "start": 4938,
+                "end": 15178,
+                "reclaimed": 15178
+              }
+            ]
+          },
+          "finding": "not_reproduced",
+          "pairs": [
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 3678,
+              "leasesMs": [
+                [
+                  0,
+                  3932
+                ],
+                [
+                  12,
+                  3690
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "71f183bbd63320db51ea2d8c1fb3c998bbbb34c023f062485061037b6df43e27",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "d52f0b5d7391b2eff49ec02210ff9f46e4b112add7c83495999c6fac05c1c143",
+                      "disk": "9fb1a6f13cb82a12e47251d6a301c9506476f23f12dc62ea7a6df61ddb15afa1",
+                      "start": 163,
+                      "end": 4095,
+                      "reclaimed": 4095
+                    }
+                  ]
+                },
+                {
+                  "job": "34add496bd8dbe0cc13b1f677642dd07796e140e8a3d22eca27121990d493936",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "aa33ddb38b27907aa5546f9374fd5f5db1e99ba61925da7be48de6cad354b338",
+                      "disk": "9ff9bf27a53d4718c9762b6f35827f204d94fa2b162e86c8dc83c857deb359d2",
+                      "start": 175,
+                      "end": 3853,
+                      "reclaimed": 3853
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 3741,
+              "leasesMs": [
+                [
+                  7,
+                  3748
+                ],
+                [
+                  0,
+                  3929
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "6cf29c705230b3b69f0ea1ed5ffa40d37ee2986054b9663cc8995d487f4ba15b",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "38a91a17413d809c26c076e26c40c4f69863e4e39e189907486bef7ed5c3df9b",
+                      "disk": "6dfccd48a8ba53b3669226a21d706fefd93ab439fc572014e3a18bf723d2a572",
+                      "start": 65,
+                      "end": 3806,
+                      "reclaimed": 3806
+                    }
+                  ]
+                },
+                {
+                  "job": "c2c29508a15c2b0d6b1446a95ec5a643140642b88ae4b719a2dd1d0b806d3f99",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "322ccffcf9a659f9d4a7655e2adda3e36472058c7f066564f22eb8a2d95e959b",
+                      "disk": "2a418e2177cf15db81b7e9a7bace9c32956d5ad7c71fe68c22ad27aadacaa42a",
+                      "start": 58,
+                      "end": 3987,
+                      "reclaimed": 3987
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 3578,
+              "leasesMs": [
+                [
+                  0,
+                  3731
+                ],
+                [
+                  0,
+                  3578
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "950250e279c0bf7f6dd2e86cf90567ae84f01441e735795f3fdca510078415af",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "9ed5864f89845701259525d48db01ddc4bea106b710291ec765dc008d6cd8a6e",
+                      "disk": "9ae602201c93ad91ec5c0a434ae0ed3d95b9330d16e700428acaf2a174c070c6",
+                      "start": 63,
+                      "end": 3794,
+                      "reclaimed": 3794
+                    }
+                  ]
+                },
+                {
+                  "job": "f8e137d223efac462b8c222598e6d5e0331c53f29e54298f49682d50cf2d80b3",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "dc07b361096f65e80cb8a8440b9d395c60bdf7caf9f55420c08946fa5637e68a",
+                      "disk": "b00ad75cd4fed195205d113da808c8797395bb663fa146ebafbed02348bb4682",
+                      "start": 62,
+                      "end": 3640,
+                      "reclaimed": 3640
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "repo": "wooorm/trim-lines",
+          "original": {
+            "job": "af7304dca8e0d5e13a67ba37d69f54f82711b4cbc31d694f5e268b8675135205",
+            "passed": 1,
+            "tests": 2,
+            "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+            "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+            "attempts": [
+              {
+                "worker": "worker-1",
+                "vm": "dcf1f835087f8b1d39bd7ddd75219e1474448b5871fc1ab9c111a402df87bef2",
+                "disk": "54520b2844f595af32f9778d09762dc67c000e51d0c3ed3fd55387276b287a45",
+                "start": 12292,
+                "end": 15562,
+                "reclaimed": 15562
+              }
+            ]
+          },
+          "finding": "same_counts",
+          "pairs": [
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 1511,
+              "leasesMs": [
+                [
+                  1,
+                  1512
+                ],
+                [
+                  0,
+                  1527
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "ee1ef0c142ca6117b4cadbd1b2f4de8860a8c9b38e6dc9866db844df9c61bf91",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "e34bf0f33381dfcd3335ba3d49b5eba7295f3847c25eadabd6514c31b8822422",
+                      "disk": "b2e42158698523054cb98cd8411c71950a5239ac60b25116c6cd2d28d5e83fd7",
+                      "start": 51,
+                      "end": 1562,
+                      "reclaimed": 1562
+                    }
+                  ]
+                },
+                {
+                  "job": "4f84900392c918b3bc636af161a5a02a5266a67088a5ed417acea327dd3e999e",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "e7b9287eebb5e0734bb5b4b35fef7937b150e4b012aa7420da8f64c663171fbe",
+                      "disk": "307e88f8b6e1f2de12d56fef96732f4470bf5c373cf1a1d2f64b0e32abf03dc8",
+                      "start": 50,
+                      "end": 1577,
+                      "reclaimed": 1577
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 1427,
+              "leasesMs": [
+                [
+                  0,
+                  1433
+                ],
+                [
+                  6,
+                  1468
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "3f09389f15e73efca90c3125e72edeb8948104b4a1dd49a955813a6bac3c8518",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "1f2eed63c0333c2ebb51e17ebb8c15edaaebb9cf7a96d52fd01384b9fdc3a334",
+                      "disk": "8a004a9a182e620a783a50d23802cea6d9eac4164b3924bd8b7c9b427f6c5021",
+                      "start": 37,
+                      "end": 1470,
+                      "reclaimed": 1470
+                    }
+                  ]
+                },
+                {
+                  "job": "aeac293a078875d3ec23ca50c894c22b4d9b4b0c01a86df6455181a9d451cd81",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "eb79a0b7e5409e531c94888adba35b81a1cde1e38b949dd01f11a21ca0f1be85",
+                      "disk": "086fc24dd05095a8983aa9509db32143ced08117003b843aa09a6653db99d755",
+                      "start": 43,
+                      "end": 1505,
+                      "reclaimed": 1505
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 1416,
+              "leasesMs": [
+                [
+                  0,
+                  1427
+                ],
+                [
+                  11,
+                  1467
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "10d640e9a58c7f5449a86cd9da83934fb0a8202035316c941aa521c47abbb30a",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "4a6a32e2d8acb4561ac605f72d9928a0b502fd7a8bec79b6ecd63d8b8ed46248",
+                      "disk": "9363bfd801a5578c6592d94a7606558615d70e0f3586ea206daa6508b68cc08a",
+                      "start": 18,
+                      "end": 1445,
+                      "reclaimed": 1445
+                    }
+                  ]
+                },
+                {
+                  "job": "9e7d0197c478e14ca0f825b073a02681e2cf29de070210f68c8c30783657e05c",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "956c42c010b06d6e1174daa5414f558eaf48360b081efe19c5fe44cc9a43379b",
+                      "disk": "7a143bc0a72cce982cdc02723d62d2b8e47ceaed9b556e997e2cb785550ced1d",
+                      "start": 29,
+                      "end": 1485,
+                      "reclaimed": 1485
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "series": 3,
+      "matched": 6,
+      "attempts": 12,
+      "comparisons": [
+        {
+          "repo": "sindresorhus/decamelize",
+          "original": {
+            "job": "fc32c8ab0648f5613cdda1c1202a8680b4297e8a2d59d60b4bdb3406c3485c5e",
+            "passed": 29,
+            "tests": 32,
+            "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+            "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+            "attempts": [
+              {
+                "worker": "worker-1",
+                "vm": "ec22cef0639c16789661e166c2e61187e8a5600b79b87fbbbf4192b0607b3094",
+                "disk": "24bf57b0cc8b4c44e9de4ebd578fa30cf612b5ef3415db48676d87a28c85e9ba",
+                "start": 4938,
+                "end": 15178,
+                "reclaimed": 15178
+              }
+            ]
+          },
+          "finding": "not_reproduced",
+          "pairs": [
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 3664,
+              "leasesMs": [
+                [
+                  11,
+                  3675
+                ],
+                [
+                  0,
+                  3739
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "40596346293f0a290777821f7a46dea11378a664d3cc5618996e33fbe2a3d123",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "d52de43f900dbc6803c331f0ee71734f07c444c6315bfce5df12724a6657a27b",
+                      "disk": "1d22ce3cec65a9e1a40af1700ffef57809197e80dd48ba65420ad374e7472763",
+                      "start": 36,
+                      "end": 3700,
+                      "reclaimed": 3700
+                    }
+                  ]
+                },
+                {
+                  "job": "899baeca8c2b0d7a9015775c398ed1a6140e788bce4e4583e7f877540457ab5a",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "78dd4c64ade881782f44fd774167233b68dce7daadc6f4e0d0949f7d330ebdeb",
+                      "disk": "77f23b4204fb7d40e8f0934601a760aa403a437d235761ae9ab139e26ed48bee",
+                      "start": 24,
+                      "end": 3763,
+                      "reclaimed": 3763
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 3603,
+              "leasesMs": [
+                [
+                  11,
+                  3614
+                ],
+                [
+                  0,
+                  3698
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "1276d4bdf4284b6524f9e9def688421da370c03bd9894697849cc47ab638cf2f",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "3241f074239fe9442b2739d805e71bf1f09195adad289f4bbb8d25f931bc1850",
+                      "disk": "90c79e7443a4dac25b96ce7df6e32ea30a5a00351c1c44ac02d3c65c67ce094a",
+                      "start": 293,
+                      "end": 3896,
+                      "reclaimed": 3896
+                    }
+                  ]
+                },
+                {
+                  "job": "c97cf196b34c7371e5a696a7a77f65172eeea62fb6111fa0de35a15c640b473a",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "26ded4844c04a9b082b8864d2e7d520029193cbe84f344a6a9ed9b8ec309c49b",
+                      "disk": "b24919c15e369e10f99a21f778387bd712c1c9c7ddca4f63de6142be83245b5d",
+                      "start": 282,
+                      "end": 3980,
+                      "reclaimed": 3980
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 3609,
+              "leasesMs": [
+                [
+                  0,
+                  3647
+                ],
+                [
+                  0,
+                  3609
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "be76cd8c716040e7cf75b40d881145064451535dc25df5684c94d7f2c7866959",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "65e80c11ba27d2b8991fe200318f4d4e10a190c6d8a99b073747474f3f9945a8",
+                      "disk": "9e361ecc3cd55ce017e3d829775fcdb51372a91c7bf6d86ccc29d9f383c804ce",
+                      "start": 18,
+                      "end": 3665,
+                      "reclaimed": 3665
+                    }
+                  ]
+                },
+                {
+                  "job": "a3b2e97468904b604245f9d6f47965e83630e1866c5b5dfc0c2e51824f703a30",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "91793ba153cb5044a722d7df76f9e1d86e821803f40dea425cdf7872fb68fd75",
+                      "disk": "c8e1c38b2655fde922384a95bb5d4654bb4977b67bf8497b14d5b8e74ad5ab59",
+                      "start": 18,
+                      "end": 3627,
+                      "reclaimed": 3627
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "repo": "wooorm/trim-lines",
+          "original": {
+            "job": "af7304dca8e0d5e13a67ba37d69f54f82711b4cbc31d694f5e268b8675135205",
+            "passed": 1,
+            "tests": 2,
+            "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+            "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+            "attempts": [
+              {
+                "worker": "worker-1",
+                "vm": "dcf1f835087f8b1d39bd7ddd75219e1474448b5871fc1ab9c111a402df87bef2",
+                "disk": "54520b2844f595af32f9778d09762dc67c000e51d0c3ed3fd55387276b287a45",
+                "start": 12292,
+                "end": 15562,
+                "reclaimed": 15562
+              }
+            ]
+          },
+          "finding": "same_counts",
+          "pairs": [
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 1423,
+              "leasesMs": [
+                [
+                  0,
+                  1424
+                ],
+                [
+                  1,
+                  1500
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "be82dc20416075c7ac6adc2bb8e5fa51c00b348495301cfcf45310b73da3ead0",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "bcfd6f86952f35bd8e5aae90838d2e8fdc63170045f1a185a7f7c092a56b002c",
+                      "disk": "f7c2197aa0a739113733c5689fc2904350eb52d264ee820b97d33b754fa4b580",
+                      "start": 27,
+                      "end": 1451,
+                      "reclaimed": 1451
+                    }
+                  ]
+                },
+                {
+                  "job": "eb4d80ec23edd9dc2a7ec76008f490174abfac3338c1318a97e1a943618ad29b",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "b62bb12d495500caeffc903e8f766a051978a11ff7f87cd7938b6bb33fda1825",
+                      "disk": "b3b2a4dfe137cfba81cf2189c74ec139027305641b0baab38bb7feda8defd518",
+                      "start": 28,
+                      "end": 1527,
+                      "reclaimed": 1527
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 1409,
+              "leasesMs": [
+                [
+                  18,
+                  1454
+                ],
+                [
+                  0,
+                  1427
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "1830cb91171e0d40b6a192776fba32956c6788b529793de849612d5012efb2b5",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "42865bb56abd17f090bbc3baba6b31a74e6e903a80b5ce1c4dd34fab2a37666f",
+                      "disk": "58c74bc28ea9c5eb026098c30180eb7eafaa8cc1304c300e9c85c929bd441f75",
+                      "start": 44,
+                      "end": 1480,
+                      "reclaimed": 1480
+                    }
+                  ]
+                },
+                {
+                  "job": "a1a81a96f074beef5a26b9b93bafcfa8db54fcc757e071d42b68d8e6a9fbec35",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "16a2fb3b8e3d886a4f2ae68b0ea7d3d40a97b504dd4e3c482675f946aefb8ae2",
+                      "disk": "7f18ef873d158588efcc710a0658b84ac9370b044e80749ed0f5cff6b41cd9f4",
+                      "start": 26,
+                      "end": 1453,
+                      "reclaimed": 1453
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 1422,
+              "leasesMs": [
+                [
+                  0,
+                  1484
+                ],
+                [
+                  18,
+                  1440
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "1a7bb1a3b9424df29565fe3c622dbdebb7a729bf582bbadcbddbb9f2f98f63f1",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "72efbb2926d9038e3bf28e5de972be9344bcb752d46e93addf7160937ece5d47",
+                      "disk": "4ac83c611cf2d0f8cd97754f98d08636d71a0d2fd19432ac169d06de453aaaba",
+                      "start": 38,
+                      "end": 1522,
+                      "reclaimed": 1522
+                    }
+                  ]
+                },
+                {
+                  "job": "8e4709cd3e95cc4eea3525137993b2f85c3bea064968aa94e7decb631bd06d4e",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "d29597bb332c992de24516ba7db2d3fcbed85325fbc54bcf82958011eb5843e5",
+                      "disk": "b576514837b902daa813f1da8c1609c25a5320efdf2cc5abfb78b09ef5acf395",
+                      "start": 56,
+                      "end": 1478,
+                      "reclaimed": 1478
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "series": 4,
+      "matched": 6,
+      "attempts": 12,
+      "comparisons": [
+        {
+          "repo": "sindresorhus/decamelize",
+          "original": {
+            "job": "fc32c8ab0648f5613cdda1c1202a8680b4297e8a2d59d60b4bdb3406c3485c5e",
+            "passed": 29,
+            "tests": 32,
+            "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+            "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+            "attempts": [
+              {
+                "worker": "worker-1",
+                "vm": "ec22cef0639c16789661e166c2e61187e8a5600b79b87fbbbf4192b0607b3094",
+                "disk": "24bf57b0cc8b4c44e9de4ebd578fa30cf612b5ef3415db48676d87a28c85e9ba",
+                "start": 4938,
+                "end": 15178,
+                "reclaimed": 15178
+              }
+            ]
+          },
+          "finding": "not_reproduced",
+          "pairs": [
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 3805,
+              "leasesMs": [
+                [
+                  0,
+                  3995
+                ],
+                [
+                  3,
+                  3808
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "b2f027565785c41683d4c56561c8c162807d209e4551e29d66b3639678dddd85",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "a2725ccb37303d606ccbecae0c15f0384c58144c905bf8e0d443ea4916db67cd",
+                      "disk": "38a952768f6a9da261db0b984efefdced96c65d19a9e06d67a59f0e67571d22e",
+                      "start": 23,
+                      "end": 4018,
+                      "reclaimed": 4018
+                    }
+                  ]
+                },
+                {
+                  "job": "e90bc9571ff838e4cf34dba51401308516261c7dcc28165375842b7e0160a7f8",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "268fc238f723f3a309943cb8c699ee2292403378eb2410db499d9f6f967b2b53",
+                      "disk": "64ca5c24c4050072b31c824f8363b0ecc484dde50a9234aa7f1b1c89004cb0e5",
+                      "start": 25,
+                      "end": 3830,
+                      "reclaimed": 3830
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 3476,
+              "leasesMs": [
+                [
+                  0,
+                  3518
+                ],
+                [
+                  42,
+                  3953
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "bf02ce29a8fd4898363353a7b7ad53895dc64ccb5d2528124eeee5750bcacfe3",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "7fb0a587d6c21fd7d8d5ef8426a0c2eb64544b32695dc20a2abb5996e37e78ce",
+                      "disk": "6b8d4c0be736a95aeec6c39cca68658f9b0899915b78ccbb9dc316d96fc74169",
+                      "start": 19,
+                      "end": 3537,
+                      "reclaimed": 3537
+                    }
+                  ]
+                },
+                {
+                  "job": "9a43dedc2d82313ff57f67817d3298f4c3c92c0c4e4334de62525836fd096ed2",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "f5d94a24ca83c3b23c6c55e20eacdd8e922e66521133242f3898f137ae14331d",
+                      "disk": "33479cf79118a8ef3b2d60a147d1e47b4e4d3bda4f49911cdd0af0881b06686d",
+                      "start": 60,
+                      "end": 3971,
+                      "reclaimed": 3971
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 3460,
+              "leasesMs": [
+                [
+                  135,
+                  3778
+                ],
+                [
+                  0,
+                  3595
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "f6dc7f542db56ae78bf61a7d07a1c16b2318df7785b981933b613c6907946490",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "4a6f5d00e0e693c9ece77241d47c63323fced5a2effec06433ab346857b45882",
+                      "disk": "2988a67fa03625ea7e46c6c43660029815537de3effde99d23093175aa5d8a6c",
+                      "start": 167,
+                      "end": 3810,
+                      "reclaimed": 3810
+                    }
+                  ]
+                },
+                {
+                  "job": "c6d0ce4e25cbeb530a160673f62ff77186e5431a03119669288f5c55da5b2618",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "6d81c496ca8e09bb462e5c8d2cfd6b0a0cbdca1dc2c4a058af9cbb4264f085da",
+                      "disk": "cc57721b9138680d17170d6425c9f6d64ba600b2c5cabdfbaa5a1a56aec17c37",
+                      "start": 37,
+                      "end": 3632,
+                      "reclaimed": 3632
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "repo": "wooorm/trim-lines",
+          "original": {
+            "job": "af7304dca8e0d5e13a67ba37d69f54f82711b4cbc31d694f5e268b8675135205",
+            "passed": 1,
+            "tests": 2,
+            "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+            "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+            "attempts": [
+              {
+                "worker": "worker-1",
+                "vm": "dcf1f835087f8b1d39bd7ddd75219e1474448b5871fc1ab9c111a402df87bef2",
+                "disk": "54520b2844f595af32f9778d09762dc67c000e51d0c3ed3fd55387276b287a45",
+                "start": 12292,
+                "end": 15562,
+                "reclaimed": 15562
+              }
+            ]
+          },
+          "finding": "same_counts",
+          "pairs": [
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 1395,
+              "leasesMs": [
+                [
+                  0,
+                  1434
+                ],
+                [
+                  39,
+                  1471
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "a2e6f7ad31bfa24a88c313050bfc1ca176edb3e6c5ac74882e752f776c09a2dc",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "5ae5b7cf70d7f2ba849c7c4113d2943145c283db75bbd77ca6de86028aeb1b6b",
+                      "disk": "7302dcd36fea8a3b360b70df31efb7025de707116e0de61c548b63d138cb6e55",
+                      "start": 24,
+                      "end": 1458,
+                      "reclaimed": 1458
+                    }
+                  ]
+                },
+                {
+                  "job": "db0c28b1d4bccbfe02d8889f0d508261092c22ea90f87257828232098c0923e4",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "472e3192c6eee1cb64437aea576f4ab18e5f147e34d9db054b1ef6171ab61852",
+                      "disk": "3e7f19513cb103d48eb7c6f1cd26e2a07369d05f2d15e4c4168c778bbd639812",
+                      "start": 61,
+                      "end": 1493,
+                      "reclaimed": 1493
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 1543,
+              "leasesMs": [
+                [
+                  0,
+                  1547
+                ],
+                [
+                  4,
+                  1590
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "48e607afb434d66120640745cb9cce2af9a81a6c907441367bcb8996c5fff38b",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "d250f3b6108f7895dd096c8e8e4170b3731ac45cc827f36b1d0dcb9db68216c7",
+                      "disk": "a02611f9b7e57b6ed310811116b4e40ea10eb9f1c30cc77027815a2f8c8e952b",
+                      "start": 38,
+                      "end": 1585,
+                      "reclaimed": 1585
+                    }
+                  ]
+                },
+                {
+                  "job": "f2051748f174dd5f3d681d385a8e0e6d70ee9f575514fb9ff784691a3b1027b5",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "b48f8a87405db267132c513e7e8101c09afdddfc957451f3a2bc6b4c907a6bc9",
+                      "disk": "a15a1934e1d30042aa11654ea9eafb9954074103c536c64d5c0796f75ed0b5a6",
+                      "start": 42,
+                      "end": 1628,
+                      "reclaimed": 1628
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 1384,
+              "leasesMs": [
+                [
+                  44,
+                  1528
+                ],
+                [
+                  0,
+                  1428
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "3330ed4f42bdc1c0e9208ee482a66cd205bc65e6bf56aad195144cf1917c336a",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "8ef872002ca83452775ac6361cf64689087aa11b24d56cdd7da29ee58ab34233",
+                      "disk": "ea1c4ea4a1c82fad9869a7467f43e4050635d9979325440cae8c91722a027bdb",
+                      "start": 79,
+                      "end": 1563,
+                      "reclaimed": 1563
+                    }
+                  ]
+                },
+                {
+                  "job": "756dff445df8566e5df51252b3f47bbe43d718f911484b90553c1e14cee571b2",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "57761071d2b6d0f32f474dea59589b40617ebfd802ff183679018c0d32991f26",
+                      "disk": "2298144ee2455ee89056954ff686206c13b70700c885bb389e26755d682f5e80",
+                      "start": 35,
+                      "end": 1463,
+                      "reclaimed": 1463
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "series": 5,
+      "matched": 6,
+      "attempts": 12,
+      "comparisons": [
+        {
+          "repo": "sindresorhus/decamelize",
+          "original": {
+            "job": "fc32c8ab0648f5613cdda1c1202a8680b4297e8a2d59d60b4bdb3406c3485c5e",
+            "passed": 29,
+            "tests": 32,
+            "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+            "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+            "attempts": [
+              {
+                "worker": "worker-1",
+                "vm": "ec22cef0639c16789661e166c2e61187e8a5600b79b87fbbbf4192b0607b3094",
+                "disk": "24bf57b0cc8b4c44e9de4ebd578fa30cf612b5ef3415db48676d87a28c85e9ba",
+                "start": 4938,
+                "end": 15178,
+                "reclaimed": 15178
+              }
+            ]
+          },
+          "finding": "not_reproduced",
+          "pairs": [
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 3638,
+              "leasesMs": [
+                [
+                  0,
+                  3762
+                ],
+                [
+                  8,
+                  3646
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "c1705d6e7b5a2e8b8af5d6a0e940c77e400a97d233efa67209ef2efe1a1b7bf7",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "bed42732c3288852a8c4dd28be7e9eb422f17c58fb99e71acfd1b58446faa765",
+                      "disk": "ce72101cb730e9998fdbb4029579494ac517c8e1349b984424b8a1331c0a9b86",
+                      "start": 60,
+                      "end": 3822,
+                      "reclaimed": 3822
+                    }
+                  ]
+                },
+                {
+                  "job": "94ab1ed242ac1fc539e450ceae03e7371260b857414f1918acd71f33df4712cb",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "da85fa224dbfb69aade6f7a2e4e28c73f0463bca6ef9f114e88263b8d53ecc2d",
+                      "disk": "83eed574251b1a184a19bb60ef36559f10162dffc4e42eb8517d291e41413ae8",
+                      "start": 67,
+                      "end": 3705,
+                      "reclaimed": 3705
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 3682,
+              "leasesMs": [
+                [
+                  0,
+                  3717
+                ],
+                [
+                  0,
+                  3682
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "cad02dcd70a04494749febf14eec08f6b8e4da43e33d06c9752464482cb11e60",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "40476747ab1facda16916a2722103bed150cbbb37bc1f6e14ca526ac899745a6",
+                      "disk": "3826d7cba9a3b092d0dca154bc0194fb046bd99a0f87c922a6205b049230c23d",
+                      "start": 61,
+                      "end": 3778,
+                      "reclaimed": 3778
+                    }
+                  ]
+                },
+                {
+                  "job": "080e5c718e12113577e00a80adcbbfd0890ed70eed0af265bb8ae2a7742bfb71",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "370a22db36307149c80158c19c2b25c0bfbe8e2264d6b9bfb2112c5c3f000bba",
+                      "disk": "9bec39d7e95c6aa9044019b242dc901550a6bbfe0108d1dd75d3a64d47336c42",
+                      "start": 61,
+                      "end": 3743,
+                      "reclaimed": 3743
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 3739,
+              "leasesMs": [
+                [
+                  11,
+                  3832
+                ],
+                [
+                  0,
+                  3750
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "0780039b1839cbc98051b5d0f6e9795a50d38ed9a8e9c64559020df273cf1ee3",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "e5751ff3d223fb1d97d8b61efe83dad1424c63f2b3f0e5fd322cc22c48a21bd4",
+                      "disk": "611ca6cd94924d61cfa05d1bc6b61d38e34b3670565f1ec16ab23dd7b2c8fa3f",
+                      "start": 32,
+                      "end": 3853,
+                      "reclaimed": 3853
+                    }
+                  ]
+                },
+                {
+                  "job": "9a7d3274032fde61c4abaae07690c53f07b22b1f93c3f1ae9ed3b62215e22d20",
+                  "passed": 32,
+                  "tests": 32,
+                  "identities": "b977833dabba827dd3e298e96361ba4240bb1baf5e84d6015a94e6cec8f0866e",
+                  "input": "e8ff398925d5738814e3ee37ef2cc55c83f684c9ebcc6a922089547b77d9af7b",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "df808d61af8084d1deca007d865c4bf54e3d15ce255b8834452e937c378faaf1",
+                      "disk": "973c43ac17fda24cf25eeb8cf9069e94b19cb26d4a322e46141cca5dab046e46",
+                      "start": 21,
+                      "end": 3771,
+                      "reclaimed": 3771
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "repo": "wooorm/trim-lines",
+          "original": {
+            "job": "af7304dca8e0d5e13a67ba37d69f54f82711b4cbc31d694f5e268b8675135205",
+            "passed": 1,
+            "tests": 2,
+            "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+            "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+            "attempts": [
+              {
+                "worker": "worker-1",
+                "vm": "dcf1f835087f8b1d39bd7ddd75219e1474448b5871fc1ab9c111a402df87bef2",
+                "disk": "54520b2844f595af32f9778d09762dc67c000e51d0c3ed3fd55387276b287a45",
+                "start": 12292,
+                "end": 15562,
+                "reclaimed": 15562
+              }
+            ]
+          },
+          "finding": "same_counts",
+          "pairs": [
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 1433,
+              "leasesMs": [
+                [
+                  0,
+                  1433
+                ],
+                [
+                  0,
+                  1442
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "9648bd4a927df9f7e8619165c8b7e82dcbd0ac0fd54884a92690576ad98866d8",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "b16e6345ee616be26a7acb7626b1a55e7a9b1721cc24a83528a72b2a6bfadd7b",
+                      "disk": "4048e806c12cbdae5ec56cddb4e7823d328182cb3f28d57b70ced3bedba094c9",
+                      "start": 72,
+                      "end": 1505,
+                      "reclaimed": 1505
+                    }
+                  ]
+                },
+                {
+                  "job": "69e4176606952f781c2863364fb0aa878999002de990f1a17c084f67764cb4c7",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "c49c86a9ce3920abfe4e73ab425944d514c3cbf3c95bca91627d2636d535d742",
+                      "disk": "16673c7e684a1fe64d119a972be15d1120018548262b23ca7c8edde59b1ba34b",
+                      "start": 72,
+                      "end": 1514,
+                      "reclaimed": 1514
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-1",
+                "worker-2"
+              ],
+              "overlapMs": 1437,
+              "leasesMs": [
+                [
+                  49,
+                  1496
+                ],
+                [
+                  0,
+                  1486
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "8e8514bac285bc838388aa876ec12b3f6d2223f7a02af94fb5907b5149de445f",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "76807b0874380841fd5e6842562ef92730adbdd7f6596445cf43faf1267cfeb5",
+                      "disk": "2c38ec7d44fa205f541c17976e9c88ec539be57dd8038b153db558677ed01d85",
+                      "start": 60,
+                      "end": 1507,
+                      "reclaimed": 1507
+                    }
+                  ]
+                },
+                {
+                  "job": "26680b5d1c70c51538512db3da59b035139a1414bd2954c707329cc479a2c1c0",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "134a27f501c149c044b222ae28453d27cb7763e7d213f4526613a4a0c793e697",
+                      "disk": "54852b68d94ab6f92a728ef0ae64f3403b0d09da069ba1295bba8d6c05fb51eb",
+                      "start": 11,
+                      "end": 1497,
+                      "reclaimed": 1497
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "state": "paired",
+              "workers": [
+                "worker-2",
+                "worker-1"
+              ],
+              "overlapMs": 1303,
+              "leasesMs": [
+                [
+                  0,
+                  1368
+                ],
+                [
+                  65,
+                  1507
+                ]
+              ],
+              "repeats": [
+                {
+                  "job": "594230ab5a0cd3a7e41d60b1fcf367c64f114b6f8d0d22be12a6ad53438cb1b0",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-2",
+                      "vm": "7280558a4928bf5cab3271d181bcef18af78826d095950be5ad1cd0fb90a487c",
+                      "disk": "ebbbff63d64c5194681038db62764d169d8aefc46a1398e41da844debd6b2f97",
+                      "start": 239,
+                      "end": 1607,
+                      "reclaimed": 1607
+                    }
+                  ]
+                },
+                {
+                  "job": "28b955a1064ffc7c74832f5bd7c896abc7138e7a14e077ba9d890c7608f97a5f",
+                  "passed": 1,
+                  "tests": 2,
+                  "identities": "d5e68ad03950dceeb8136079a33f1bfc61d233e5535eaa253598f4bcebb66cc4",
+                  "input": "4bab082f4c985b4c387416ae694ed2758a83eddfcd196ca74f3a7ddc00e6aba6",
+                  "attempts": [
+                    {
+                      "worker": "worker-1",
+                      "vm": "f45b99622d4ab6d050d314e07ab4f0e4a7127fc59b2b03414bf3810123d058d5",
+                      "disk": "0cb6e22110ec929e75f76fab1c01706140ff7b66633ecaf551c35e929a1678c4",
+                      "start": 304,
+                      "end": 1746,
+                      "reclaimed": 1746
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

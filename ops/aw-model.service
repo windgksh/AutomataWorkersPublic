@@ -1,0 +1,24 @@
+[Unit]
+Description=Automata Workers local code planner (Qwen2.5-Coder 1.5B)
+After=local-fs.target
+[Service]
+User=aw-model
+Group=aw-main
+WorkingDirectory=/opt/automata-workers/model
+Environment=LD_LIBRARY_PATH=/opt/automata-workers/model/runtime OMP_NUM_THREADS=4
+RuntimeDirectory=aw-model
+RuntimeDirectoryMode=0750
+UMask=0007
+ExecStart=/opt/automata-workers/model/runtime/llama-server -m coder.gguf --offline -ngl 0 -t 4 -tb 4 -c 8192 -np 2 --host /run/aw-model/planner.sock --no-webui --no-webui-mcp-proxy --log-disable
+Restart=on-failure
+RestartSec=10
+MemoryMax=4G
+PrivateTmp=yes
+PrivateNetwork=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+CapabilityBoundingSet=
+[Install]
+WantedBy=multi-user.target

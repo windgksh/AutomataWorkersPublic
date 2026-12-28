@@ -1,0 +1,260 @@
+/* Job memory shares the console's colors and typography in both themes. */
+.memoryPreference {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 3px;
+  font-size: 12px;
+  font-weight: 670;
+  cursor: pointer;
+}
+.memoryPreference input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  flex-shrink: 0;
+  accent-color: var(--primary);
+}
+.memoryTests {
+  margin-top: 8px;
+}
+.memoryTests summary {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 0;
+  font-size: 12px;
+  color: var(--deep);
+}
+.memoryTests summary .icon:last-child {
+  margin-left: 4px;
+}
+.memoryTests > div {
+  display: grid;
+  grid-template-columns: 2em minmax(0, 2fr) 16px minmax(0, 1fr);
+  gap: 9px;
+  align-items: center;
+  padding: 6px 0;
+  font-size: 12px;
+  color: var(--muted);
+}
+.memoryTests code {
+  font: 12px/1.55 var(--mono);
+  color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.memoryPanel,
+.memoryBand {
+  font-size: 13px;
+  background: var(--surface);
+  color: var(--ink);
+  line-height: 1.55;
+  min-width: 0;
+}
+.memoryBand {
+  border-radius: var(--curve);
+  box-shadow: var(--frame);
+  margin-bottom: 20px;
+  padding: 14px 20px;
+}
+.memoryPanel {
+  margin-top: 15px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+}
+.memoryLine,
+.memoryLabel,
+.memoryToggle,
+.memoryTools,
+.memoryMatch > div,
+.memoryOutcome,
+.memoryOutcome b,
+.memoryLinks > div,
+.memoryActions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.memoryLine {
+  justify-content: space-between;
+}
+.memoryLabel,
+.memoryOutcome b {
+  color: var(--deep);
+  font-weight: 720;
+}
+.memoryLabel span {
+  margin-left: 5px;
+  font-weight: 590;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.memoryLabel i {
+  color: var(--subtle);
+  font-style: normal;
+  margin: 0 4px;
+}
+.memoryActions {
+  gap: 15px;
+}
+.memoryActions .plain {
+  color: var(--muted);
+  padding: 7px 0;
+}
+.memoryTools .ghost,
+.memoryActions .ghost {
+  padding: 0 11px;
+  font-size: 12px;
+  height: 33px;
+  flex-shrink: 0;
+}
+.memoryToggle {
+  cursor: pointer;
+  padding: 12px 14px;
+  font-weight: 680;
+}
+.memoryToggle #useMemory {
+  margin: 0;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--primary);
+}
+.memoryPanel small {
+  color: var(--muted);
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 530;
+}
+#memoryOptions {
+  margin: 0;
+  padding: 0 14px 14px;
+  min-inline-size: 0;
+  border: none;
+}
+#memoryOptions p,
+.memoryTools span,
+.memoryLinks,
+.memoryOutcome span {
+  color: var(--muted);
+  font-size: 12px;
+}
+.memoryLinks {
+  display: grid;
+  gap: 4px;
+  padding: 10px 0 0;
+  margin-top: 10px;
+  border-top: 1px solid var(--line);
+}
+.memoryOutcome {
+  margin-top: 7px;
+}
+.memoryOutcome b,
+.memoryMatch b {
+  color: var(--ink);
+  font-size: 12px;
+}
+.memoryMatch b.verified,
+.memoryOutcome b.verified {
+  color: var(--good);
+}
+.memoryScope {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.7fr) minmax(0, 1.3fr);
+  gap: 10px;
+}
+.memoryScope .field {
+  min-width: 0;
+  gap: 4px;
+  margin-top: 10px;
+  font-size: 12px;
+}
+.memoryScope .field input {
+  font-size: 13px;
+  padding: 7px 9px;
+}
+.memoryTools {
+  margin-top: 12px;
+  gap: 12px;
+}
+.memoryTools span {
+  flex: 1;
+  min-width: 90px;
+}
+.memoryMatch {
+  margin-top: 11px;
+  padding: 10px 12px;
+  background: var(--faint);
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+.memoryMatch > div {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 4px;
+}
+.memoryMatch a,
+.memoryLinks a {
+  color: var(--deep);
+  font: 600 12px var(--mono);
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+.memoryMatch a:hover,
+.memoryLinks a:hover,
+.memoryActions .plain:hover {
+  text-decoration: underline;
+}
+.memoryMatch .plain {
+  display: flex;
+  margin-top: 7px;
+  padding: 2px 0;
+  color: var(--deep);
+}
+@media (max-width: 620px) {
+  .memoryBand {
+    padding: 12px 14px;
+  }
+  .memoryLine,
+  .memoryLinks > div,
+  .memoryOutcome {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .memoryLabel span {
+    margin-left: 0;
+    flex-basis: 100%;
+  }
+  .memoryActions {
+    flex-direction: row-reverse;
+  }
+  .memoryPanel small {
+    font-size: 11px;
+  }
+  .memoryScope {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    row-gap: 0;
+  }
+  .memoryScope label:last-child {
+    grid-column: 1/-1;
+  }
+  .memoryMatch > div {
+    gap: 4px;
+  }
+  .memoryMatch small {
+    display: none;
+  }
+}
+@media (max-width: 380px) {
+  .memoryToggle small {
+    display: none;
+  }
+  .memoryActions {
+    gap: 9px;
+    flex-wrap: wrap-reverse;
+    justify-content: flex-end;
+  }
+}

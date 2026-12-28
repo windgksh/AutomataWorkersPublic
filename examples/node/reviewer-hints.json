@@ -1,0 +1,10 @@
+{
+  "tj/commander.js": "Replace the old condition. Do not ask whether the getter returns undefined. Test whether cmd._optionValueSources owns the property key using the Object.hasOwn method. Preserve the assignment in the body.",
+  "fastify/fastify-plugin": "The old filename regex loses hyphens. Do not use it. Remove a trailing position suffix like :12:3) from the last path component. Then remove the last extension only, keeping earlier dots and the full name including hyphens.",
+  "npm/npm-normalize-package-bin": "The existing replace runs too late. Move the substitution of backslashes by forward slashes onto the original path string BEFORE calling join, and keep the final normalization for Windows hosts.",
+  "sindresorhus/pretty-ms": "Replace the old numeric literal for subsequent fields with a nested conditional. Use exactly three digits when the short unit is 'd' and two otherwise. Keep one digit for the first field. Return one const declaration.",
+  "pinojs/pino-std-serializers": "An assignment makes raw enumerable. Replace that assignment with Object.defineProperty. Supply all four descriptor fields, including the value err, and only then return json.",
+  "sindresorhus/indent-string": "The empty-line case must exclude a newline preceded by carriage return. In the other branch only consume horizontal whitespace when checking if a line is blank. Avoid matching through the next line.",
+  "npm/abbrev-js": "Instead of using args[0] directly, start with list set to args. If a single argument is a string or an array, concatenate it into a new empty array, keeping a string as one item. Return both declaration and conditional.",
+  "wooorm/longest-streak": "Allow every nonempty string pattern. Reject invalid patterns with the error message Expected substring. Advance by the pattern length instead of one. Keep the original coercion and the named export."
+}

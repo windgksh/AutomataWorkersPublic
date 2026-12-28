@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "dateUTC": "2026-12-27",
+  "source": "Partial console output and the failing assertion from the mixed-workload drill",
+  "complete": false,
+  "dataNodes": 2,
+  "voters": 3,
+  "thirdVoter": "operator laptop",
+  "atCrash": {
+    "active": 2,
+    "waiting": 18,
+    "finished": 0,
+    "jobs": 5
+  },
+  "history": [
+    {
+      "fault": "main-crash",
+      "from": 1,
+      "to": 2,
+      "term": 2,
+      "controllerMs": 14150,
+      "workerMs": 17085,
+      "samples": 14,
+      "oldEndpointClosed": true
+    },
+    {
+      "fault": "control-partition",
+      "from": 2,
+      "to": 1,
+      "term": 3,
+      "controllerMs": 13721,
+      "workerMs": 17174,
+      "samples": 13,
+      "oldEndpointClosed": true
+    }
+  ],
+  "rejoins": [
+    {
+      "primary": 2,
+      "term": 2,
+      "elapsedMs": 16992,
+      "observation": {
+        "electedTerm": 2,
+        "samples": 18,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 713,
+            "term": 2
+          }
+        ]
+      }
+    },
+    {
+      "primary": 1,
+      "term": 3,
+      "elapsedMs": 21043,
+      "observation": {
+        "electedTerm": 3,
+        "samples": 22,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 731,
+            "term": 3
+          }
+        ]
+      }
+    },
+    {
+      "primary": 1,
+      "term": 4,
+      "elapsedMs": 26274,
+      "observation": {
+        "electedTerm": null,
+        "samples": 27,
+        "unavailableSamples": 15,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 700,
+            "term": null
+          },
+          {
+            "ms": 14341,
+            "term": 4
+          }
+        ]
+      }
+    }
+  ],
+  "staleReplica": {
+    "observedMs": 17289,
+    "samples": 17,
+    "refused": true
+  },
+  "lastVerified": {
+    "jobs": 6,
+    "inputs": 21,
+    "unresolved": 0
+  },
+  "failedCheck": {
+    "phase": "witness stopped after stale replica drill",
+    "windowMs": 10500,
+    "expectedWriter": 1,
+    "actual": "sample did not select writer 1",
+    "durationMs": null,
+    "cause": null
+  },
+  "controllerEvents": null,
+  "final": null,
+  "machinePointDiskCounts": null
+}

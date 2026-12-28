@@ -1,0 +1,41 @@
+{
+  "name": "Fastify · process-warning · ESM imports",
+  "repository": "https://github.com/fastify/process-warning.git",
+  "commit": "19006e34719a11c2f088f39290a2b7d5b7c4556f",
+  "testsAt": "b21b91f1d7fcd130bb3ce56a37446b4c8f72dc09",
+  "editable": ["index.js"],
+  "include": ["package.json", "examples/example.js", "test/promise.js"],
+  "tests": {
+    "test/emit-interpolated-string.test.js": 1,
+    "test/emit-once-only.test.js": 1,
+    "test/emit-reset.test.js": 1,
+    "test/emit-set.test.js": 1,
+    "test/emit-unlimited.test.js": 1,
+    "test/esm.test.mjs": 1,
+    "test/index.test.js": 9,
+    "test/issue-88.test.js": 1,
+    "test/no-warnings.test.js": 6,
+    "test/spy-warning.test.js": 3
+  },
+  "regression": {
+    "path": "test/esm.test.mjs",
+    "includes": "Named export"
+  },
+  "changes": [
+    {
+      "name": "Control · just one named export",
+      "path": "index.js",
+      "find": "module.exports = out\n",
+      "replace": "module.exports = out\nmodule.exports.createWarning = createWarning\n"
+    },
+    {
+      "name": "Upstream · b21b91f",
+      "commit": "b21b91f1d7fcd130bb3ce56a37446b4c8f72dc09"
+    }
+  ],
+  "draft": {
+    "path": "index.js",
+    "find": "const out = { createWarning, createDeprecation, spyWarning }\nmodule.exports = out\nmodule.exports.default = out\nmodule.exports.processWarning = out\n",
+    "prompt": "Node fails to import the named functions from this CommonJS file. Replace the temporary out variable with an object literal assigned directly to module.exports. Ensure .default and .processWarning still point back to the same exported object. Only return the new exports block."
+  }
+}

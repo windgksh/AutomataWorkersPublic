@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "snapshots": [
+    {
+      "event": "ready",
+      "observedMs": 8055,
+      "measurements": [
+        {
+          "worker": "worker-1",
+          "vm": "b2ea159a9a21c3fc3f229029d0d3af2fecff1895c6e8e496d0f73b1bc86b0dd9",
+          "disk": "bec90ecc0e94feedcebb08aa5eb0d8938ee94c070727bf17c0e61d9214fe5d10",
+          "point": "218c6dc0801301e6145e3344222f22875ee0aa3e9e7783b7b9f9e23e769aa002",
+          "started": 1798460790,
+          "requests": 1
+        },
+        {
+          "worker": "worker-2",
+          "vm": "beda54d2564b64ac4b73a30635ff7bedaa46d2a9aee7b32e7bd040ef323b1386",
+          "disk": "9686b93c58be153fdb6c5b24999754ceed975406c81b1a4c62227573d07f9c50",
+          "point": "b8d1afd414e32aaa95ba93a63defdb6dde67f31bc89e664c1781a2222c241d5a",
+          "started": 1798460790,
+          "requests": 1
+        }
+      ],
+      "answers": [
+        151,
+        302
+      ]
+    },
+    {
+      "event": "controller",
+      "observedMs": 7864,
+      "measurements": [
+        {
+          "worker": "worker-1",
+          "vm": "b2ea159a9a21c3fc3f229029d0d3af2fecff1895c6e8e496d0f73b1bc86b0dd9",
+          "disk": "bec90ecc0e94feedcebb08aa5eb0d8938ee94c070727bf17c0e61d9214fe5d10",
+          "point": "218c6dc0801301e6145e3344222f22875ee0aa3e9e7783b7b9f9e23e769aa002",
+          "started": 1798460790,
+          "requests": 8
+        },
+        {
+          "worker": "worker-2",
+          "vm": "beda54d2564b64ac4b73a30635ff7bedaa46d2a9aee7b32e7bd040ef323b1386",
+          "disk": "9686b93c58be153fdb6c5b24999754ceed975406c81b1a4c62227573d07f9c50",
+          "point": "b8d1afd414e32aaa95ba93a63defdb6dde67f31bc89e664c1781a2222c241d5a",
+          "started": 1798460790,
+          "requests": 8
+        }
+      ],
+      "answers": [
+        151,
+        302
+      ]
+    },
+    {
+      "event": "worker",
+      "observedMs": 30944,
+      "measurements": [
+        {
+          "worker": "worker-1",
+          "vm": "b2ea159a9a21c3fc3f229029d0d3af2fecff1895c6e8e496d0f73b1bc86b0dd9",
+          "disk": "bec90ecc0e94feedcebb08aa5eb0d8938ee94c070727bf17c0e61d9214fe5d10",
+          "point": "218c6dc0801301e6145e3344222f22875ee0aa3e9e7783b7b9f9e23e769aa002",
+          "started": 1798460790,
+          "requests": 31
+        },
+        {
+          "worker": "worker-2",
+          "vm": "beda54d2564b64ac4b73a30635ff7bedaa46d2a9aee7b32e7bd040ef323b1386",
+          "disk": "9686b93c58be153fdb6c5b24999754ceed975406c81b1a4c62227573d07f9c50",
+          "point": "b8d1afd414e32aaa95ba93a63defdb6dde67f31bc89e664c1781a2222c241d5a",
+          "started": 1798460790,
+          "requests": 13
+        }
+      ],
+      "answers": [
+        151,
+        302
+      ]
+    }
+  ],
+  "clean": true,
+  "digest": "8d5f789375e4fc97bd73e59361954e47e812fac888c7f8d3c9a1cdd05f7b74bf"
+}

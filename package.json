@@ -1,0 +1,47 @@
+{
+  "name": "automata-workers",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Automata Workers — Rust, Python and Node.js verification on ephemeral Virtax VMs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "proof": "node app/cli/node-proof.mjs",
+    "node:verify": "node app/cli/node-verify.mjs",
+    "node:revise": "node app/cli/node-revise.mjs",
+    "node:matrix": "node app/cli/node-matrix.mjs",
+    "node:triage": "node bench/node-triage.mjs",
+    "node:export": "node bench/node-export.mjs",
+    "node:agents": "node bench/node-agents.mjs",
+    "node:contract": "node bench/node-contract.mjs",
+    "node:boundary": "node bench/node-boundary.mjs",
+    "node:dependencies": "node bench/node-dependencies.mjs",
+    "node:trim": "node bench/node-trim.mjs",
+    "console": "node app/cli/console.mjs",
+    "aw": "node app/cli/aw.mjs",
+    "workspace": "node app/cli/workspace.mjs",
+    "start": "node app/cli/start.mjs",
+    "stop": "node app/cli/start.mjs --stop",
+    "open": "node app/cli/start.mjs --open",
+    "test:isolated": "node --test ops/check-isolated.test.mjs",
+    "coverage:isolated": "node --test --experimental-test-coverage --test-coverage-include=\"app/main/*.mjs\" ops/check-isolated.test.mjs",
+    "verify": "npm test && python3 -B -m unittest discover -s tests -p 'test_*.py'"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "6.0.0",
+    "@fontsource-variable/manrope": "6.0.0",
+    "ioredis": "5.11.1",
+    "lucide": "1.96.0",
+    "pg": "8.23.1",
+    "semver": "7.8.6",
+    "tar": "8.2.2",
+    "virtax": "0.1.22"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "prettier": "3.10.3"
+  }
+}

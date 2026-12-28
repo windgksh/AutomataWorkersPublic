@@ -1,0 +1,34 @@
+{
+  "name": "Review · npm/abbrev-js · argument handling",
+  "repository": "https://github.com/npm/abbrev-js.git",
+  "commit": "7d26b01237bea985524e6d46f2d9e21b658788b1",
+  "testsAt": "d7ef5a960c41fd8ae996fd8be697b0f1b90c8c1b",
+  "editable": [
+    "lib/index.js"
+  ],
+  "include": [
+    "package.json"
+  ],
+  "tests": {
+    "test/test.js": 5
+  },
+  "regression": {
+    "path": "test/test.js",
+    "includes": "test 0"
+  },
+  "timeout": 10,
+  "changes": [
+    {
+      "name": "Qwen 7B · first draft",
+      "path": "lib/index.js",
+      "find": "  let list = args.length === 1 || Array.isArray(args[0]) ? args[0] : args",
+      "replace": "  let list = args.length === 1 && typeof args[0] === 'string' ? [args[0]] : Array.isArray(args[0]) ? [...args[0]] : args"
+    },
+    {
+      "name": "Codex · keep multiple arguments",
+      "path": "lib/index.js",
+      "find": "  let list = args.length === 1 || Array.isArray(args[0]) ? args[0] : args",
+      "replace": "  let list = args.length === 1 && Array.isArray(args[0]) ? [...args[0]] : args"
+    }
+  ]
+}

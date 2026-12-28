@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "hosts": [
+    {
+      "host": 1,
+      "measuredAt": "2026-12-27T15:33:10+00:00",
+      "repository": "https://github.com/npm/abbrev-js.git",
+      "commit": "7d26b01237bea985524e6d46f2d9e21b658788b1",
+      "testsAt": "d7ef5a960c41fd8ae996fd8be697b0f1b90c8c1b",
+      "node": "v22.24.0",
+      "image": "docker.io/library/node@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400",
+      "sourceDigest": "902060c5a3da6c156d3db6e583173573730f4e676e38ea30aadd90ffced3602d",
+      "reviewDigest": "0e7ec5a3e1ff9bca9b7794a8b753a8396adba33b58b54486b6b01f2b8261bff6",
+      "status": "succeeded",
+      "contract": {
+        "taskVMs": 9,
+        "rounds": [
+          {
+            "scope": "83541e25528f2f2c26d2853b5bf115bef22ab52bd3a28ee00f40089cb501c34c",
+            "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+            "workspace": "a9915806f354a765bfc20a03bce6b314c3fb5c69ed81c0c3397a4745cceb49c7",
+            "status": "succeeded",
+            "reason": null,
+            "winner": 1,
+            "patchHash": "81ec92c755e1263918934f48b5665f527eaf7ab71198d590c37e6bf684bfc78f",
+            "reclaimed": 3,
+            "phases": [
+              {
+                "phase": "baseline",
+                "variant": 0,
+                "passed": 4,
+                "tests": 5,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48"
+                ],
+                "vm": "4a972744bcb9222b444f4cccbac36c7f6a2c4ec496bf0789137639055229a0ef",
+                "disk": "955c3367e2ba9f290bd67a14983cec64dc5ab088999a0a5590554e673ed72686"
+              },
+              {
+                "phase": "candidate",
+                "variant": 1,
+                "passed": 5,
+                "tests": 5,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48"
+                ],
+                "vm": "e908250a42fa05e9abac6aa3987369f67b385c3d3c5cb93cbf6dea5ea208ea17",
+                "disk": "f90dc30c466cbcd1a26a0f70bcc9e16915c89bed5827699e2fce4245f97095fc"
+              },
+              {
+                "phase": "replay",
+                "variant": 1,
+                "passed": 5,
+                "tests": 5,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48"
+                ],
+                "vm": "52242a7e91d39e73c80023e6310b721a5cd2bb1cfe0f5428d25be895650adfcc",
+                "disk": "995fd1e0ba6af5ad761edad9c07b01c3d1c3bd8cf720c563637764b9e3bb8a4d"
+              }
+            ]
+          },
+          {
+            "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+            "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+            "workspace": "f61ae1acc7e09e835c9b041a424e2e5b6490ffb9f9f2ac06c16e492c4b135cd4",
+            "status": "failed",
+            "reason": "no_match",
+            "winner": null,
+            "patchHash": null,
+            "reclaimed": 2,
+            "phases": [
+              {
+                "phase": "baseline",
+                "variant": 0,
+                "passed": 4,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "9d44a40440296338e5c9994d2c1b802a2e6923f524e370d78f8c3a230ce1e4b0",
+                "disk": "61da6182a5775659686f5b9347dde532a3063f8fdbb4130c587faa175b435ef7"
+              },
+              {
+                "phase": "candidate",
+                "variant": 1,
+                "passed": 6,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "6ef00ba411f1c0f25089ac1f2721a2cc2ae1886d99fd831f8d3f23d492b3a050",
+                "disk": "e458278c18089bf5e2e4045f617d825c3c7d4e2926827c9b8cc6c8281ba3ed40"
+              }
+            ]
+          },
+          {
+            "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+            "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+            "workspace": "f61ae1acc7e09e835c9b041a424e2e5b6490ffb9f9f2ac06c16e492c4b135cd4",
+            "status": "succeeded",
+            "reason": null,
+            "winner": 2,
+            "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+            "reclaimed": 4,
+            "phases": [
+              {
+                "phase": "baseline",
+                "variant": 0,
+                "passed": 4,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "374396918eaba2ef1312eaab47b2f08b759ac0004d7b05eabc5a7d7bbf4e89a3",
+                "disk": "89dd5e86c0c0e214b94c84b8dc0d45f95331a7e4da85c184cb6a18c0082c378b"
+              },
+              {
+                "phase": "candidate",
+                "variant": 1,
+                "passed": 6,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "4ee40f0a2c78c42dcbbc8cc7a8157c35038586fc1c3fbd3461f649a277b0bd3d",
+                "disk": "382a451ccdfe108b28d377e10c549a2840557846eb3803a505d6b1086292b7e2"
+              },
+              {
+                "phase": "candidate",
+                "variant": 2,
+                "passed": 7,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "52c146d08d113c0d733ba3cf5c46bf8a10a3041216402b0198db19e23a6d492f",
+                "disk": "f8ca914a55e884d62c3c417b8e34c0beb4e7efb8bea2136d680f513ddf71151f"
+              },
+              {
+                "phase": "replay",
+                "variant": 2,
+                "passed": 7,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "e0f162af12ef9aa6b6ed769232dd920ee3f30f8a94936f76fd30c01af98b86d1",
+                "disk": "452f271c7ea2f783a174bc5e2ea6fceffd1de55977717ee7260af9e41d6cb636"
+              }
+            ]
+          }
+        ]
+      },
+      "remaining": {
+        "machines": 0,
+        "points": 0,
+        "disks": 0
+      },
+      "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+      "noteHash": "b221d6515607ca0c614219e20fb143b09cf81d33c14bb04a5622b31fa7f29f0c",
+      "exportedPatches": 1
+    },
+    {
+      "host": 2,
+      "measuredAt": "2026-12-27T15:33:11+00:00",
+      "repository": "https://github.com/npm/abbrev-js.git",
+      "commit": "7d26b01237bea985524e6d46f2d9e21b658788b1",
+      "testsAt": "d7ef5a960c41fd8ae996fd8be697b0f1b90c8c1b",
+      "node": "v22.24.0",
+      "image": "docker.io/library/node@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400",
+      "sourceDigest": "902060c5a3da6c156d3db6e583173573730f4e676e38ea30aadd90ffced3602d",
+      "reviewDigest": "0e7ec5a3e1ff9bca9b7794a8b753a8396adba33b58b54486b6b01f2b8261bff6",
+      "status": "succeeded",
+      "contract": {
+        "taskVMs": 9,
+        "rounds": [
+          {
+            "scope": "83541e25528f2f2c26d2853b5bf115bef22ab52bd3a28ee00f40089cb501c34c",
+            "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+            "workspace": "a9915806f354a765bfc20a03bce6b314c3fb5c69ed81c0c3397a4745cceb49c7",
+            "status": "succeeded",
+            "reason": null,
+            "winner": 1,
+            "patchHash": "81ec92c755e1263918934f48b5665f527eaf7ab71198d590c37e6bf684bfc78f",
+            "reclaimed": 3,
+            "phases": [
+              {
+                "phase": "baseline",
+                "variant": 0,
+                "passed": 4,
+                "tests": 5,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48"
+                ],
+                "vm": "839980126828e88e98891e06fc8f0a4cdac8737c4b7e14e6599fa7dd206dfe7a",
+                "disk": "b90450814b79e391487e5f4f6de21a2cc68c70af913f234d5aa786f7bd09f982"
+              },
+              {
+                "phase": "candidate",
+                "variant": 1,
+                "passed": 5,
+                "tests": 5,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48"
+                ],
+                "vm": "c2fcf06705b8d8fd30bc7f5aa588ab051ebb90f50902d7d2aebc81d301f76948",
+                "disk": "fb191a666e69e39e0bce0a579a41dc08f6078a0073b979bd12ea272939df834e"
+              },
+              {
+                "phase": "replay",
+                "variant": 1,
+                "passed": 5,
+                "tests": 5,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48"
+                ],
+                "vm": "1d895880b49c9ae1379853438a481c597b933a3dd3fa39d6f0f91779a716f31c",
+                "disk": "5fc263e029815afa0d5fe44f3d164302a664386dd612f19ce565d5698e64ef18"
+              }
+            ]
+          },
+          {
+            "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+            "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+            "workspace": "f61ae1acc7e09e835c9b041a424e2e5b6490ffb9f9f2ac06c16e492c4b135cd4",
+            "status": "failed",
+            "reason": "no_match",
+            "winner": null,
+            "patchHash": null,
+            "reclaimed": 2,
+            "phases": [
+              {
+                "phase": "baseline",
+                "variant": 0,
+                "passed": 4,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "07a6dae1e21e7ef636305fa6baca4e01d09f0e15e65dd5032b4d895d1227b603",
+                "disk": "60edf4def0153895ed58b3c8c39b3dfc8ade5f07e1dd4bbcda7299a176806035"
+              },
+              {
+                "phase": "candidate",
+                "variant": 1,
+                "passed": 6,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "b833a03f70438cf7daedb05337f81f6f9dd45989374b48a7bf740162168c7f68",
+                "disk": "7dd1d7e8ea4ece8c432de097819884f34b50471e1f5179c339598bc67ba424fe"
+              }
+            ]
+          },
+          {
+            "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+            "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+            "workspace": "f61ae1acc7e09e835c9b041a424e2e5b6490ffb9f9f2ac06c16e492c4b135cd4",
+            "status": "succeeded",
+            "reason": null,
+            "winner": 2,
+            "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+            "reclaimed": 4,
+            "phases": [
+              {
+                "phase": "baseline",
+                "variant": 0,
+                "passed": 4,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "91c48be1868dca4ec2e22cbbd8dc3c5d803b1cee30ea856181e5a62ff360f260",
+                "disk": "b4c110571d931c7e6d6e5e504e01786097626d522eaa1391b5d128c9bc7900aa"
+              },
+              {
+                "phase": "candidate",
+                "variant": 1,
+                "passed": 6,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "a1f38c1700b2d71a15ae1a2f00cb1fdd9e9c2f248074f2955a60fd0d066426cc",
+                "disk": "21d76d49fde9e23df975680224a620a5d2478a76aaa25d76a6732b80364cf452"
+              },
+              {
+                "phase": "candidate",
+                "variant": 2,
+                "passed": 7,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "9afc6145aa5ce87f668a7abb9ef5defe3269f6541b04536ededa420661d451cd",
+                "disk": "e6b98d19aa92ad6e568b889fe200f8f68d4379e6ddd363299381644698b02aac"
+              },
+              {
+                "phase": "replay",
+                "variant": 2,
+                "passed": 7,
+                "tests": 7,
+                "identities": [
+                  "2c5bf78a4be828e3fabfeeaa35df2448422ec3535cd257760cd98c279b1b9d48",
+                  "700f508c87511ace301b528acaa5fc1df8b21787b8e31dde8b923c4ff017b754"
+                ],
+                "vm": "707c10fc3a00914cebed28ac48d2237a96eebcc183b3856abb77d24f956a807e",
+                "disk": "3d9e34ac0c89881124c4f9d606b1d5fc7396f04baca75fe88cec9e5c0bb055fc"
+              }
+            ]
+          }
+        ]
+      },
+      "remaining": {
+        "machines": 0,
+        "points": 0,
+        "disks": 0
+      },
+      "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+      "noteHash": "b221d6515607ca0c614219e20fb143b09cf81d33c14bb04a5622b31fa7f29f0c",
+      "exportedPatches": 1
+    }
+  ]
+}

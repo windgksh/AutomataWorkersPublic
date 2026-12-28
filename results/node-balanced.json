@@ -1,0 +1,1404 @@
+{
+  "version": 2,
+  "hosts": [
+    {
+      "id": "worker-1",
+      "slots": 8,
+      "budgetMiB": 2048,
+      "vmMiB": 256
+    },
+    {
+      "id": "worker-2",
+      "slots": 8,
+      "budgetMiB": 2048,
+      "vmMiB": 256
+    }
+  ],
+  "manifest": "cd8ad37ae0812769f71f2f570705cbec53f0bb5745c1be3e267d307c91f78628",
+  "corpus": [
+    {
+      "repo": "npm/nopt",
+      "commit": "9c341d2f1f166e8856a913ad111142f2319ff8f4",
+      "tests": 47,
+      "files": 6,
+      "input": "84d91a9f8ed926b9cdeba0524228be04d0838e7c30afa0da1c4b52dcd52d5c0c",
+      "identities": "04db0a789843836e7b98eb375966d62318f4537286b897896df65894f11a5f4f",
+      "packages": [
+        "abbrev@5.0.0"
+      ]
+    },
+    {
+      "repo": "fastify/accept-negotiator",
+      "commit": "e2e3213249cb80160cfbaa8fe9731421a891ec15",
+      "tests": 115,
+      "files": 2,
+      "input": "3fdbaaf70d7ed934590d6d8febfff2f23eb487cc6a46cb1eda3f9077010406a0",
+      "identities": "a902a8d88e54254523ed0e8bab4b47c866a6f5cc272f7c2d37956070c66fffaa",
+      "packages": [
+        "@matteo.collina/tspl@0.2.0"
+      ]
+    },
+    {
+      "repo": "npm/unique-filename",
+      "commit": "c84caad73118b013adb23e0b15931a04590f0ecb",
+      "tests": 6,
+      "files": 1,
+      "input": "e7d6684cd27863e5abf926b6a7b138952f09bd46c61fa7871a9d0cc988dbd84a",
+      "identities": "fe958b93a5e8ddfa52c9686f86f8cdf548a700b11767807785f480df089a4478",
+      "packages": [
+        "imurmurhash@0.1.4",
+        "unique-slug@7.0.0"
+      ]
+    },
+    {
+      "repo": "chalk/strip-ansi",
+      "commit": "a27c6e05e06318f47c5b2635597355d7b44d3361",
+      "tests": 11,
+      "files": 1,
+      "input": "312d8a089cb113877f8713fd685de5eee26024c96eff0708f585cdf881d69f0a",
+      "identities": "fa0aef15967ec1ed46b126dd6a1da02217546996ea03e17010a59069750fdac5",
+      "packages": [
+        "ansi-regex@6.6.0"
+      ]
+    },
+    {
+      "repo": "wooorm/is-alphanumerical",
+      "commit": "bd4d94bcd38af7d939bae991894c620d6814e354",
+      "tests": 1,
+      "files": 1,
+      "input": "7bdd8bc98797dfe7a8890ea633653d41d6495cbd7018f2795427b987e8cb4a49",
+      "identities": "974c2558999c6720221f4a44f3de99049dc41da3d0829f7074052679bbb1d6f8",
+      "packages": [
+        "is-alphabetical@2.0.1",
+        "is-decimal@2.0.1"
+      ]
+    },
+    {
+      "repo": "npm/unique-slug",
+      "commit": "4364badae72803448bc684c6879d1a3269d2dcd0",
+      "tests": 5,
+      "files": 1,
+      "input": "940fa25d22a86005d60813f89b7cd041bc2cf5c54f5d10f571bb8afce87fe4ea",
+      "identities": "4e6ce541e7065e01123f2679722e63e328ec1fb30a3812aaf0b396291bc6f522",
+      "packages": [
+        "imurmurhash@0.1.4"
+      ]
+    }
+  ],
+  "fetchMs": 1738,
+  "runs": [
+    {
+      "pair": 1,
+      "mode": "whole",
+      "elapsedMs": 2671,
+      "peak": 6,
+      "workers": [
+        3,
+        3
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 6,
+      "reclaimed": 6,
+      "builders": 0,
+      "direct": 6,
+      "receipt": "5ebb027f60cc33c9f410f3d34b4066bfc1586b01d33d8c6f6156bf89479a9bf4",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "a29f660e5a34d3af2da823f676b95b7e3cdafab091445f25024a108eeb9ca3f7",
+          "disk": "91947cdff16a93fa127f89c616e17d9af5537da8073ab2acb7cd82b2492c1644",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 275,
+          "runningMs": 243,
+          "cleanupMs": 201
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "80609eeb6721ef04afc941dcc5045e72568aa8896fd3b7f05fbbf5141fbba06a",
+          "disk": "0b207d13e953597bcdafd41b62b789d9812ce4bfca34b802da07bdad75b4b82f",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 287,
+          "runningMs": 257,
+          "cleanupMs": 204
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "ef5de3e3ffdb13863a2f4a3cc8641fd385e12c93bed9d1185c761c6abcee0046",
+          "disk": "ec49f3afc55ba1ed2a43a7d1dad76664dd21041ee5a8ff6103ecd23837a6884d",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 294,
+          "runningMs": 268,
+          "cleanupMs": 249
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "e63adac380a53d35bd274e66cc8ca66fdfe00b136f4bb4b0af2a8509d847fec0",
+          "disk": "bc7bd08a4d9ef24108638b85f1924fef85d47e1820a1a4d1978719073a038ae1",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 443,
+          "runningMs": 412,
+          "cleanupMs": 206
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "d93ec538c54c36aa65ad91920883610e8246a2d5de204dfb519135b68bbe954e",
+          "disk": "249ad2946019d7a165567c35f6349add5280a32993a48bf386dcc400e8876bff",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 418,
+          "runningMs": 389,
+          "cleanupMs": 224
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "f7c52732dc24a62f0c5fad954745e8553470ae6d90995bafb043796395d80235",
+          "disk": "5d27809d103af525c5b4c618e2bec1321d0f297c495afda08ec84659c36801e1",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 446,
+          "runningMs": 416,
+          "cleanupMs": 200
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "mode": "per-file",
+      "elapsedMs": 6792,
+      "peak": 12,
+      "workers": [
+        6,
+        6
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 12,
+      "reclaimed": 12,
+      "builders": 0,
+      "direct": 4,
+      "receipt": "19c860949ba6bb8ef67ffe765cd0b1de38ddfbf4789771f23dceef76a686a50c",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "bddd3481282f548695c17e44a7e044a6751000332e06a74dfd8723984b59a202",
+          "disk": "8a8386f8f81064049d7bf5577386066785e3ec227bee71d372f55c0e53296d9f",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 473,
+          "runningMs": 433,
+          "cleanupMs": 269
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "120f3e52771927ff899c2db2465eb0340034678b32356f97e90cecb3311c4783",
+          "disk": "0e801bc34080032b0f53b248757f20f369d5bf0f00afdc80966af710092f71f2",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 692,
+          "runningMs": 653,
+          "cleanupMs": 294
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "4abe6315b5e89b24c4142ae4ab2dc9f2649a828b2c8b6c211f662d129fd1db18",
+          "disk": "b068fa1e675feea49ceb49d91a0bdb1a3d7babe33e82ade871a12e709ae4149c",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 665,
+          "runningMs": 630,
+          "cleanupMs": 342
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "a606cdc099cb491c8b2158bace92109e40f9743411c4c9b5259e4ee47d56e115",
+          "disk": "ee5a9b1689ab42ec209181e6a75daf1a11f5a3ec11e8c2c973119d5ae012818b",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 5453,
+          "runningMs": 5411,
+          "cleanupMs": 172
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "feaeb528da738bf72fbb4cd9fcc079d59369bb046f8482ba41d1f3cf56bbca9d",
+          "disk": "fbde869b4e30de7431054585c701469293870d431e7ce7d129ad7cdf3844ec1a",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 385,
+          "runningMs": 350,
+          "cleanupMs": 303
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "9ac75628af714700f677a0526ca38e4a86ce6a052336df1ad713bafc802e08b4",
+          "disk": "6d6ae826a113a7befee8c4c904aa7b5e26f99ea4b95d44e224b802351611846a",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 361,
+          "runningMs": 320,
+          "cleanupMs": 322
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "80cdd443319497bc849126ef5a74d1cb25c4c18f2a5e7a744ad32f5d826e6f56",
+          "disk": "3283e366faf6fffffdd4bb18563b003e2c92d1ee234536e26c42b7f2a40eafe0",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 518,
+          "runningMs": 484,
+          "cleanupMs": 265
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "92c375f2da43cd12d54df8445d4fbe4cfef9824d60e490d12f94ec17bff65c1c",
+          "disk": "654fd63724eaf9ccb04d04b181a7d35cea506a5d49a8716af16870a86d90b0ba",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 347,
+          "runningMs": 304,
+          "cleanupMs": 210
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "3f4f7092e2a37d2f3d4469b49e40e392ad82b97302f04d354ae5b47f8b533a54",
+          "disk": "6c15c72c0a7b6b099b809a806637942212b5ab27272070654e3457b13e3527a4",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 370,
+          "runningMs": 332,
+          "cleanupMs": 337
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "4a5b27e2d718269e799245802c8f79a3295f3089c8be194550c494b11abc9dda",
+          "disk": "3dfba560e483292f212388a9107f7c486e7ac13017ca48fb159139011c354fb7",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 449,
+          "runningMs": 400,
+          "cleanupMs": 282
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "008293848ee1303d3f2903430bf78f92cc9e6e3f529bdb9ce7eee5a3fc5e82db",
+          "disk": "a63f00144f8760e59a8f568abcd80aaec55aee92f6994015626b3a24fb2c3c9e",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 415,
+          "runningMs": 367,
+          "cleanupMs": 250
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "4b691572d5c379e92b389027e7e4071e0d9c62b3003fe9a3b6fb3b24aaeeeeec",
+          "disk": "afbad5e3fd8e77e16a98f9fded24dcd51294c6c24ae8d1154ffc44bdaa649b34",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 614,
+          "runningMs": 578,
+          "cleanupMs": 218
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "mode": "per-file",
+      "elapsedMs": 3619,
+      "peak": 12,
+      "workers": [
+        6,
+        6
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 12,
+      "reclaimed": 12,
+      "builders": 0,
+      "direct": 4,
+      "receipt": "3c619ff0547e816c8d26a43643688a195e246e50ff296daa5ea155b9d5581f3e",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "0bf9c28945c8c3039399264c05ea140dee5c6934c94e90adb385a47310158082",
+          "disk": "9dfa4bdd618104a31ac7ce259942a255a3d750bbc459b318cb63f6c3c2adab75",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 667,
+          "runningMs": 626,
+          "cleanupMs": 204
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "4524f6046153d1798e98d9447849cde646c8259a0e9f8fa94f0d5cb30e44ff89",
+          "disk": "c88e3b7c167342aa07124ba3957144173fd31118e54e62a78a4c27d43e0da590",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 492,
+          "runningMs": 438,
+          "cleanupMs": 422
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "0ee6f522b30fa35c65556040115be6d643f01532e9e2ad84039c31f79b10b7ed",
+          "disk": "08732076b4392fa818b6430dac512d62e539924ae5f4d7647112591c813747d8",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 531,
+          "runningMs": 480,
+          "cleanupMs": 326
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "bf67c67b8c6b72c1717999338385b36ea22f6f907145d78208354960bd1eb50f",
+          "disk": "24836f6cdf68976ce1db7773e9b4e94e3b7f109ea1954759c956b44fc65f12e8",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 626,
+          "runningMs": 578,
+          "cleanupMs": 262
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "94b035e37b3e0236ff80f4ef454eaaad1517a454f4ff7f4cf039a1d459570745",
+          "disk": "e6cdce673885f4a1ecefdcb8c68b1fc2683562c06bc511af4bd91ae2ade77c89",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 532,
+          "runningMs": 477,
+          "cleanupMs": 298
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "7526c5e7b33fe7ced89fdc2110963ad0f9a52565d6b222e804ecc59f8e4da039",
+          "disk": "b6437260aad2a64ad135e8b07d227822842ad0fd4e3e2c8d9534292d12e5e695",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 517,
+          "runningMs": 468,
+          "cleanupMs": 335
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "7d7045bf6d929128f5bbdc363bb7a344f80af84e1829b416d62785551212810e",
+          "disk": "98c5214639280058ab45c282570e674fb8e6fc97cb3c2365979b7ac20261bb7c",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 604,
+          "runningMs": 560,
+          "cleanupMs": 313
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "e367e464c046a79196494cad54ecfbfbadcb4f99845b73db23d4e116855e1bd3",
+          "disk": "a18134e199911bb15ea368d358929bd927a93260e966549a1258a72e1e2806c2",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 277,
+          "runningMs": 249,
+          "cleanupMs": 362
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "7a99f9036737ea40c4c7198b41490a9ab3ae8de5e706243f158b2414b69ddec1",
+          "disk": "9a561b274dece2148854d980c9bf3293a43344fa56c4e5f89a420469922f68c2",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 533,
+          "runningMs": 489,
+          "cleanupMs": 426
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "a1af171d8f7b28073f85540ccfd5c61260a09393c2ab23dd16141473941d52e3",
+          "disk": "57177533e6fa38fad173a32862b24d622fe1ffdf701921f9f3731fb3beaf1f23",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 523,
+          "runningMs": 476,
+          "cleanupMs": 251
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "966fcafbdefb888f7af363d3b385c1197c7782824c58cca67719b9d3bd63cca2",
+          "disk": "17ac077dc14afc9c3ff49a7e691bc035767efd4cd6ea1b3a4da2667c7e0420f2",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 550,
+          "runningMs": 501,
+          "cleanupMs": 341
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "e6a191354877ac56f33be23f9fcb9e7b7a5a532fa3800bfd217b1dde7c6cd439",
+          "disk": "0c51db4183322d763219e98e19772d9d60c5ca06833a67275ae7d4ec73d5c34b",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 688,
+          "runningMs": 649,
+          "cleanupMs": 287
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "mode": "whole",
+      "elapsedMs": 2515,
+      "peak": 6,
+      "workers": [
+        3,
+        3
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 6,
+      "reclaimed": 6,
+      "builders": 0,
+      "direct": 6,
+      "receipt": "076cad9fc610e9a0e9effa05122497f4143fe1b6edff182c5013fffbe81cc16c",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "9e197758d712b73cea0636e3851251519e9489ecf78181ba51b41882b1ca0971",
+          "disk": "a3612b54a21e9ad37e9ab59b658ab572d23c45394ef8ef22d58940c06c3bb64e",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 213,
+          "runningMs": 195,
+          "cleanupMs": 199
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "524ebc19fa1073db875dc59f2e213e04c593334668fb94baee97b6cbcbebd991",
+          "disk": "2c183dc670cc35e747afe1e50e86da20b0cfc2a2d5dd9be21312f66d58ef04cf",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 335,
+          "runningMs": 306,
+          "cleanupMs": 210
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "52505d2967b416cc1ae5eb618d1c07e6a0403e7a8434fed8a8ed5d9deb7ca509",
+          "disk": "30e0e3c6f435633fe6424f6b68e217b7f615e6683bd5fbfebe7a03449f5bf672",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 338,
+          "runningMs": 309,
+          "cleanupMs": 205
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "5545c0273def268d62ab40b54d159f6540be5b799aff65767bc90aeb5483a4bc",
+          "disk": "2ac72248d9c6216bfad0c970e27dff821059e0b017cdb9d2860cd83d0c33a93c",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 292,
+          "runningMs": 275,
+          "cleanupMs": 220
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "3b76f979e51f929af17caf658c9024f0dc4d443cba694672c393651bb0d83100",
+          "disk": "1fa239029d196ff16a8d6004dab08384687d17c902d7ebc73d1c943b3106cf2a",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 192,
+          "runningMs": 160,
+          "cleanupMs": 255
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "825ead10d042465d8056253367deb7359132c36262f1335edf79e421bd3f914c",
+          "disk": "dafa8252e824f8f9cc83c8447ad6d2f019c46b7bfe4fe141f32e130b40f29fa1",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 259,
+          "runningMs": 229,
+          "cleanupMs": 237
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "mode": "whole",
+      "elapsedMs": 2546,
+      "peak": 6,
+      "workers": [
+        3,
+        3
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 6,
+      "reclaimed": 6,
+      "builders": 0,
+      "direct": 6,
+      "receipt": "dc9a83e8e324b5986a5bb4861aad1ac2fcecacd0d234a49c7edaf40f09723fc2",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "55d5f2c7ab7023201d5cc3124bb3b6dfcbec27a3b02f720275aea1f07bd5103a",
+          "disk": "db3b8eb67ce7162768054b8cba2c7200cb0a43b2f7d829c86ad433fd5520c402",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 286,
+          "runningMs": 258,
+          "cleanupMs": 194
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "a128842a25bcf7a186f78129085ea2fad548418bc2377634a613ab6c1dde70fa",
+          "disk": "b8ed352deb5937b27cb8ba426950bc3f330dd5c2c2d74c841755f1340556cd7f",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 222,
+          "runningMs": 205,
+          "cleanupMs": 246
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "2a43e13b9a69a12b4a9864912d5aef0a351970323a46a98e7855a11f87ae1a64",
+          "disk": "5b9e3acd13dfc2575a9804b46df12bd4c83f275fc21567eeb08444beb75972e7",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 305,
+          "runningMs": 273,
+          "cleanupMs": 238
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "b8351bfc4d2d025dba6414fe18a4ea4ed182d76f2b0bfc304e7d2db8f6d0fac2",
+          "disk": "c397ad0b298e5c8c7a9fee2ef2ca8bc6e213c695cda50d456a0dda5d46d2693c",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 299,
+          "runningMs": 262,
+          "cleanupMs": 256
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "71cc16151b78cee62457ed5592aa7d725e4fe83c72488efe56206c2b7ce0a70a",
+          "disk": "e00a2bee65200e33417c1942e8ccbce70f0a7d4d658fc36611ba869584d128e3",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 228,
+          "runningMs": 207,
+          "cleanupMs": 227
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "edd973a22e215af9895ae70f1e7e740efb00f1ceb93f00637b87e307d9a74a2b",
+          "disk": "33b3875fc00b8a37a96b7af000a9d76c92ebb44e3ff0a57b064528c48df75024",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 203,
+          "runningMs": 171,
+          "cleanupMs": 248
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "mode": "per-file",
+      "elapsedMs": 3875,
+      "peak": 12,
+      "workers": [
+        7,
+        5
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 12,
+      "reclaimed": 12,
+      "builders": 0,
+      "direct": 4,
+      "receipt": "57e62f9d10c2c36470cd4eebbc5bbe9f0e8dd44becb1bc88a063244a6af31580",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "b8c689bce236f4e79b7740ba1cbd361f2b418ddf4596d97ec29ea109ea82b2ee",
+          "disk": "c210344c9351f23daaa065e11afc81dc47b71cec27493ff1db922d9745d912b0",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 747,
+          "runningMs": 708,
+          "cleanupMs": 255
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "4446188b5b2af7c3315b4efcbdd424a0a586c9e2d65decb0e0ff0def2fa3c13f",
+          "disk": "f431de405b46070c60df73fd71961f1681062a089cbf4d85f146214767ff9798",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 575,
+          "runningMs": 528,
+          "cleanupMs": 336
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "4eefd41fcdbd1104def39e51f43176cf73a2cb803610a7067aedb23398961365",
+          "disk": "4640a830e95a1f0b66a4031e82c9de8efe8043c18c40f7e8439128e609e7676d",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 436,
+          "runningMs": 397,
+          "cleanupMs": 334
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "91fa31ea3276a86865ebeec5c92c1194cd50e4b1ba2303d16cfc524065b98d30",
+          "disk": "4c3dd770e57e3e4b532ba08c80736ff3cd72eca0aad101a22407f465e78331a7",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 603,
+          "runningMs": 559,
+          "cleanupMs": 286
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "f939eb6a28c030d9eb2716b3ad0f7a5b00ca1b0f186d237cef517ec96202c895",
+          "disk": "1dd073adaf68031c144cd9116c11b69a9307d731473ba553e3a5397ca1f2bf80",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 443,
+          "runningMs": 395,
+          "cleanupMs": 316
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "5c061021c32da1ab61b470620dcdcfe49a48d9e38e7a2c58895e2ac9f4f36362",
+          "disk": "075c47ac1bb7c2b555cc9f9e5c56ce6e58500973012c3bbfe5e22e096182b673",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 555,
+          "runningMs": 505,
+          "cleanupMs": 333
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "0328c620d80afb9f4edfdc754cdb225d2ce3bd370703012f673fb2601b1ee04c",
+          "disk": "c655248e6dd7b66e06b5df5ae45f354b3513ad396d3fb8bd0e2427d01b4b3398",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 454,
+          "runningMs": 414,
+          "cleanupMs": 213
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "e20bbd8d52d8a0241a8cae717ef81057e86e59ecf668784629ebf0883224651a",
+          "disk": "afcc1dfd7b7507de1b5c9a4fc7c47f5389c7a16705f170368081bd0e4ea851f1",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 466,
+          "runningMs": 419,
+          "cleanupMs": 216
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "051adfb3053256bd38bc06b7225c07d434af7837c4d4417b71fcba3689a84f3c",
+          "disk": "f7259562a9411dcea219312415470a22c2b4dfe179f6b37a15fa44ccb6bebf5f",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 661,
+          "runningMs": 621,
+          "cleanupMs": 265
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "c0128b307c0030407afa6a3889466b0c0f83ba786debb17d2ea0a46fea560ced",
+          "disk": "bda853394662046cbd948bb858e1e3c943e5b5bc4cc09f5a578f3b821e453a63",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 505,
+          "runningMs": 479,
+          "cleanupMs": 217
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "3bac55eb6ffc97db8b190c946d6294c60bbfc1087e119de79e23e555eb4f0d82",
+          "disk": "78ae0bf095a2c329cf32d642998c63e1cfd297f7ee3c7ee886b8166220e82ccb",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 522,
+          "runningMs": 491,
+          "cleanupMs": 308
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "64bfcf8bdadc2cb029e95421c591198aeb42d2379c4f1742788bd1f98fed4b8e",
+          "disk": "4dbeabb2760d452d499d346177df77d7046e1cfdd04ff64829469ab92befa025",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 553,
+          "runningMs": 519,
+          "cleanupMs": 230
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "mode": "per-file",
+      "elapsedMs": 3418,
+      "peak": 12,
+      "workers": [
+        6,
+        6
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 12,
+      "reclaimed": 12,
+      "builders": 0,
+      "direct": 4,
+      "receipt": "8b6e3774b8be842fee3579b3a388cb44823835ec09be1f3b666d116d40666603",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "a594e96bd829c1583664cba99f4263c160addc694dcde21e6d35fe36b941efec",
+          "disk": "3b4625da98b7f55dba3b7e498574f72f47a635e27130917629cc42898a599e79",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 242,
+          "runningMs": 226,
+          "cleanupMs": 323
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "f6acf92fd2f69d7c4045f9fcab564f91c2ccba2f5761c9f2a99a279ea7f9481c",
+          "disk": "ece86b4e24c3e107b6ff044da064d3584505d4513d0feef80e9ed15070c22972",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 619,
+          "runningMs": 572,
+          "cleanupMs": 256
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "f3150de3c67f6b6d691fbec8415a56fd2e659121a52e5b383238b1fc34c1c36f",
+          "disk": "6af8b04b72f3f10f39b9baa0190671927636af6267eeba2bf3a71b16eda060e6",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 480,
+          "runningMs": 429,
+          "cleanupMs": 377
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "5fffd9885d307da7727324354883043e4147493a3cee84cea75c9e720c74fa43",
+          "disk": "071074f8dfc6cd77bb4fc4ffd1b36c77e0c4d617d9e45c5741c6a7876ae601a6",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 621,
+          "runningMs": 577,
+          "cleanupMs": 412
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "20c723cfb5f666915bc91ce7a468731aa9d182d13b3dc21a22ecf6739d894f6a",
+          "disk": "cd41cba274c55de9af9e612bd42212d41c1fc54c60c6d34132424827e9030d45",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 435,
+          "runningMs": 382,
+          "cleanupMs": 321
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "4c202306f09f0a47abcf68a427ee6e134501a4b9c6daf3b9556a247baca2b229",
+          "disk": "942aba39610fa764eb6eec5403a854c4df8f9b4a66155a907a78524c6f5d9921",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 432,
+          "runningMs": 377,
+          "cleanupMs": 330
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "147b7f3575399618bd1d4da5f85ad0ae89977991dd593db85964fbbaf2310d7f",
+          "disk": "51f95223fb3f17160cf2ece095ef8a0c8887057660857d53163740b9fb1f50d4",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 459,
+          "runningMs": 414,
+          "cleanupMs": 338
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "ec11020774cffc0d396811796a2b3f5565dc3f757634c017676d3ea4b74351a6",
+          "disk": "3a300d6355ff85d46d3e01339e6a5aa901736eeb69d951a551665b1ff2913fb5",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 640,
+          "runningMs": 586,
+          "cleanupMs": 268
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "05d4b0dae2fdc6ca6bd2fa8425243a4b7e751b547760a942aa574ce2bbe4420d",
+          "disk": "460ef723a8b138ec377ea095302475fab4439b9e5d0f16e5e61ba73fe5e1db21",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 581,
+          "runningMs": 526,
+          "cleanupMs": 422
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "b171dcdb13fee41e57786fe67070823836a8e8491e4bbe4df0679f728094582c",
+          "disk": "28388b5afab81ee49b5b8ccf6bc8006a085f7abb374fb5afdbdfeb9627ab155a",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 618,
+          "runningMs": 571,
+          "cleanupMs": 217
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "2c7d6557d0c1ec8dd290923f1c6ef2fbc1c1f5340a97aa7384dc2d689db44626",
+          "disk": "a9fe08669856c5773a982cc617b4a1a24f1a7543f424c7d9743aa2ae9b85b1d8",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 685,
+          "runningMs": 638,
+          "cleanupMs": 230
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "4ce454e72ccc83229362c32143b38122f7c04aa2c672859aa7a7cc7e9c89729c",
+          "disk": "178a0ea883ec57db44e8aa194b466a388d3da560b23a38bd4c27579777598484",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 595,
+          "runningMs": 570,
+          "cleanupMs": 210
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "mode": "whole",
+      "elapsedMs": 2426,
+      "peak": 6,
+      "workers": [
+        3,
+        3
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 6,
+      "reclaimed": 6,
+      "builders": 0,
+      "direct": 6,
+      "receipt": "526513af4dd235efcc16139a3948eb50db1847e6a44628c1c3aa37e450b92669",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "b9c64af289043a120df044d987a94688f3b5081094c3b511884df1f5311d8c8a",
+          "disk": "df76b027b10673f49e5f986e2e0e52c7deae71da747a70e62ff111ddb093fb45",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 334,
+          "runningMs": 312,
+          "cleanupMs": 203
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "917929fc0af5ac97bf00aff27430af3c0b1493624ed471e3a341697e47977857",
+          "disk": "b2504d1f4db3aa36dce4c477bbbfc5de9b018243d70faf3dc762d77c9b13b169",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 249,
+          "runningMs": 223,
+          "cleanupMs": 214
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "ab42de2890305ba8e8492c1049d61780e8c8231a87b36f6a6972fad470c1baec",
+          "disk": "25b124b20b2653a4e12328e8a0a8dc20ba89a0e67d113f5d8abb8962fd47454a",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 378,
+          "runningMs": 342,
+          "cleanupMs": 208
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "249ed78820ea397b3dda1be02facc8f0b38016a4c62f0064c447efab210ebcde",
+          "disk": "c8710a5586acf56ea71f4fd0f1a93d7e9a500a36c98d78a2dc6f3c92a5fa5b8f",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 260,
+          "runningMs": 233,
+          "cleanupMs": 242
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "4bed067dbc998e341bba22e75f659d5f8971dd323c9e9ecb361db8d2d58b058c",
+          "disk": "abd6f2cf1592ddcd50794014ed6500311c3b4ec9b2a47b72ddb08d5eb1cd87fa",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 341,
+          "runningMs": 314,
+          "cleanupMs": 233
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "7bb059c594e966129413bf45ddd9e557e7ac7bb195dd3c047f69c9b25e58432a",
+          "disk": "10090f210afbff31ae450b43390cc633548d581c45e1b1bfc905c0914bf88d10",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 307,
+          "runningMs": 280,
+          "cleanupMs": 215
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "mode": "whole",
+      "elapsedMs": 2571,
+      "peak": 6,
+      "workers": [
+        3,
+        3
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 6,
+      "reclaimed": 6,
+      "builders": 0,
+      "direct": 6,
+      "receipt": "396d25ebcb9fe2802dd32445f0f2ec019282938838d5181faee261957157a4a8",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "b527dcb1f5627f583560481b66d0a02546bc5b7fd0bd939731377e3a04bc9256",
+          "disk": "2ae1666b3231f9554ed4515c35763c5a00272fd1d6f1d7fec84f17d1ef2905d6",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 232,
+          "runningMs": 211,
+          "cleanupMs": 200
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "4090d0577b57c52d592a32216e1cab11a67088c250205d69762d2835fca14270",
+          "disk": "e6457c41bec347b206b89e0757970d7294a55211e9591d26a7db712e5e4e203f",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 316,
+          "runningMs": 290,
+          "cleanupMs": 195
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "78d2dc02d70f1912e2847cea74a6b49486c37263934aa2acdf1555d67be53d3e",
+          "disk": "5058dd8a52882a42ce647e5e41b20f1bb2729efaf07792239fb582195df9d0e8",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 277,
+          "runningMs": 255,
+          "cleanupMs": 200
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "66e0277717da548ea657bb826e7ed049c6765dcf21370d96f2b65009affde4ae",
+          "disk": "91a69ea3203f61650a12954098541b89a8c62e4d9e0f9c2c6d721e62e60dec9a",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 328,
+          "runningMs": 302,
+          "cleanupMs": 247
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "2f84c037be4acab204021070b98e1ae7688d72f9681e156f1ced4b40ca82bbe2",
+          "disk": "9f65f10885816eeb2a211c033a0ae74efbf72f6ac18afc0ea8710f969d364bed",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 196,
+          "runningMs": 175,
+          "cleanupMs": 194
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "ea1a3e7d92af55fec43e865fcb013050b2ba8ffb8daeeba7b6e0090fba838d66",
+          "disk": "f5fade3c156c2bd64836484c11a52dec0fc007201a803122886878e1bffc60ca",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 207,
+          "runningMs": 180,
+          "cleanupMs": 224
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "mode": "per-file",
+      "elapsedMs": 3273,
+      "peak": 12,
+      "workers": [
+        6,
+        6
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 12,
+      "reclaimed": 12,
+      "builders": 0,
+      "direct": 4,
+      "receipt": "8f1862f21b459b940192ca4e35dd27dc5eb217eda2fa4fde9195eb9bd7a690d8",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "69593f33a5841d3f36d36cd9036b00608bc82b1e5f8206eb41edc7cef519c999",
+          "disk": "5673572d62ee8d7aa1d956be704b5f19bf5952398216c3ae4d6fe79d1a26c7ae",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 483,
+          "runningMs": 430,
+          "cleanupMs": 324
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "294dcf3ab264b69c844b88d3c95025d9df44006ed825bf16cafb16a5ab219a26",
+          "disk": "7592b4614d7d667ab1a905b1dca7ea648d76fbaf02dbe4520e59d405f2caa353",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 415,
+          "runningMs": 376,
+          "cleanupMs": 271
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "f126ef47b61edbd82276657ea77473f48e3d4eb8fff7e1ffa5d1115eaa695d2f",
+          "disk": "165328278c24dc77826852032ad2de8dcb33c866a72bd4fc04a4b1f8e6dec7e4",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 477,
+          "runningMs": 438,
+          "cleanupMs": 261
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "eb0d513f133329994911dd8e19952f646577583f0f886ab183e43f1ca86e8633",
+          "disk": "90a8db9dcb37a533a116fcf495844e140488b876ba3d1f5cb8a87ac944a854e4",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 540,
+          "runningMs": 492,
+          "cleanupMs": 393
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "e7b18ddbe98b8a77488a48a03cd9fb75dc1defcfd3a21450cb533f584dd7a484",
+          "disk": "f49a99124e46e9aef1b72736f5dbbf7b9dd07af649ff15e77f1cb19e252740ff",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 618,
+          "runningMs": 571,
+          "cleanupMs": 349
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "ea57637eb7471940371735b11dea1b47fe8e63539e508ac34b13f8e12101c23d",
+          "disk": "219e62a039ace491673302720120c8432a4b3d76d700d4f5d657b4da22671e9e",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 571,
+          "runningMs": 525,
+          "cleanupMs": 310
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "4101571e3c8a77fd37bf9d5b0843df16a5c4c378a655ce8a08d4ebf36529b245",
+          "disk": "58ee30e8c7a8f118d7f094276e144ce4ed8e442e0ac07148ef3de17c6b9f9b4e",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 521,
+          "runningMs": 481,
+          "cleanupMs": 220
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "8f3278ca737ab77f80ff275cfbca0c316ed39931028d94fca0931e309972a731",
+          "disk": "8eeedff031b791b6c222a1f2435f16c75ba9760b92b213b985133e67c6cb22e8",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 538,
+          "runningMs": 489,
+          "cleanupMs": 338
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "a393082f38ab4ad21739b9c284c1b716dc1e21635b1d13b31df538302a17602a",
+          "disk": "a332c51c1b991c727e4bd88e895ab690954a08080d7ea8853cc2805dd8652dfd",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 491,
+          "runningMs": 453,
+          "cleanupMs": 280
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "440d14c8def2047339113d195709e1d234bf4ce9c55cf21187ae92ee119f0b17",
+          "disk": "d5917a0b93586e842de9683cae82d9a85779d0cd078b4e9a1dde2f5ddd8f97f7",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 731,
+          "runningMs": 688,
+          "cleanupMs": 208
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "699784da1f6d0789bf77aa7a0c729c467cef152f212c9e6d30bc166c6cf1c196",
+          "disk": "3be2813f45cbe9916995944bc741787a06d52130e17124179efcb66f7e52e217",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 787,
+          "runningMs": 744,
+          "cleanupMs": 195
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "d76fe5f94b1e72e04059030d577d26add063ceaff5aa78a58a1e8d6af3fcb5d4",
+          "disk": "5c7e0f9221c53bf133fd56306a3cd35442970a02e4da0faed98632229092ee7e",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 487,
+          "runningMs": 466,
+          "cleanupMs": 260
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "mode": "per-file",
+      "elapsedMs": 3429,
+      "peak": 12,
+      "workers": [
+        6,
+        6
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 12,
+      "reclaimed": 12,
+      "builders": 0,
+      "direct": 4,
+      "receipt": "af97c7c216ac5528bae3670803e4557e045128f2299acd3a769a66a8da643ac0",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "705ee3ae790ea1e736cf0af834e15aca4712b84672a281654086ae883e28ff22",
+          "disk": "688444fc36ad0af51a52a9fa1491aa142d9a74df0bbdf60b6793fae6c95d2922",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 683,
+          "runningMs": 649,
+          "cleanupMs": 315
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "0e700f8af9dc3b2281bab6da20eda3764c4987d76d247132835d4cd5ddcd3eda",
+          "disk": "37eaa7cff09ac927b5be7adf3c51494cee98794c05ae3f1ec9a3a4e6df5941df",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 479,
+          "runningMs": 447,
+          "cleanupMs": 327
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "5ae448065a9bf48a2207a6fdbddeeb1f09752255f4b11b9a1c94879e175459b2",
+          "disk": "0125d86cfe2865fbf908d48ff74476e5a02e4f186bcc8e25b50add3c3a4a7362",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 774,
+          "runningMs": 731,
+          "cleanupMs": 282
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "32dda521db4aa09ef46e8d84c4d2df111d6e705aa28c558596e1566860deef55",
+          "disk": "1c7247b40b2ab45653cc847e1cdab61120b1110add9c488f668f0d3ade45594f",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 441,
+          "runningMs": 400,
+          "cleanupMs": 264
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "03551fbc45182bb4da5c71a2c00df0ce9284ecd12856a0766836df358f3a1180",
+          "disk": "4cc0282515737d697e1afd6e7eaf5a2c281d9739875598f90210517fed773fc3",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 632,
+          "runningMs": 591,
+          "cleanupMs": 298
+        },
+        {
+          "repo": "npm/nopt",
+          "vm": "ca28b99b5884d8fe2128f759abac454f2c026c7ad628cfa7eb44e3628c51cb1d",
+          "disk": "07500faf72d465f3dace8983e5852ab8e6c1bf70c03acec419c96c671b8ec5e1",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 687,
+          "runningMs": 646,
+          "cleanupMs": 360
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "f343ce31c9e0b61cb0cdf6eb7f99be269ba88bd788ade9411474f088eca885c7",
+          "disk": "45ed09b2e2f6fb1a3da4a88845f94be855d3ce84c7a27b97d4a2311e208694d5",
+          "worker": "worker-2",
+          "cache": "hit",
+          "startMs": 627,
+          "runningMs": 594,
+          "cleanupMs": 296
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "e69b7cb65337d0ef905a2e49062dbe7196508392d5d11a5e8e7a23291b04bd8e",
+          "disk": "1f402643694e12df09a006b7bb50838fb7e53a640c128eafeaeb1b6fd92f2939",
+          "worker": "worker-1",
+          "cache": "hit",
+          "startMs": 684,
+          "runningMs": 644,
+          "cleanupMs": 186
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "a059b22ecd7b8601a7287d85d4adb78658a9aeaac8b33d19a6f2313e483a5b28",
+          "disk": "260194d8b06bd3b3e656ff69ac805fe9f20c9046d365f9d2e13f45ab7e5941a5",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 421,
+          "runningMs": 387,
+          "cleanupMs": 321
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "33fb2687ffc9f915dc2b6ee5f4bf68989f9571f785e03c27558c672613b2037a",
+          "disk": "aa39f6ffd919adf841f4e04ee66d511590e841927186de3e50403f7784e58ffc",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 466,
+          "runningMs": 437,
+          "cleanupMs": 191
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "410af13d74fbf427bb6c668e899a4dad5352bc4897c653a5c98b1f0a333f7aea",
+          "disk": "facd42b93e3ce5a47dbd5c4d4f0b8c2d5c06a9c4c496759e60730349204d6d67",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 532,
+          "runningMs": 504,
+          "cleanupMs": 211
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "ea4ed1b6a93f03884e6a6d3c142e9e1a7f52e4ae7c97dc5066a32aa573858092",
+          "disk": "eadfba998a9e28de2f01aa4937acf3e91ab5e750c3af4706c0ed7eb0b23af05a",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 649,
+          "runningMs": 614,
+          "cleanupMs": 225
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "mode": "whole",
+      "elapsedMs": 2769,
+      "peak": 6,
+      "workers": [
+        3,
+        3
+      ],
+      "tests": 185,
+      "passed": 185,
+      "taskVMs": 6,
+      "reclaimed": 6,
+      "builders": 0,
+      "direct": 6,
+      "receipt": "976076e56a8c9af1c766b19ebe979cd220d8e7219a9b169d424f348937820fd5",
+      "tasks": [
+        {
+          "repo": "npm/nopt",
+          "vm": "1e4444f02b89db171fcb06702cd3a03313ea05f4d8cc6ed6882630527eda508b",
+          "disk": "6e20931503a645693ee07dcb39e2ed0b2a23c8491f6af6ed196edc87229ef3dd",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 486,
+          "runningMs": 458,
+          "cleanupMs": 183
+        },
+        {
+          "repo": "fastify/accept-negotiator",
+          "vm": "d43d8dd8d76a9d5764dd8ddc556457e5831ba536401e98da4ab211a74df4d544",
+          "disk": "b9fe710f25e3d1820011d34d40a854a98cc3fe919b6504b7ec36b600d5d0bb90",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 336,
+          "runningMs": 311,
+          "cleanupMs": 197
+        },
+        {
+          "repo": "npm/unique-filename",
+          "vm": "831ef9a847ef5a6fb034da7fae1504f0e19111461d33406b1620e84516b65256",
+          "disk": "658838e6b050bc83ca193b6cad90ad0607099dfd053b89da01e09a139fa06c12",
+          "worker": "worker-2",
+          "cache": "direct",
+          "startMs": 253,
+          "runningMs": 229,
+          "cleanupMs": 225
+        },
+        {
+          "repo": "chalk/strip-ansi",
+          "vm": "7c9fd43d1c46307701e3c250c19cd80beaa352817348bdce7d344263ca0bdf30",
+          "disk": "0e359d561562aed3d96f9fbe5e7cded540bcc9b37b78176e9a813a121b87e4ba",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 305,
+          "runningMs": 278,
+          "cleanupMs": 235
+        },
+        {
+          "repo": "wooorm/is-alphanumerical",
+          "vm": "10b091b7d20449301bda791ec1f69482324fba5fe89d8e49e68e4a8cd967bc5f",
+          "disk": "eb799cfb00a8b3bcf5c2546cfe61f5c06a9c02a169ea0eb747f35519d8863002",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 341,
+          "runningMs": 309,
+          "cleanupMs": 266
+        },
+        {
+          "repo": "npm/unique-slug",
+          "vm": "e949e11d711ea507b80993af4d30d492373f34eb4d743d9c317551082e570217",
+          "disk": "407031161898d8d4346b3bc17c2437fad2e0f8ca5347ec8d9771f9fef1610849",
+          "worker": "worker-1",
+          "cache": "direct",
+          "startMs": 318,
+          "runningMs": 285,
+          "cleanupMs": 237
+        }
+      ]
+    }
+  ],
+  "taskVMs": 108,
+  "medianMs": {
+    "whole": 2558.5,
+    "perFile": 3524
+  }
+}

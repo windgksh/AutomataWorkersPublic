@@ -1,0 +1,624 @@
+.wrap {
+  max-width: 1200px;
+}
+.headline,
+.back,
+.eventDetails,
+.selected,
+.rank,
+.fine,
+.clock,
+.eventText,
+.retry,
+.controls,
+.statusBar,
+.ai,
+.license,
+#job {
+  display: flex;
+  align-items: center;
+}
+.headline,
+.statusBar,
+.fine {
+  justify-content: space-between;
+  gap: 12px;
+}
+.back,
+.license,
+#job {
+  font-size: 13px;
+  gap: 7px;
+  font-weight: 650;
+}
+.back {
+  color: var(--muted);
+}
+.license {
+  gap: 14px;
+}
+#launch:empty {
+  display: none;
+}
+.importer {
+  margin-top: 23px;
+  border-radius: 13px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  padding: 15px 18px;
+}
+.controls {
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.controls button {
+  font-size: 13px;
+}
+#inputName {
+  font-weight: 650;
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.text {
+  padding-inline: 3px;
+  background: none;
+  border-color: transparent;
+  color: var(--tone);
+}
+#start {
+  background: #6946d6;
+  color: white;
+  padding: 10px 18px;
+  border-color: transparent;
+  font-size: 14px;
+}
+.ai {
+  font-size: 13px;
+  gap: 7px;
+  cursor: pointer;
+  margin-left: auto;
+  min-height: 36px;
+}
+.ai input {
+  margin: 0;
+  accent-color: var(--violet);
+  width: 16px;
+  height: 16px;
+}
+.importer details {
+  border-width: 1px 0 0;
+  margin-top: 12px;
+  padding: 7px 0 0;
+}
+.importer p,
+.importer summary {
+  font-size: 13px;
+}
+.importer p {
+  margin-top: 6px;
+}
+.importer #template {
+  margin-top: 14px;
+}
+.statusBar {
+  flex-wrap: wrap;
+  padding: 5px 0 0;
+}
+.failure {
+  color: var(--red);
+}
+progress {
+  width: 100%;
+  height: 8px;
+  accent-color: var(--violet);
+}
+.overview {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) 1.75fr;
+  padding: 18px 0;
+  margin-top: 22px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 13px;
+}
+.overview > div {
+  display: grid;
+  gap: 3px;
+  padding: 0 clamp(14px, 2.2vw, 32px);
+}
+.overview > div + div {
+  border-left: 1px solid var(--line);
+}
+.overview span,
+.rank span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.overview strong {
+  font-weight: 760;
+  font-size: 24px;
+  letter-spacing: -0.03em;
+}
+.s0 {
+  --state: var(--mint);
+}
+.s1 {
+  --state: var(--amber);
+}
+.s2 {
+  --state: var(--red);
+}
+.overview :is(.s1, .s2) strong,
+.badge {
+  color: var(--state);
+}
+.leadMetric strong {
+  color: var(--tone);
+  font-size: 20px;
+  align-self: center;
+}
+.toolbar {
+  margin: 20px 0 14px;
+}
+#request {
+  min-width: 195px;
+}
+#insight {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 22px;
+  border: 1px solid var(--line);
+  border-bottom: 0;
+  border-radius: 13px 13px 0 0;
+  background: var(--surface);
+}
+.selected {
+  flex-wrap: wrap;
+  gap: 5px 10px;
+  min-width: 0;
+}
+.badge,
+.retry {
+  font-weight: 710;
+  font-size: 12px;
+  background: color-mix(in srgb, var(--state) 12%, transparent);
+  padding: 2px 9px;
+  border-radius: 6px;
+}
+.selected strong {
+  font-size: 17px;
+  letter-spacing: -0.02em;
+}
+.eventDetails {
+  width: 100%;
+  font: 500 12px/1.55 var(--mono);
+  color: var(--muted);
+}
+.rank {
+  gap: 10px;
+}
+.rank > div {
+  white-space: nowrap;
+  min-width: 73px;
+  text-align: center;
+}
+.rank b {
+  display: block;
+  font: 650 19px var(--mono);
+}
+.rank > div:nth-child(3) b {
+  color: var(--tone);
+}
+.matrix {
+  border: 1px solid var(--line);
+  background: var(--panel);
+  border-radius: 0 0 13px 13px;
+  overflow: hidden;
+}
+.columnNames,
+.eventRow {
+  display: grid;
+  grid-template-columns:
+    minmax(145px, 1.35fr) minmax(83px, 1fr) minmax(150px, 1.85fr)
+    0.56fr 0.9fr 0.73fr 0.86fr 0.63fr;
+  gap: 10px;
+  align-items: center;
+  padding: 0 22px;
+  font-size: 12px;
+}
+.columnNames {
+  min-height: 40px;
+  color: var(--muted);
+  font-weight: 630;
+  background: var(--bg);
+}
+:is(.columnNames, .eventRow) > :nth-child(n + 4) {
+  text-align: right;
+}
+.eventRow {
+  width: 100%;
+  border-radius: 0;
+  border: 0;
+  border-top: 1px solid var(--grid);
+  background: var(--panel);
+  font-weight: 570;
+  font-size: 13px;
+  text-align: left;
+  min-height: 54px;
+  padding-block: 9px;
+}
+.eventRow[aria-pressed="true"] {
+  background: var(--soft);
+  box-shadow: inset 3px 0 var(--violet);
+}
+.eventRow:focus-visible {
+  outline-offset: -3px;
+}
+.clock,
+.pos,
+.duration,
+.http,
+.machine,
+.eventText,
+.svc small {
+  font: 500 12px/1.45 var(--mono);
+}
+.clock,
+.eventText {
+  gap: 10px;
+  min-width: 0;
+}
+.eventText {
+  font-size: 13px;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.clock .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--state);
+  flex: none;
+}
+.clock > span {
+  overflow-wrap: anywhere;
+}
+.clock {
+  align-self: stretch;
+  position: relative;
+}
+.eventRow:not(:last-child) .clock:after {
+  content: "";
+  position: absolute;
+  top: calc(50% + 8px);
+  left: 3.5px;
+  width: 1px;
+  height: calc(100% + 3px);
+  background: var(--line);
+}
+.svc {
+  font-size: 14px;
+  font-weight: 675;
+}
+.svc small {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+}
+.pos,
+.machine,
+.clock,
+.duration {
+  color: var(--muted);
+}
+.http {
+  color: var(--state);
+  font-weight: 700;
+}
+.wait {
+  color: var(--amber);
+}
+.retry {
+  background: var(--soft);
+  color: var(--tone);
+  gap: 5px;
+  padding: 2px 6px;
+}
+.retry svg {
+  width: 13px;
+  height: 13px;
+}
+[data-sort="line"] .inputLine,
+[data-sort="completed"] .completion,
+[data-sort="time"] .clock {
+  color: var(--ink);
+  font-weight: 650;
+}
+.fine {
+  font-size: 13px;
+  margin: 12px 0 22px;
+  flex-wrap: wrap;
+}
+#receipt {
+  color: var(--mint);
+}
+@media (hover: hover) {
+  #start:enabled:hover {
+    background: #5531c6;
+  }
+  .eventRow:enabled:hover {
+    background-color: color-mix(in srgb, var(--soft) 70%, var(--surface));
+    border-color: var(--grid);
+  }
+}
+@media (max-width: 1000px) {
+  #insight {
+    padding: 14px;
+  }
+  .rank {
+    gap: 4px;
+  }
+  .rank > div {
+    min-width: 62px;
+  }
+  .rank span {
+    font-size: 12px;
+  }
+  .eventRow,
+  .columnNames {
+    padding-inline: 14px;
+    gap: 6px;
+  }
+  .overview strong {
+    font-size: 20px;
+  }
+  .eventText,
+  .svc {
+    font-size: 12px;
+  }
+  .eventRow,
+  .columnNames {
+    grid-template-columns: 130px 0.9fr 1.55fr 0.45fr 0.78fr 0.65fr 0.7fr 0.52fr;
+  }
+  .controls {
+    gap: 9px;
+  }
+  .controls #inputName {
+    max-width: 170px;
+  }
+}
+@media (max-width: 840px) {
+  .columnNames {
+    display: none;
+  }
+  #insight {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .rank {
+    justify-content: flex-start;
+    gap: 24px;
+  }
+  .rank > div {
+    text-align: left;
+    min-width: 0;
+  }
+  .eventRow {
+    grid-template-columns:
+      minmax(130px, 1fr) minmax(100px, 1fr) minmax(140px, 1.4fr)
+      58px 80px;
+  }
+  .eventRow .pos,
+  .eventRow .machine {
+    display: none;
+  }
+  .overview {
+    grid-template-columns: repeat(4, 1fr) 1.5fr;
+  }
+  .eventRow {
+    min-height: 54px;
+  }
+  .overview .leadMetric strong {
+    font-size: 16px;
+  }
+}
+@media (max-width: 660px) {
+  .headline {
+    flex-wrap: wrap;
+  }
+  .headline h1 {
+    font-size: 26px;
+  }
+  .headline button {
+    padding: 8px;
+    min-height: 38px;
+    font-size: 12px;
+  }
+  .overview {
+    grid-template-columns: repeat(4, 1fr);
+    padding: 12px 0 0;
+  }
+  .overview > div {
+    padding: 0 10px;
+  }
+  .overview span {
+    font-size: 12px;
+  }
+  .overview > div.leadMetric {
+    grid-column: 1/-1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+    padding: 9px 10px;
+    border: 0;
+    border-top: 1px solid var(--line);
+  }
+  .leadMetric strong {
+    font-size: 15px;
+  }
+  .clock .dot {
+    width: 6px;
+    height: 6px;
+  }
+  .clock {
+    gap: 6px;
+  }
+  .eventRow:not(:last-child) .clock:after {
+    display: none;
+  }
+  .eventRow {
+    grid-template-columns: 1fr 0.8fr auto;
+    grid-template-areas: "when service status" "action action duration";
+    gap: 5px 9px;
+    min-height: 68px;
+    padding-block: 10px;
+  }
+  .eventRow .svc {
+    grid-area: service;
+  }
+  .eventRow .clock {
+    grid-area: when;
+    font-size: 11px;
+    align-self: center;
+  }
+  .eventRow .http {
+    grid-area: status;
+  }
+  .eventRow .duration {
+    grid-area: duration;
+  }
+  .eventRow .eventText {
+    grid-area: action;
+    padding-left: 12px;
+  }
+  .select,
+  #request {
+    width: 100%;
+    min-width: 0;
+  }
+  .steps {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .rank {
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .rank b {
+    font-size: 17px;
+  }
+  .eventDetails {
+    font-size: 11px;
+  }
+  .selected strong {
+    font-size: 15px;
+  }
+  .importer {
+    padding: 12px;
+  }
+  .controls #inputName {
+    max-width: 100%;
+    flex: 1;
+    min-width: 74px;
+  }
+  .controls .ai {
+    margin: 0;
+  }
+  #start {
+    width: 100%;
+  }
+  .nav {
+    gap: 8px;
+  }
+  .back {
+    font-size: 12px;
+  }
+  .back svg {
+    display: none;
+  }
+  .back {
+    margin-left: auto;
+  }
+  #theme {
+    margin-left: 0;
+  }
+}
+@media (max-width: 390px) {
+  .headline button {
+    width: 100%;
+  }
+  .overview > div {
+    padding: 0 6px;
+  }
+  .overview span {
+    font-size: 11px;
+  }
+  .brand {
+    font-size: 15px;
+  }
+  .back {
+    font-size: 11px;
+  }
+  .rank span {
+    font-size: 11px;
+  }
+  .rank > div {
+    white-space: normal;
+  }
+}
+
+#errorPath {
+  display: flex;
+  align-items: center;
+  gap: 6px 10px;
+  flex-wrap: wrap;
+  margin: 0 0 12px;
+}
+.pathLabel {
+  color: var(--muted);
+  font-size: 13px;
+  margin-right: 4px;
+}
+.signalStep {
+  font-size: 13px;
+  min-height: 36px;
+  padding: 6px 10px;
+  max-width: 100%;
+  flex-wrap: wrap;
+  gap: 3px 8px;
+}
+.signalStep[aria-pressed="true"] {
+  border-color: var(--violet);
+  background: var(--soft);
+  color: var(--tone);
+}
+.signalStep span {
+  font: 500 12px var(--mono);
+  color: var(--muted);
+}
+.signalStep b {
+  min-width: 0;
+}
+@media (max-width: 660px) {
+  .pathLabel:first-child {
+    width: 100%;
+  }
+  #errorPath {
+    gap: 6px;
+  }
+  .signalStep {
+    padding: 6px;
+    font-size: 12px;
+    flex: 1;
+    display: grid;
+  }
+  .signalStep span {
+    font-size: 11px;
+  }
+}

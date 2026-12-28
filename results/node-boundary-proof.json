@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "hosts": [
+    {
+      "host": "Host 1",
+      "repository": "https://github.com/pinojs/pino-std-serializers.git",
+      "commit": "334a1080acf8ef05bb5bf22c287a1aea47cd0396",
+      "testsAt": "a8f47a7dbf5ea8cf517d44d65fc74104c917193d",
+      "node": "v22.24.0",
+      "image": "docker.io/library/node@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400",
+      "sourceDigest": "73bf7f05f8c222aaec9f30514c9c55c46733ad318a12c6f1da3217da5097a3a9",
+      "reviewDigest": "a2322d058fc97f9b7a9553cff599bf9b0e913553bcc73ad4896426e8d62342ff",
+      "control": [
+        {
+          "mode": "shared",
+          "passed": 3,
+          "expected": 4,
+          "error": "EEXIST",
+          "workspace": "c9ffcc7be872b408c0535c2f29bbf37b51792e730122222348adbeee070602a1",
+          "identities": "5fe14178f1f7f31cd06b8ea3a9eadf423097014edb3951ac7def64a2f8bdd341",
+          "tasks": [
+            {
+              "batch": 1,
+              "phase": "baseline",
+              "version": 0,
+              "passed": 3,
+              "expected": 4,
+              "vm": "95819fe272c5",
+              "disk": "4d3bc542df97",
+              "cache": "built"
+            }
+          ]
+        },
+        {
+          "mode": "separate",
+          "passed": 4,
+          "expected": 4,
+          "workspace": "c9ffcc7be872b408c0535c2f29bbf37b51792e730122222348adbeee070602a1",
+          "identities": "5fe14178f1f7f31cd06b8ea3a9eadf423097014edb3951ac7def64a2f8bdd341",
+          "tasks": [
+            {
+              "batch": 1,
+              "phase": "baseline",
+              "version": 0,
+              "passed": 2,
+              "expected": 2,
+              "vm": "1dd366bfab26",
+              "disk": "962d440d6fc4",
+              "cache": "hit"
+            },
+            {
+              "batch": 2,
+              "phase": "baseline",
+              "version": 0,
+              "passed": 2,
+              "expected": 2,
+              "vm": "0cc97426efc3",
+              "disk": "5ca1dddb57aa",
+              "cache": "hit"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "batch": 1,
+          "phase": "baseline",
+          "version": 0,
+          "passed": 74,
+          "expected": 75,
+          "vm": "81bb353297ba",
+          "disk": "9676784d213e",
+          "cache": "built"
+        },
+        {
+          "batch": 2,
+          "phase": "candidate",
+          "version": 1,
+          "passed": 75,
+          "expected": 75,
+          "vm": "e9e1fe076f90",
+          "disk": "072ec5852f1f",
+          "cache": "joined"
+        },
+        {
+          "batch": 3,
+          "phase": "replay",
+          "version": 1,
+          "passed": 75,
+          "expected": 75,
+          "vm": "e6fe6c187f3f",
+          "disk": "bec2b9010ee0",
+          "cache": "hit"
+        }
+      ],
+      "remaining": {
+        "machines": 0,
+        "points": 0,
+        "disks": 0
+      }
+    },
+    {
+      "host": "Host 2",
+      "repository": "https://github.com/pinojs/pino-std-serializers.git",
+      "commit": "334a1080acf8ef05bb5bf22c287a1aea47cd0396",
+      "testsAt": "a8f47a7dbf5ea8cf517d44d65fc74104c917193d",
+      "node": "v22.24.0",
+      "image": "docker.io/library/node@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400",
+      "sourceDigest": "73bf7f05f8c222aaec9f30514c9c55c46733ad318a12c6f1da3217da5097a3a9",
+      "reviewDigest": "a2322d058fc97f9b7a9553cff599bf9b0e913553bcc73ad4896426e8d62342ff",
+      "control": [
+        {
+          "mode": "shared",
+          "passed": 3,
+          "expected": 4,
+          "error": "EEXIST",
+          "workspace": "c9ffcc7be872b408c0535c2f29bbf37b51792e730122222348adbeee070602a1",
+          "identities": "5fe14178f1f7f31cd06b8ea3a9eadf423097014edb3951ac7def64a2f8bdd341",
+          "tasks": [
+            {
+              "batch": 1,
+              "phase": "baseline",
+              "version": 0,
+              "passed": 3,
+              "expected": 4,
+              "vm": "3973a6ceb7cf",
+              "disk": "00dbd07e7a48",
+              "cache": "built"
+            }
+          ]
+        },
+        {
+          "mode": "separate",
+          "passed": 4,
+          "expected": 4,
+          "workspace": "c9ffcc7be872b408c0535c2f29bbf37b51792e730122222348adbeee070602a1",
+          "identities": "5fe14178f1f7f31cd06b8ea3a9eadf423097014edb3951ac7def64a2f8bdd341",
+          "tasks": [
+            {
+              "batch": 1,
+              "phase": "baseline",
+              "version": 0,
+              "passed": 2,
+              "expected": 2,
+              "vm": "a6cde914263f",
+              "disk": "7647937a31db",
+              "cache": "hit"
+            },
+            {
+              "batch": 2,
+              "phase": "baseline",
+              "version": 0,
+              "passed": 2,
+              "expected": 2,
+              "vm": "2a47b3a6e8a0",
+              "disk": "819d2715e198",
+              "cache": "hit"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "batch": 1,
+          "phase": "baseline",
+          "version": 0,
+          "passed": 74,
+          "expected": 75,
+          "vm": "cf0343c300b7",
+          "disk": "fb6411475d70",
+          "cache": "built"
+        },
+        {
+          "batch": 2,
+          "phase": "candidate",
+          "version": 1,
+          "passed": 75,
+          "expected": 75,
+          "vm": "449976d0aae5",
+          "disk": "d7b6a089d676",
+          "cache": "joined"
+        },
+        {
+          "batch": 3,
+          "phase": "replay",
+          "version": 1,
+          "passed": 75,
+          "expected": 75,
+          "vm": "e5f39299ed01",
+          "disk": "95d0ff86b6ce",
+          "cache": "hit"
+        }
+      ],
+      "remaining": {
+        "machines": 0,
+        "points": 0,
+        "disks": 0
+      }
+    }
+  ]
+}

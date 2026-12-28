@@ -1,0 +1,11 @@
+{
+  "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+  "path": "lib/index.js",
+  "find": "  let list = args.length === 1 || Array.isArray(args[0]) ? args[0] : args",
+  "goal": "When a function receives ...args, assign let list on one line. Make a shallow copy of the array only if BOTH conditions hold: the number of arguments is exactly one AND the first argument is an array. Use logical AND. With more than one argument, or a single scalar, use the entire args array unchanged. No other code.",
+  "feedback": {
+    "file": "contract.test.mjs",
+    "test": "a single array belongs to its caller",
+    "hint": "One reviewer test still failed (6/7). Sorting list must never mutate the caller's original array. Make the array branch return a NEW array with spread syntax. Keep the logical AND: only when there is exactly one argument AND the first argument is an array. Otherwise use the complete args. Replace only this single let list declaration."
+  }
+}

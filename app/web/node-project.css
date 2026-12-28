@@ -1,0 +1,395 @@
+/* Project receipts use the same surfaces, type and controls as the job view. */
+.nodeProof {
+  margin: 0 0 18px;
+  padding: 0 20px;
+  box-shadow: var(--frame);
+  border: 1px solid transparent;
+  border-radius: var(--curve);
+  background: var(--surface);
+  color: var(--ink);
+}
+.nodeProof header,
+.nodeProof header > div,
+.nodeProof footer,
+.variantLabel,
+.testCount,
+.nodeActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nodeProof header {
+  justify-content: space-between;
+  padding: 14px 0;
+  flex-wrap: wrap;
+}
+.nodeProof header .download {
+  height: 34px;
+  padding: 0 12px;
+  width: auto;
+  flex: none;
+}
+.nodeProof header > div {
+  flex-wrap: wrap;
+  min-width: 0;
+}
+.nodeProof header > div > strong {
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.nodeProof header > div > span,
+.nodeProof footer,
+.variantInfo,
+.batchCount {
+  color: var(--muted);
+  font-size: 12px;
+}
+.nodeProof header svg,
+.variantLabel svg,
+.nodeProof footer svg {
+  flex: none;
+  color: var(--deep);
+}
+.nodeProof footer {
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+  line-height: 1.6;
+}
+.variantLine {
+  display: grid;
+  grid-template-columns: minmax(155px, 1.55fr) minmax(104px, 1fr) 54px minmax(
+      144px,
+      0.72fr
+    );
+  gap: 18px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+.variantLabel strong,
+.variantInfo {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.variantLabel,
+.nodeProof header > div {
+  min-width: 0;
+}
+.agentOutcome {
+  margin-block: 0 14px;
+  padding: 12px 14px;
+  background: var(--light);
+  border-inline-start: 3px solid var(--primary);
+  font-size: 0.94rem;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.6;
+}
+.agentOutcome > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px 16px;
+  flex-wrap: wrap;
+}
+.agentOutcome > div > span {
+  color: var(--muted);
+}
+.agentOutcome ul {
+  display: grid;
+  gap: 4px;
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+.agentOutcome li {
+  display: flex;
+  gap: 8px;
+}
+.agentOutcome li span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.agentOutcome li svg {
+  flex: none;
+  margin-block-start: 3px;
+  color: var(--deep);
+}
+.variantLabel strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+.variantLabel span {
+  color: var(--good);
+  font-weight: 650;
+  white-space: nowrap;
+  font-size: 12px;
+}
+.testCount,
+.batchCount {
+  font: 12px var(--mono);
+  justify-content: flex-end;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.testCount b {
+  min-width: 60px;
+}
+.testCount progress {
+  width: 100%;
+  max-width: 112px;
+  height: 7px;
+  --fill: var(--primary);
+  border: 0;
+  border-radius: 6px;
+  overflow: hidden;
+  appearance: none;
+  background: var(--line);
+}
+.testCount progress::-webkit-progress-bar {
+  background: var(--line);
+}
+.testCount progress::-webkit-progress-value {
+  background: var(--fill);
+}
+.testCount progress::-moz-progress-bar {
+  background: var(--fill);
+}
+.pass .testCount progress {
+  --fill: var(--good);
+}
+.pass .testCount b,
+.pass .variantLabel svg {
+  color: var(--good);
+}
+.miss .testCount progress {
+  --fill: var(--muted);
+}
+.nodeSheet .dialogbody {
+  overscroll-behavior: contain;
+}
+#nodeForm,
+#nodeOptions,
+#nodeForm label {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+#nodeForm label {
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+}
+#nodeForm input:not([type="checkbox"]),
+#nodeForm select,
+#nodeForm textarea {
+  width: 100%;
+  min-width: 0;
+}
+#nodeForm [hidden] {
+  display: none;
+}
+#nodeForm label.nodeExtra:not([hidden]) {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-block-size: 32px;
+}
+#nodeForm .nodeExtra input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--primary);
+}
+.nodeFields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  min-width: 0;
+}
+.nodePlan,
+.nodeNames {
+  font-size: 13px;
+  line-height: 1.55;
+}
+.nodePlan {
+  border-radius: 8px;
+  padding: 12px;
+  color: var(--deep);
+  background: var(--selected);
+}
+.nodeNames p {
+  margin: 2px 0;
+  overflow-wrap: anywhere;
+  color: var(--muted);
+}
+.nodeActions {
+  justify-content: flex-end;
+}
+.nodeSheet code {
+  font: 12px var(--mono);
+  overflow-wrap: anywhere;
+}
+#nodeError:empty {
+  display: none;
+}
+#nodeError {
+  font-size: 13px;
+  color: var(--bad);
+  margin: 0;
+}
+.overviewActions {
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+#nodeRun {
+  height: 36px;
+}
+@media (max-width: 1100px) {
+  .overviewActions .healthtime {
+    display: none;
+  }
+  .variantLine {
+    grid-template-columns: minmax(104px, 1.6fr) 56px minmax(120px, 1fr);
+    gap: 5px 12px;
+  }
+  .variantInfo {
+    grid-row: 2;
+    grid-column: 1/-1;
+    margin-inline-start: 26px;
+  }
+}
+@media (max-width: 680px) {
+  .nodeProof {
+    padding: 0 14px;
+  }
+  .nodeProof header > div span {
+    flex-basis: 100%;
+  }
+  .variantLine {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .variantLabel {
+    grid-column: 1/-1;
+  }
+  .variantInfo {
+    margin-inline-start: 0;
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .batchCount {
+    grid-row: 2;
+    grid-column: 2;
+  }
+  .testCount {
+    grid-row: 3;
+    grid-column: 1/-1;
+  }
+  .testCount progress {
+    max-width: none;
+  }
+  .nodeFields {
+    grid-template-columns: 1fr;
+  }
+  #nodeForm :is(input:not([type="checkbox"]), select, textarea) {
+    font-size: 16px;
+  }
+  .overviewActions {
+    justify-content: flex-start;
+    gap: 6px;
+  }
+  #nodeRun {
+    font-size: 12px;
+    padding-inline: 9px;
+  }
+}
+
+.nodePackages {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+  font-size: 13px;
+}
+.nodePackages summary {
+  cursor: pointer;
+}
+.nodePackages ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+.nodePackages li {
+  margin-top: 8px;
+  overflow-wrap: anywhere;
+}
+.nodePackages small {
+  display: block;
+  color: var(--muted);
+  font-family: monospace;
+  line-height: 1.5;
+}
+.isolationInfo {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.isolationInfo small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 2px;
+}
+.isolationInfo a {
+  font-weight: 650;
+  color: var(--deep);
+  text-underline-offset: 3px;
+}
+.reviewInputs {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+  padding: 5px 0 5px 12px;
+  border-inline-start: 3px solid var(--primary);
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.reviewInputs span {
+  color: var(--muted);
+}
+.reviewInputs code {
+  font-size: 0.92em;
+  color: var(--ink);
+  white-space: normal;
+}
+#nodeChoice {
+  max-width: 100%;
+  text-overflow: ellipsis;
+}
+
+.nodeProof .reviewNote {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  gap: 6px;
+  color: var(--deep);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+@media (hover: hover) {
+  .nodeProof .reviewNote:hover {
+    text-decoration: underline;
+  }
+}
+.nodeProof .reviewNote:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.nodeProof .reviewActions {
+  column-gap: 16px;
+}

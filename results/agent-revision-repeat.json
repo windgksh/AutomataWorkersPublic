@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "parent": "069c916697bd5a0124dca45c88596ed210c1d340d50d7a39c7b7e4cf9a7eda74",
+  "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+  "policy": "18158d4afcd79281249d261be9b7f7a85e393be6930b0102e8568e56531857a8",
+  "previous": [
+    {
+      "worker": "worker-2",
+      "reclaimed": true,
+      "vm": "92798514a479f235a2f9d760ae5ee230b235eecea7c156e79e59ffb05cdcb5e8",
+      "disk": "5fc6f473c7816c372099d43a1d84239555966bba1d4fae2d65bb6c50f64dfbba"
+    },
+    {
+      "worker": "worker-1",
+      "reclaimed": true,
+      "vm": "abbc252e8f316850bcb8855df6a141a90b2cda4a22f649ffed0ba33ff04a1da2",
+      "disk": "d567027381ff87108bd80ad341235f27944e77bcf55a00ede406d3b01030d903"
+    },
+    {
+      "worker": "worker-1",
+      "reclaimed": true,
+      "vm": "2586d115db15615ae8f194640193f37ed57d35345189c1376d51309c35a86ace",
+      "disk": "df4dc921a47a0c1fed0307713f9ea29df7f8a937477192e55088c3b7723e1ddb"
+    }
+  ],
+  "rounds": [
+    {
+      "job": "23a56e8faa9c4d038973b4bda56e13e9913e39588573d9f0f347ff6fe3456574",
+      "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+      "modelMs": 1630,
+      "tokens": 25,
+      "prompt": "3480ee5aa228eed97a1cdff168ec9102e930309d482ff01f689852d7b9588911",
+      "change": "a1ae9c021acc66041b57cef7f1100e01552f6e5ba9ebbc7c244b5620d62a97f2",
+      "attempts": [
+        {
+          "worker": "worker-2",
+          "reclaimed": true,
+          "vm": "b971f432ffe326369ee9b3a874f9481f9455f05869cbd59357b3b41a6e4721d9",
+          "disk": "21dbe98a7ae93233bfbceb47de75886fc219a4b35c23ac69700bc73b9fe1d180"
+        },
+        {
+          "worker": "worker-1",
+          "reclaimed": true,
+          "vm": "b58c07cc13203970d17b918d2d08840c6face138256c7de119ec7692a8db4363",
+          "disk": "5374f4a58a6db869240456872c800ea276010083f8f24448241733fc4d8c4812"
+        }
+      ],
+      "stages": [
+        {
+          "phase": "baseline",
+          "worker": "worker-1",
+          "passed": 4,
+          "tests": 7
+        },
+        {
+          "phase": "candidate",
+          "worker": "worker-2",
+          "passed": 6,
+          "tests": 7
+        }
+      ],
+      "action": "revise",
+      "http": 409
+    },
+    {
+      "job": "d9a557ddf599634eb16a7feb94bfc51a22dba68102559abee127a1377beef20e",
+      "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+      "modelMs": 1623,
+      "tokens": 25,
+      "prompt": "df78cf82fa78006f50582834c06d9a82e192dfd194f61880e5737316285d3e95",
+      "change": "b56ea06c5864086c25be1fd598e53cd545934af7780bdac29c4457337cdd6e00",
+      "attempts": [
+        {
+          "worker": "worker-1",
+          "reclaimed": true,
+          "vm": "18f3074086c5d9fbd5961b981219b47a787d5576690a2dc82fea0adfd5daf1f6",
+          "disk": "88248daa0e24d0dcf098540ed145e969f043c41e8b2beff4271610ea7b4c7198"
+        },
+        {
+          "worker": "worker-2",
+          "reclaimed": true,
+          "vm": "8b7b0b0be94e20f9d42c9cd93d027daa84224cbbf65a02ed6ee46b3d6a95f13a",
+          "disk": "b601fa645e8b68c32476f15f30017c4eb5ccbb25bb5219cadfe5263f3d6db574"
+        },
+        {
+          "worker": "worker-1",
+          "reclaimed": true,
+          "vm": "6a221ec2cd0c00fbbc7faee83f24db2932d0e73e09758e2c6b641275cdf32600",
+          "disk": "25cfe164a50477b66c9ffd9dc210f9846ebf9da6e04b996954073015335bb6da"
+        }
+      ],
+      "stages": [
+        {
+          "phase": "baseline",
+          "worker": "worker-1",
+          "passed": 4,
+          "tests": 7
+        },
+        {
+          "phase": "candidate",
+          "worker": "worker-2",
+          "passed": 7,
+          "tests": 7
+        },
+        {
+          "phase": "replay",
+          "worker": "worker-1",
+          "passed": 7,
+          "tests": 7
+        }
+      ],
+      "action": "review_patch",
+      "http": 200,
+      "patchHash": "e30db1f2aec5023944d26424ad6cdd093dbc20d3d379b37b268d2e457ac203db"
+    }
+  ],
+  "digest": "15a3aff43a1b70f36337f89f6dbe8055538e649e0f2808ac4b87fb74b543b8db"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Pino · JSON error fields",
+  "repository": "https://github.com/pinojs/pino-std-serializers.git",
+  "commit": "334a1080acf8ef05bb5bf22c287a1aea47cd0396",
+  "testsAt": "a8f47a7dbf5ea8cf517d44d65fc74104c917193d",
+  "editable": [
+    "lib/err.js"
+  ],
+  "include": [
+    "package.json",
+    "index.js",
+    "lib/err-helpers.js",
+    "lib/err-proto.js",
+    "lib/err-with-cause.js",
+    "lib/req.js",
+    "lib/res.js"
+  ],
+  "tests": {
+    "test/err.test.js": 20,
+    "test/err-with-cause.test.js": 13,
+    "test/req.test.js": 29,
+    "test/res.test.js": 11
+  },
+  "regression": {
+    "path": "test/err.test.js",
+    "includes": "uses toJSON() from class prototype"
+  },
+  "packages": [
+    {
+      "name": "@matteo.collina/tspl",
+      "version": "0.2.0",
+      "integrity": "sha512-VEjxrBW/NTz2bMSUx6DFP4KH2nVspTBEbV/082Qsqi3lQ0fqK5m4KVHzqm/Noy3OJmpGR1lm2ps/gvERVRpsaA==",
+      "include": [
+        "package.json",
+        "tspl.js"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "name": "Upstream fix",
+      "commit": "a8f47a7dbf5ea8cf517d44d65fc74104c917193d"
+    }
+  ]
+}

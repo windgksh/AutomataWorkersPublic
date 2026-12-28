@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Automata Workers</title>
+    <link rel="icon" href="/logo.svg" />
+    <link
+      rel="preload"
+      href="/manrope.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/jetbrains-mono.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/console.css" />
+    <link rel="stylesheet" href="/memory.css" />
+    <link rel="stylesheet" href="/routing.css" />
+    <link rel="stylesheet" href="/node-project.css" />
+    <link rel="modulepreload" href="/strings.mjs" />
+    <link rel="modulepreload" href="/icons.mjs" />
+    <link rel="modulepreload" href="/overview.mjs" />
+    <link rel="modulepreload" href="/receipts.mjs" />
+    <link rel="modulepreload" href="/cluster.mjs" />
+    <link rel="modulepreload" href="/timeline.mjs" />
+    <link rel="modulepreload" href="/playback-state.mjs" />
+    <link rel="modulepreload" href="/compose.mjs" />
+    <link rel="modulepreload" href="/memory.mjs" />
+    <link rel="modulepreload" href="/examples.mjs" />
+    <script type="module" src="/app.mjs"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main" data-action="skip">Skip to content</a>
+    <header class="top">
+      <div class="topInner">
+        <button
+          data-action="sidebar"
+          class="icon-btn menu"
+          aria-label="Menu"
+        ></button>
+        <a class="brand" href="#overview"
+          ><img src="/logo.svg" alt="" width="30" height="30" />Automata<span
+            >Workers</span
+          ></a
+        >
+        <nav id="nav" aria-label="Workspace"></nav>
+        <div class="actions">
+          <button id="system" class="system" data-action="system" disabled>
+            Connecting…
+          </button>
+          <button id="theme" class="icon-btn" data-action="theme"></button>
+          <button id="new" data-action="new" class="primary"></button>
+        </div>
+      </div>
+    </header>
+    <div class="workspace">
+      <button
+        id="shade"
+        aria-label="Close menu"
+        data-action="sidebar"
+        tabindex="-1"
+      ></button>
+      <aside id="side">
+        <div class="sideHeader">
+          <h2 id="history"></h2>
+          <label class="search"
+            ><span id="glass"></span
+            ><input
+              id="search"
+              autocomplete="off"
+              type="search"
+              maxlength="160"
+            /><kbd>/</kbd></label
+          >
+        </div>
+        <nav id="jobs" aria-label="Jobs"></nav>
+        <button id="machine" data-action="system"></button>
+      </aside>
+      <main id="main" tabindex="-1">
+        <div id="notice" role="status"></div>
+        <div id="receipts" role="status"></div>
+        <div id="workspace" class="inner">
+          <div class="loading"><span></span>Automata Workers</div>
+        </div>
+      </main>
+    </div>
+    <dialog id="sheet"><div id="modal"></div></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

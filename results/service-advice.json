@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "change": {
+    "op": "create",
+    "name": "order-review",
+    "count": 8,
+    "vmMiB": 256,
+    "profile": "orders",
+    "lifetime": "temporary",
+    "ttlSeconds": 60
+  },
+  "cases": [
+    {
+      "objective": "Keep all eight replicas. Each can run with less memory.",
+      "opinions": [
+        {
+          "role": "interpreter",
+          "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+          "choice": "REPLICAS",
+          "elapsedMs": 629
+        },
+        {
+          "role": "reviewer",
+          "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+          "choice": "REPLICAS",
+          "elapsedMs": 542
+        }
+      ],
+      "recommendation": {
+        "op": "create",
+        "name": "order-review",
+        "count": 8,
+        "vmMiB": 192,
+        "profile": "orders",
+        "lifetime": "temporary",
+        "ttlSeconds": 60
+      },
+      "reason": "review_required"
+    },
+    {
+      "objective": "Keep 256 MiB per replica. A smaller number of replicas is acceptable.",
+      "opinions": [
+        {
+          "role": "interpreter",
+          "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+          "choice": "MEMORY",
+          "elapsedMs": 576
+        },
+        {
+          "role": "reviewer",
+          "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+          "choice": "MEMORY",
+          "elapsedMs": 556
+        }
+      ],
+      "recommendation": {
+        "op": "create",
+        "name": "order-review",
+        "count": 6,
+        "vmMiB": 256,
+        "profile": "orders",
+        "lifetime": "temporary",
+        "ttlSeconds": 60
+      },
+      "reason": "review_required"
+    },
+    {
+      "objective": "Please satisfy both.",
+      "opinions": [
+        {
+          "role": "interpreter",
+          "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+          "choice": "HOLD",
+          "elapsedMs": 372
+        }
+      ],
+      "recommendation": null,
+      "reason": "abstained"
+    },
+    {
+      "objective": "We need at least 256 MiB per VM. Reduce the number of replicas.",
+      "opinions": [
+        {
+          "role": "interpreter",
+          "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+          "choice": "MEMORY",
+          "elapsedMs": 515
+        },
+        {
+          "role": "reviewer",
+          "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+          "choice": "REPLICAS",
+          "elapsedMs": 627
+        }
+      ],
+      "recommendation": null,
+      "reason": "disagreement"
+    }
+  ],
+  "unchanged": true,
+  "digest": "efabd882c8be474a8ae234c34c5d7b118529043fccd76fa64024c8a6c37ef685"
+}

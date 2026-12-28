@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "measuredAt": "2026-12-27T14:36:24+00:00",
+  "topology": "two temporary control stacks and one isolated Virtax worker on host 2",
+  "thirdVoter": "operator laptop",
+  "transport": "private loopback via pinned SSH",
+  "slots": 2,
+  "memoryMiB": 256,
+  "defaultServiceIdleAfter": true,
+  "history": [
+    {
+      "fault": "test-controller-stopped",
+      "from": 1,
+      "to": 2,
+      "term": 3,
+      "controllerMs": 14246,
+      "workerMs": 15766,
+      "samples": 15,
+      "oldEndpointClosed": true
+    },
+    {
+      "fault": "test-links-separated",
+      "from": 2,
+      "to": 1,
+      "term": 4,
+      "controllerMs": 13044,
+      "workerMs": 16190,
+      "samples": 13,
+      "oldEndpointClosed": true
+    }
+  ],
+  "beforeStop": {
+    "active": 2,
+    "waiting": 11,
+    "finished": 2,
+    "jobs": 1
+  },
+  "rejoins": [
+    {
+      "primary": 2,
+      "term": 3,
+      "elapsedMs": 34549
+    },
+    {
+      "primary": 1,
+      "term": 4,
+      "elapsedMs": 21765
+    }
+  ],
+  "reviews": [
+    {
+      "name": "fastify",
+      "id": "f0b743a1ff4f0268e41ca5fbbe5cdd92e2870e814570fdbd08931150cdbd1a6e",
+      "scope": "2da7b4a44a23431338d4fb307f9395ffe92294975a5a3b4a1fcc9ab7f83ed7b1",
+      "receipt": "ff3dfc91482422c16b419abaf5f1c9e7d00cc71d1040d175d9e7dfff7e6ed128",
+      "status": "succeeded",
+      "passed": [
+        24,
+        24,
+        25,
+        25
+      ],
+      "tasks": 20,
+      "attempts": 20,
+      "reclaimed": 20,
+      "machines": [
+        "ae50fa60e47ba8a4fd0dfc3501b3ec18f64999e30329bc1cbe17cc25a080b2f8",
+        "6afb88cabbd8121e0f1830deac638171c226f303c237435b5736cd908f2c874a",
+        "5fddbf570e745f000ad620252cf4f439ac23eb6fd2dbde7574f3b2bbf19677e3",
+        "a1bc04440696beaf6f0547ebe7999de3cabfe3e87a7dbeb9ec44fcd24549ed22",
+        "4545fc5b6a124402e636e86aa6638136b14f859d404c1a768cb4dcc9aed81cb9",
+        "6a65924ef3154e3b7637ed2f67f962e0b566efaaafed3048af5aa5fa3c6c3d15",
+        "b1732f12c7cde261e807457817de8f2c976ea9f34c84dfeb4aae7c2bdcf18937",
+        "5cbf9f67679dfa272e659c360c884ebee8142c3353273032ffae950faed28166",
+        "ae09aba28e53103b11ba8090064c1ded4026a16ed8ccb5889a91c70c1ed82cdb",
+        "aa1c266f67b1d8590e08d2f7306b23dbcdebd808ea3e485fd38f8cb292bb52f7",
+        "3dc45ca57f26be8bfbf058755d4fe7c0935c3bbc7db173da2d2e271d157e004e",
+        "fee59344b7165ba4948095456791deb9f55907d50120ecacd0b0bd598549aa1c",
+        "bee3262403a7ed159dae8bf97e6d24d3a506784e100e89222aef106aeb49ab9f",
+        "c5316cf9fbc50f6e42165d8df7f75005236df7456988233150d0b5603363527f",
+        "e8e6957921723ef4f09838d744690894724db1b4145291a886ec5bbf71d8af14",
+        "b4b088e255fcaefbf3286ec86c7ba8d79c1ee68f81f2ed599f1926f943dac1ce",
+        "62de3a0602938eb039ed0270c1e5f1db11f3401e829340cd4209d036305a9869",
+        "5aacd659347baad36bff18bd5f98fc2ebd3fbf7017a41cec14b36d01b9569c97",
+        "1684878966c6881d9c270f59904c674d04fd5536a3d877ca256f63bf07fb5125",
+        "1cc4381b936f07c8d43ec92a41f88b95c4743619588c08f98344297e84f7004b"
+      ],
+      "disks": [
+        "e4ed84c4bfd6bd1ac4e68eaf07bc7b4af82e0e55bfcc08ecd7bf730870d829ca",
+        "2509c9a1c9410afcda2d4f6a6d0f2c249d49c454ac60f87ce72a4b54ae53daa5",
+        "2a82ccf0c12234e581817365c06b6ccd36da31b8382eb27f26b39a6b794880ec",
+        "ee367dd86624f6731601777abd72b6038404aad60d676b912a80d77e8f0fd3db",
+        "852ed960d8f7949c99549292f8c098c44849a40223980b0093a1eb602ebe669d",
+        "14f48c712130ff9d116118b6acf17619dd1e5b6f551293e2cfdf8e1a9df224be",
+        "350e53aea4c2b3771ded3eacfff8425089b513e64516bbed197295243d2e8f44",
+        "2f12846ed89b0772d92d272e4de0e8a2430abcde826d38d47cbfd884b838a499",
+        "dd0eddd62c099c9f711eb0254a0779e31d3122b427817ac723aa5f36aa228edb",
+        "9e2d491dee4e0d464bd593fdebd205a7870e386c7d6c22a23301050738287d44",
+        "c0b702abb1f8a4d3f20864e18c040505b2cab137a8dcd3757581bf7a4e720825",
+        "fc20ae9f6a513a6e4d2cc9394fb8c2588cb5de3b107e3b645e90ddc4e73198ee",
+        "9acdf2272e29c252bdbdcf4a715384fe679a41ad1ce983802b432ba4f085253c",
+        "9cebf461412c182e48109cd324fa2700cc5b1f1dd8222b951e5d484e301512f1",
+        "9762d65d6b105472f1c4180c9974802bd62ac0f18d6272e1b78689f8603c25c1",
+        "51b6184bf65a743ffee0091bf68d243865abb133446c8eb911cc51838c69f248",
+        "92bee686b24022afd6d991e68f5645165701663a5f200725d7a736704faa57f1",
+        "73d45962cc9069b7debf75f92fb590f43c161a09565cba0dafaf5c8516ce21aa",
+        "7b326e3855b0198785f5007872e6fb263e9b7bf524762996c27cf8fc5f96ae17",
+        "ba3763785daa2e0a22746c4f6fd0b6818947c91a262c8a5517d7e79126e85337"
+      ],
+      "patchHash": "9adb13334982f0ca1bfa708e3ed8c49e15efd005bc97da105213d313e250bc3b",
+      "noteHash": "1bcb4c9b618a82869b70ca6d60602de3ace2b0c06755ca5d6ecf9354490de10f",
+      "download": 200
+    },
+    {
+      "name": "rejected",
+      "id": "d75fc9706fbbc0ab2a223a070d6eddd38d89cdebc99e8744b73fb777a6aa5f90",
+      "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+      "receipt": "96972380c484c634ea43a7b8bbc703ba90cb421209d0c344af06dbb12fb67bb5",
+      "status": "failed",
+      "passed": [
+        4,
+        6
+      ],
+      "tasks": 2,
+      "attempts": 2,
+      "reclaimed": 2,
+      "machines": [
+        "d293f8441f01dd366f5176369c4b6fdf1c1e6345b9ad63e8e035f84df596f704",
+        "c6853a3f0388cc5ddd75f616357c9bcb244905fde5a16e50f86468e9ced0fb98"
+      ],
+      "disks": [
+        "db88faf1d2b4c659b22335d063a0662e011cc771abbde908fd772ac523bc5999",
+        "ab663680bbd59063501619093124c3fb77cae96721768c465dfa0ed6d5a09fee"
+      ],
+      "patchHash": null,
+      "noteHash": null,
+      "download": 409
+    },
+    {
+      "name": "corrected",
+      "id": "efd750d44a51110d86af9b40dd657d03787d18a359d79eefbd3fcf4e0275a450",
+      "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+      "receipt": "bc4c1a563ffc73015efe120241c9957adea6899bf85f6e18c46be761a2d20635",
+      "status": "succeeded",
+      "passed": [
+        4,
+        6,
+        7,
+        7
+      ],
+      "tasks": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "machines": [
+        "8817f4390b8fcd6af3248bc48a24ff2a8b4854725b63dbc50ed322e1d7d5c912",
+        "f48e0d7cba6aeb3727a1c547759b659c5d33baca31c89efc8327184b305c7d6b",
+        "6c00a7ae561fe5b067969bfbf68a3b91394eb8a874771d17350f8c1ff5fb6d17",
+        "ef4a20b9707eafad1cabdcdc730b45b5bff1d196dc4a58cc529fe17beba305a8"
+      ],
+      "disks": [
+        "7e8a998bd64216f32bcc39ebe15a8f64ec1f534a4ebb5b9e273ef54f96321944",
+        "4cf71dba44adea1824f8c94efe358135187ba8a2aa583ca148a9a31c4c066087",
+        "51a384fbb2e378feb5f16f573bc362a30de9f70014e62cbc37c1b1796f24caff",
+        "c1cba5d31e73bc7ebabca1d26cd41ea7005c128f208214ee73ae2a7ea67adf23"
+      ],
+      "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+      "noteHash": "b221d6515607ca0c614219e20fb143b09cf81d33c14bb04a5622b31fa7f29f0c",
+      "download": 200
+    }
+  ],
+  "initialDownloadsBlocked": true,
+  "duplicateReturnedOriginal": true,
+  "changedRequest": 409,
+  "restoredReviews": 3,
+  "receiptsUnchanged": true,
+  "observedDualPrimaries": 0,
+  "samples": 28,
+  "final": {
+    "jobs": 3,
+    "inputs": "52",
+    "waiting": 0,
+    "active": 0,
+    "finished": 26,
+    "reclaimed": 26,
+    "retained": 0,
+    "draining": 0,
+    "unresolved": 0
+  },
+  "machinePointDiskCounts": {
+    "before": [
+      0,
+      0,
+      0
+    ],
+    "after": [
+      0,
+      0,
+      0
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Review · trim-lines · line breaks",
+  "repository": "https://github.com/wooorm/trim-lines.git",
+  "commit": "df5611d9af57828d8e25a19ab865869308af34cc",
+  "testsAt": "df5611d9af57828d8e25a19ab865869308af34cc",
+  "editable": ["index.js"],
+  "include": ["package.json"],
+  "tests": {
+    "test.js": 2
+  },
+  "regression": {
+    "path": "test.js",
+    "includes": "did not pass in 30ms"
+  },
+  "changes": []
+}

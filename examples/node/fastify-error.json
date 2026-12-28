@@ -1,0 +1,32 @@
+{
+  "name": "Fastify · error · cause and message",
+  "repository": "https://github.com/fastify/fastify-error.git",
+  "commit": "ceb6cdeff014315755f9e46037ccfb926e05ea0f",
+  "testsAt": "f639471757f4773d6c8db16846bd706fa387d054",
+  "editable": ["index.js"],
+  "include": ["package.json"],
+  "tests": {
+    "test/index.test.js": 17
+  },
+  "regression": {
+    "path": "test/index.test.js",
+    "includes": "Create an error with cause and message"
+  },
+  "changes": [
+    {
+      "name": "Control · ignore the cause",
+      "path": "index.js",
+      "find": "this.cause = args.pop().cause",
+      "replace": "args.pop()"
+    },
+    {
+      "name": "Upstream · 7ea98d1",
+      "commit": "7ea98d1f63e79882ab3e181b25bad4b3d920a7ae"
+    }
+  ],
+  "draft": {
+    "path": "index.js",
+    "find": "    const lastElement = args.length - 1\n    if (lastElement !== 1 && args[lastElement] && typeof args[lastElement] === 'object' && 'cause' in args[lastElement]) {\n      this.cause = args.pop().cause\n    }\n",
+    "prompt": "Fix a guard in an error constructor. The index lastElement should be valid for one or more arguments including [options] and [message, options]. Check for a non-negative lastElement before reading args[lastElement]. Preserve the other conditions. Return the complete snippet."
+  }
+}

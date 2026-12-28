@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "repository": "https://github.com/pinojs/pino-std-serializers.git",
+  "commit": "334a1080acf8ef05bb5bf22c287a1aea47cd0396",
+  "testsAt": "a8f47a7dbf5ea8cf517d44d65fc74104c917193d",
+  "probe": "a2322d058fc97f9b7a9553cff599bf9b0e913553bcc73ad4896426e8d62342ff",
+  "packages": [
+    {
+      "name": "@matteo.collina/tspl",
+      "version": "0.2.0",
+      "integrity": "sha512-VEjxrBW/NTz2bMSUx6DFP4KH2nVspTBEbV/082Qsqi3lQ0fqK5m4KVHzqm/Noy3OJmpGR1lm2ps/gvERVRpsaA=="
+    }
+  ],
+  "fetchMs": 1814,
+  "taskVMs": 12,
+  "runs": [
+    {
+      "job": "f076960ea659464d772e2a75cc27dc6c4212572d51c2dec93b8ca1f63410d888",
+      "mode": "shared",
+      "status": "failed",
+      "filesPerVm": 2,
+      "elapsedMs": 2491,
+      "passed": [
+        3
+      ],
+      "expected": [
+        4
+      ],
+      "error": "EEXIST",
+      "download": 409,
+      "workspace": "c9ffcc7be872b408c0535c2f29bbf37b51792e730122222348adbeee070602a1",
+      "tasks": [
+        {
+          "vm": "7b7fb0ff191b5cc129b22594fe3a94f25bf22eb6809dcb16fb2b932f1ff13b86",
+          "disk": "22794882ea00d83a4bbd838911edc0b578bf00893603f44f484758396fa92420",
+          "cache": "built",
+          "worker": "worker-2"
+        }
+      ],
+      "reclaimed": 1
+    },
+    {
+      "job": "f160d139451362dc356decb07e4550cc01868f2850cd985f0cbcabdaa8478989",
+      "mode": "separate",
+      "status": "succeeded",
+      "filesPerVm": 1,
+      "elapsedMs": 2286,
+      "passed": [
+        4
+      ],
+      "expected": [
+        4
+      ],
+      "download": 409,
+      "workspace": "c9ffcc7be872b408c0535c2f29bbf37b51792e730122222348adbeee070602a1",
+      "tasks": [
+        {
+          "vm": "4bbe4ddd66c557502ba1e852583686b9c9450d231aafbba7814dd64c89d48628",
+          "disk": "24244133808258853b743303ac98a07d82ae57fd26ba8af34da5289727f6a62d",
+          "cache": "hit",
+          "worker": "worker-2"
+        },
+        {
+          "vm": "5fa74cada1f18d67319e012093fd2908fa815459a1e33e9a7c6ed342324aca8f",
+          "disk": "9c0cf55812ea24eaf46c2dc5f4eb82d06afacba927c71360020c249c3ce13686",
+          "cache": "built",
+          "worker": "worker-1"
+        }
+      ],
+      "reclaimed": 2
+    },
+    {
+      "job": "24d69137f8ac50131f6521ddfbf271f0440a6121062b6bc6162ddc9676f26d23",
+      "mode": "review",
+      "status": "succeeded",
+      "filesPerVm": 5,
+      "elapsedMs": 6693,
+      "passed": [
+        74,
+        75,
+        75
+      ],
+      "expected": [
+        75,
+        75,
+        75
+      ],
+      "download": 200,
+      "workspace": "09213710d93235794d19534eb93af77db23b6ee43f80af1476b38e0300f5f4a9",
+      "tasks": [
+        {
+          "vm": "ad83375769d39832ca1cc054c195085d4f457061242a4926f1c9491bf5bae7d0",
+          "disk": "6e90ded0f0c87a893aa667b5b54ecde00d275a4edcd74a7ffc38865e6058e486",
+          "cache": "built",
+          "worker": "worker-1"
+        },
+        {
+          "vm": "12a7bf5ecb708afe0f3497b39262457b3d54f0e11d2b80281636d384e0d2a13a",
+          "disk": "f818cab4c16fd3602ff6d9b53ea0094cf8a44e33db4c278463f0986c405e81df",
+          "cache": "built",
+          "worker": "worker-2"
+        },
+        {
+          "vm": "d9dd5b1eb6e8cdfb69194130e9bfd4e39544c9fb93f8fc6edb84174e342a5916",
+          "disk": "c51b1137839de1972e469cb359a898a4a27f6c375b1f4e589207c9af24db05a8",
+          "cache": "hit",
+          "worker": "worker-1"
+        }
+      ],
+      "reclaimed": 3
+    },
+    {
+      "job": "3493d08329cb426960aff36940a66b972c69b4c2b1ffb71ba4a37296d3df4502",
+      "mode": "review",
+      "status": "succeeded",
+      "filesPerVm": 5,
+      "elapsedMs": 5777,
+      "passed": [
+        74,
+        75,
+        75
+      ],
+      "expected": [
+        75,
+        75,
+        75
+      ],
+      "download": 200,
+      "workspace": "09213710d93235794d19534eb93af77db23b6ee43f80af1476b38e0300f5f4a9",
+      "tasks": [
+        {
+          "vm": "2fd410fefecb2dff0c03426a5c90c6386e15ecbae272cd6a13514b88d53ec6a6",
+          "disk": "f1b7693128488cf4720146682b5f0e17e740a2edf43202818273cbcc4c4cb495",
+          "cache": "hit",
+          "worker": "worker-1"
+        },
+        {
+          "vm": "6b79d980d17e48a55f6f0330d190d4f978e827a95bfb9ad3b8b00998bb8a64f1",
+          "disk": "25bd5ffb66a7496d587e552bccadb896b0443bba32905d84cf9a7cb4959620f9",
+          "cache": "hit",
+          "worker": "worker-2"
+        },
+        {
+          "vm": "7617e9a23746106d2f3f9a90e3739d76f5fce0a5f5a11ea05b66b48f23dd8acb",
+          "disk": "9b099a3c32ce92a730daa2b96713837cd26fad886aae691cace47c80c0d5df43",
+          "cache": "hit",
+          "worker": "worker-1"
+        }
+      ],
+      "reclaimed": 3
+    },
+    {
+      "job": "875cad9df4bc3a7d7f2292cafcbb7cf8bc92d19cbd90bc319f72932116a13492",
+      "mode": "review",
+      "status": "succeeded",
+      "filesPerVm": 5,
+      "elapsedMs": 5673,
+      "passed": [
+        74,
+        75,
+        75
+      ],
+      "expected": [
+        75,
+        75,
+        75
+      ],
+      "download": 200,
+      "workspace": "09213710d93235794d19534eb93af77db23b6ee43f80af1476b38e0300f5f4a9",
+      "tasks": [
+        {
+          "vm": "10365948540ebe5a4029543df88c5c62b652d91982af0aad4c4160d0c6493f24",
+          "disk": "68d4fb7094e53281737bc2ee1393b38700446fc660a87854e97d51a290784f4b",
+          "cache": "hit",
+          "worker": "worker-1"
+        },
+        {
+          "vm": "93ee3c330bdc05a7ee2854ad6b686f49991ef3b87f6ecaffa750d248b0fdbef7",
+          "disk": "a45be563ccc5440e65488e23b0578f8259baa2b0e808d36f6d0623cc1d3115f7",
+          "cache": "hit",
+          "worker": "worker-2"
+        },
+        {
+          "vm": "23ecf3ac5fb767b32ff27c56b037ef8603826747cf548d7369941108807cf1ca",
+          "disk": "be9ddd88c180a19214c1faca1b519bc75610a99be141d32917286f0e06702661",
+          "cache": "hit",
+          "worker": "worker-1"
+        }
+      ],
+      "reclaimed": 3
+    }
+  ]
+}

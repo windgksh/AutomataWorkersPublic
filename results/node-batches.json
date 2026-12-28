@@ -1,0 +1,564 @@
+{
+  "profile": {
+    "hosts": 2,
+    "slotsPerHost": 8,
+    "memoryMiB": 256,
+    "budgetMiBPerHost": 2048,
+    "node": "v22.24.0"
+  },
+  "repository": "https://github.com/fastify/process-warning.git",
+  "commit": "19006e34719a11c2f088f39290a2b7d5b7c4556f",
+  "testsAt": "b21b91f1d7fcd130bb3ce56a37446b4c8f72dc09",
+  "files": [
+    "test/emit-interpolated-string.test.js",
+    "test/emit-once-only.test.js",
+    "test/emit-reset.test.js",
+    "test/emit-set.test.js",
+    "test/emit-unlimited.test.js",
+    "test/esm.test.mjs",
+    "test/index.test.js",
+    "test/issue-88.test.js",
+    "test/no-warnings.test.js",
+    "test/spy-warning.test.js"
+  ],
+  "passedPerVersion": [
+    24,
+    24,
+    25,
+    25
+  ],
+  "sourceDigest": "a7a1e65f428b0e74ec7851b5bd381bc52b19b38c01b71bc4ac8a661c6654f29a",
+  "proofDigest": "9c9864d65218110f8fffd84c23c75ea63f68f2216c864f5ed5279aff42cbb5fa",
+  "requests": 140,
+  "reclaimed": 2052,
+  "runs": [
+    {
+      "key": "1x1",
+      "requests": 1,
+      "filesPerVm": 1,
+      "medianMs": 9717,
+      "medianRound": 3,
+      "taskVMs": 40,
+      "trials": [
+        {
+          "round": 1,
+          "elapsedMs": 10259,
+          "workerMs": 112513,
+          "vmCount": 40,
+          "reclaimed": 40,
+          "byHost": [
+            20,
+            20
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 2,
+          "elapsedMs": 9730,
+          "workerMs": 111023,
+          "vmCount": 40,
+          "reclaimed": 40,
+          "byHost": [
+            20,
+            20
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 3,
+          "elapsedMs": 9717,
+          "workerMs": 112373,
+          "vmCount": 40,
+          "reclaimed": 40,
+          "byHost": [
+            20,
+            20
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 4,
+          "elapsedMs": 9596,
+          "workerMs": 110034,
+          "vmCount": 40,
+          "reclaimed": 40,
+          "byHost": [
+            20,
+            20
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 5,
+          "elapsedMs": 9353,
+          "workerMs": 108663,
+          "vmCount": 40,
+          "reclaimed": 40,
+          "byHost": [
+            20,
+            20
+          ],
+          "peakLeases": 16
+        }
+      ]
+    },
+    {
+      "key": "1x2",
+      "requests": 1,
+      "filesPerVm": 2,
+      "medianMs": 6489,
+      "medianRound": 5,
+      "taskVMs": 20,
+      "trials": [
+        {
+          "round": 1,
+          "elapsedMs": 6358,
+          "workerMs": 57268,
+          "vmCount": 20,
+          "reclaimed": 20,
+          "byHost": [
+            10,
+            10
+          ],
+          "peakLeases": 15
+        },
+        {
+          "round": 2,
+          "elapsedMs": 6908,
+          "workerMs": 58052,
+          "vmCount": 20,
+          "reclaimed": 20,
+          "byHost": [
+            10,
+            10
+          ],
+          "peakLeases": 15
+        },
+        {
+          "round": 3,
+          "elapsedMs": 6406,
+          "workerMs": 55830,
+          "vmCount": 20,
+          "reclaimed": 20,
+          "byHost": [
+            10,
+            10
+          ],
+          "peakLeases": 15
+        },
+        {
+          "round": 4,
+          "elapsedMs": 6635,
+          "workerMs": 56311,
+          "vmCount": 20,
+          "reclaimed": 20,
+          "byHost": [
+            10,
+            10
+          ],
+          "peakLeases": 15
+        },
+        {
+          "round": 5,
+          "elapsedMs": 6489,
+          "workerMs": 55225,
+          "vmCount": 20,
+          "reclaimed": 20,
+          "byHost": [
+            10,
+            10
+          ],
+          "peakLeases": 15
+        }
+      ]
+    },
+    {
+      "key": "1x5",
+      "requests": 1,
+      "filesPerVm": 5,
+      "medianMs": 5230,
+      "medianRound": 2,
+      "taskVMs": 8,
+      "trials": [
+        {
+          "round": 1,
+          "elapsedMs": 5044,
+          "workerMs": 18281,
+          "vmCount": 8,
+          "reclaimed": 8,
+          "byHost": [
+            4,
+            4
+          ],
+          "peakLeases": 6
+        },
+        {
+          "round": 2,
+          "elapsedMs": 5230,
+          "workerMs": 18371,
+          "vmCount": 8,
+          "reclaimed": 8,
+          "byHost": [
+            4,
+            4
+          ],
+          "peakLeases": 6
+        },
+        {
+          "round": 3,
+          "elapsedMs": 5476,
+          "workerMs": 19189,
+          "vmCount": 8,
+          "reclaimed": 8,
+          "byHost": [
+            4,
+            4
+          ],
+          "peakLeases": 6
+        },
+        {
+          "round": 4,
+          "elapsedMs": 5175,
+          "workerMs": 18079,
+          "vmCount": 8,
+          "reclaimed": 8,
+          "byHost": [
+            4,
+            4
+          ],
+          "peakLeases": 6
+        },
+        {
+          "round": 5,
+          "elapsedMs": 5295,
+          "workerMs": 18328,
+          "vmCount": 8,
+          "reclaimed": 8,
+          "byHost": [
+            4,
+            4
+          ],
+          "peakLeases": 6
+        }
+      ]
+    },
+    {
+      "key": "1x10",
+      "requests": 1,
+      "filesPerVm": 10,
+      "medianMs": 6298,
+      "medianRound": 4,
+      "taskVMs": 4,
+      "trials": [
+        {
+          "round": 1,
+          "elapsedMs": 6164,
+          "workerMs": 12221,
+          "vmCount": 4,
+          "reclaimed": 4,
+          "byHost": [
+            2,
+            2
+          ],
+          "peakLeases": 3
+        },
+        {
+          "round": 2,
+          "elapsedMs": 6701,
+          "workerMs": 12339,
+          "vmCount": 4,
+          "reclaimed": 4,
+          "byHost": [
+            2,
+            2
+          ],
+          "peakLeases": 3
+        },
+        {
+          "round": 3,
+          "elapsedMs": 6508,
+          "workerMs": 12335,
+          "vmCount": 4,
+          "reclaimed": 4,
+          "byHost": [
+            2,
+            2
+          ],
+          "peakLeases": 3
+        },
+        {
+          "round": 4,
+          "elapsedMs": 6298,
+          "workerMs": 12022,
+          "vmCount": 4,
+          "reclaimed": 4,
+          "byHost": [
+            2,
+            2
+          ],
+          "peakLeases": 3
+        },
+        {
+          "round": 5,
+          "elapsedMs": 6286,
+          "workerMs": 12293,
+          "vmCount": 4,
+          "reclaimed": 4,
+          "byHost": [
+            2,
+            2
+          ],
+          "peakLeases": 3
+        }
+      ]
+    },
+    {
+      "key": "10x1",
+      "requests": 10,
+      "filesPerVm": 1,
+      "medianMs": 84831,
+      "medianRound": 2,
+      "taskVMs": 400,
+      "trials": [
+        {
+          "round": 1,
+          "elapsedMs": 84149,
+          "workerMs": 1250861,
+          "vmCount": 400,
+          "reclaimed": 400,
+          "byHost": [
+            200,
+            200
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 2,
+          "elapsedMs": 84831,
+          "workerMs": 1253811,
+          "vmCount": 400,
+          "reclaimed": 400,
+          "byHost": [
+            196,
+            204
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 3,
+          "elapsedMs": 85218,
+          "workerMs": 1250667,
+          "vmCount": 400,
+          "reclaimed": 400,
+          "byHost": [
+            199,
+            201
+          ],
+          "peakLeases": 16
+        }
+      ]
+    },
+    {
+      "key": "10x5",
+      "requests": 10,
+      "filesPerVm": 5,
+      "medianMs": 27014,
+      "medianRound": 2,
+      "taskVMs": 80,
+      "trials": [
+        {
+          "round": 1,
+          "elapsedMs": 26967,
+          "workerMs": 377648,
+          "vmCount": 80,
+          "reclaimed": 80,
+          "byHost": [
+            42,
+            38
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 2,
+          "elapsedMs": 27014,
+          "workerMs": 369335,
+          "vmCount": 80,
+          "reclaimed": 80,
+          "byHost": [
+            41,
+            39
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 3,
+          "elapsedMs": 28346,
+          "workerMs": 367151,
+          "vmCount": 80,
+          "reclaimed": 80,
+          "byHost": [
+            39,
+            41
+          ],
+          "peakLeases": 16
+        }
+      ]
+    },
+    {
+      "key": "10x10",
+      "requests": 10,
+      "filesPerVm": 10,
+      "medianMs": 21178,
+      "medianRound": 2,
+      "taskVMs": 40,
+      "trials": [
+        {
+          "round": 1,
+          "elapsedMs": 21483,
+          "workerMs": 260324,
+          "vmCount": 40,
+          "reclaimed": 40,
+          "byHost": [
+            16,
+            24
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 2,
+          "elapsedMs": 21178,
+          "workerMs": 257763,
+          "vmCount": 40,
+          "reclaimed": 40,
+          "byHost": [
+            17,
+            23
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 3,
+          "elapsedMs": 20528,
+          "workerMs": 254080,
+          "vmCount": 40,
+          "reclaimed": 40,
+          "byHost": [
+            18,
+            22
+          ],
+          "peakLeases": 16
+        }
+      ]
+    },
+    {
+      "key": "10xauto",
+      "requests": 10,
+      "filesPerVm": "auto",
+      "medianMs": 21534,
+      "medianRound": 3,
+      "taskVMs": 44,
+      "trials": [
+        {
+          "round": 1,
+          "elapsedMs": 21268,
+          "workerMs": 252696,
+          "vmCount": 44,
+          "reclaimed": 44,
+          "byHost": [
+            19,
+            25
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 2,
+          "elapsedMs": 22063,
+          "workerMs": 257409,
+          "vmCount": 44,
+          "reclaimed": 44,
+          "byHost": [
+            19,
+            25
+          ],
+          "peakLeases": 16
+        },
+        {
+          "round": 3,
+          "elapsedMs": 21534,
+          "workerMs": 260044,
+          "vmCount": 44,
+          "reclaimed": 44,
+          "byHost": [
+            19,
+            25
+          ],
+          "peakLeases": 16
+        }
+      ]
+    }
+  ],
+  "recovery": {
+    "filesPerVm": 5,
+    "extraTimedTests": 1,
+    "passed": [
+      25,
+      25,
+      26,
+      26
+    ],
+    "attempts": [
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "interruptedAfterFiles": 1,
+    "stoppedHost": 2,
+    "retryHost": 1,
+    "reclaimed": 13,
+    "remainingVMs": 0,
+    "remainingWritableDisks": 0
+  },
+  "drafts": [
+    {
+      "repository": "https://github.com/fastify/process-warning.git",
+      "commit": "19006e34719a11c2f088f39290a2b7d5b7c4556f",
+      "testsAt": "b21b91f1d7fcd130bb3ce56a37446b4c8f72dc09",
+      "expected": 25,
+      "passed": [
+        24,
+        25,
+        25
+      ],
+      "changeDigest": "520b66df69c0a410bd7fe8d31a72a54570aee9379468c426400718ecfd7fd2a1",
+      "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+      "draftingMs": 2167,
+      "verificationMs": 5237,
+      "reclaimed": 6
+    },
+    {
+      "repository": "https://github.com/fastify/fastify-error.git",
+      "commit": "ceb6cdeff014315755f9e46037ccfb926e05ea0f",
+      "testsAt": "f639471757f4773d6c8db16846bd706fa387d054",
+      "expected": 17,
+      "passed": [
+        16,
+        17,
+        17
+      ],
+      "changeDigest": "63eafa0d3c41f4f0fe1bc0dd7e0b560b0bf3caa21af84dc22e697217ea5f4580",
+      "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+      "draftingMs": 3600,
+      "verificationMs": 3216,
+      "reclaimed": 3
+    }
+  ]
+}

@@ -1,0 +1,1408 @@
+{
+  "version": 1,
+  "taskVMs": 82,
+  "results": [
+    {
+      "model": "Qwen2.5-Coder-1.5B-Instruct · Q4_K_M",
+      "stages": [
+        {
+          "feedback": false,
+          "rewrite": false,
+          "hints": false,
+          "preparationMs": 49006,
+          "verificationMs": 4799,
+          "reclaimed": 10,
+          "proposed": 5,
+          "accepted": 0,
+          "cases": [
+            {
+              "repo": "tj/commander.js",
+              "draft": "unchanged",
+              "request": "b93b5e0b824c03fa7d66bdd823e84f17085aa1d8ff29134a653ea0e452812a56",
+              "modelMs": 4510
+            },
+            {
+              "repo": "fastify/fastify-plugin",
+              "draft": "unchanged",
+              "request": "d1cd836716ca260c1f1d4817c174a1d1a57645e474f676d2e839ed7d0da4fe19",
+              "modelMs": 5559
+            },
+            {
+              "repo": "npm/npm-normalize-package-bin",
+              "draft": "proposed",
+              "request": "fbe520f8c1fd506f30dec55da8e87d1d109d9c0f4a5d93bf5c63a81fd065e2ca",
+              "modelMs": 2647,
+              "job": "7dec552bf060c96aee65bfe75a0d2116289ea30e33f847f8f781de6186455121",
+              "change": "de6d51ce4dc08ed503a73fd2bff55a4bed4ddbf3a021c7083053df7bcc48676c",
+              "tests": 16,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 16,
+                  "passed": 15,
+                  "worker": "worker-1",
+                  "vm": "71c72322523a206d2c147e2166bf215ddad785902c0c6665997c59daf9c97932",
+                  "disk": "f4e89da95c327693e663db3f3ed9a385e3507b4620891531a3604f836b65c138"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 16,
+                  "passed": 15,
+                  "worker": "worker-2",
+                  "vm": "12f14dbcf2afd51d56b4877182871bea59bce8d6dc4b4c955afaf6affa3ef091",
+                  "disk": "066a535a5ff5ee675cd27036703529c30bd2c8cdf95c1e87f33b49ba1f6e7b0c"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "sindresorhus/pretty-ms",
+              "draft": "unchanged",
+              "request": "7bd12684530686b09f7703ad5829fa280ef10e320aa8fec3e76311c37226390b",
+              "modelMs": 2305
+            },
+            {
+              "repo": "pinojs/pino-std-serializers",
+              "draft": "proposed",
+              "request": "5d4bff0164787f7e9eeab3ea4d0c0caa3d28d3364de49f39d71474414359e664",
+              "modelMs": 1182,
+              "job": "ceb256b2143fba392a10a84cd72ac2bb9e486a93e2628237113dd3d661d20db6",
+              "change": "13a483e85f9d405efd7c51376e898078b569e495308c248687609e5486299064",
+              "tests": 33,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 33,
+                  "passed": 32,
+                  "worker": "worker-1",
+                  "vm": "e65164321565fdd7b96b64c38abf540552798afea38396d45ecf0212fc214265",
+                  "disk": "91116407e57b5e770c5596eb6b36c8846bbf4f7639301ecfebf7d0ed275fc3aa"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 33,
+                  "passed": 31,
+                  "worker": "worker-2",
+                  "vm": "2433b1537df788dc576d5068279ce3c548691bbe1583c9d41ded389d5d73e454",
+                  "disk": "d7ac9622cc0e4486650f2eb781c8de4b51ac7d172687988e370a377492ddc3f0"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "sindresorhus/indent-string",
+              "draft": "unchanged",
+              "request": "cb6bd08edd9decb5910989b71665bbd9a91d98e71675d5278a9501b20b63b05f",
+              "modelMs": 2344
+            },
+            {
+              "repo": "npm/abbrev-js",
+              "draft": "proposed",
+              "request": "2d62201fb90cc760329726eefa1452104daf97db25e271dfe711b1d0a598f802",
+              "modelMs": 2541,
+              "job": "83a1771169d211cfb655267869fa2a89339c687b6f97ddf7db19ac0d8494de0b",
+              "change": "8be58b73b6d33bcab2e656c60dbfdb9e182ca23d7763976b02b7b248863efc03",
+              "tests": 5,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 5,
+                  "passed": 4,
+                  "worker": "worker-1",
+                  "vm": "1bb52d0e8f2bb2ecad7e467b042882795db13ddadd4fac25941f3856088f84d5",
+                  "disk": "8876ca066af0d175243a0557765708e354d3ef84fbc05d9d48379d80d1f44ac6"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 5,
+                  "passed": 4,
+                  "worker": "worker-2",
+                  "vm": "093f59e610952d5ae22553542b3f2d3c02e8798aef18ece1cc6e5de91ce6ef7c",
+                  "disk": "569dd6bb3b8a380e52a7ec2b8c01584ec9963df45f3d68916cd05f57734fad3e"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "npm/validate-npm-package-name",
+              "draft": "proposed",
+              "request": "9d0882cc5be4d7da6e309687a8c7702dde151dc23148a22c0cdbfeb2d06bf4ff",
+              "modelMs": 2336,
+              "job": "c71d125c5b686aadd5f4809ebecff3107271bf50c62509cf73d1580b6bb79786",
+              "change": "8b0209781287cecfded9cf05f537acfdc6e0eae07b536e142bc65bf99af4c0e3",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "30ff45047ef40e6ffb164e7d4a66a8fb3c4a09e7099f56269a8a40fe6fe9ece0",
+                  "disk": "52ea3c70c37833dde6559c9412ae69272aabb58d5be2cd63d226753d8eb15987"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-2",
+                  "vm": "c948f66ddb05192f669876471c96e38775c89ba452f9607fecda4858f3bdccae",
+                  "disk": "ec961af5de6285e736800ea2f8a86a1a285feeb409668c22a02cfbebbc2d8e10"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "wooorm/trim-trailing-lines",
+              "draft": "proposed",
+              "request": "d08986c25387b66958f0eb3dec2577a2652e6760a287de97d33cfdf6a8b0dbd1",
+              "modelMs": 2459,
+              "job": "914fcd1ccb315e729e9de51d6c763b266abc2b9d625df48c35e2eca25d0145d5",
+              "change": "468a0149fb7e040e53fcbff76a184ae67532df028cbeda76ad866fbb91471ba5",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "c0f4e0547dc07ea6407380f348469bbaa6157910a09d84c3fd4151e699d241e5",
+                  "disk": "8837f04539b3f84d15f1024c86c8e2aead476dbdc4d6112866f6297872a77903"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-2",
+                  "vm": "b421ae759be61d602deb3d51383ffb65c73601cd2e995ad638e509453634a73f",
+                  "disk": "b93f6383533f2775133f766667f120dd939c5a54cae69e2f192802f97d2070ae"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "wooorm/longest-streak",
+              "draft": "unchanged",
+              "request": "2c9783609561a1379b05c268167dab8b6d6f6999e0cd758f3331866a0a0f2836",
+              "modelMs": 10853
+            }
+          ]
+        },
+        {
+          "feedback": true,
+          "rewrite": false,
+          "hints": false,
+          "preparationMs": 57033,
+          "verificationMs": 3834,
+          "reclaimed": 5,
+          "proposed": 2,
+          "accepted": 1,
+          "cases": [
+            {
+              "repo": "tj/commander.js",
+              "draft": "unchanged",
+              "request": "3266cb1fd1bbf137e783efad69ce14ed5dbe809a5ebf57a0c62ff44a1b59a423",
+              "modelMs": 5877
+            },
+            {
+              "repo": "fastify/fastify-plugin",
+              "draft": "unchanged",
+              "request": "02d90cf46dde4af34078b4a88f632b1c4cac89d1e6c9102d0bba1cb021641bd0",
+              "modelMs": 5917
+            },
+            {
+              "repo": "npm/npm-normalize-package-bin",
+              "draft": "unchanged",
+              "request": "5de715ffdcfa717e8f5fdbf0c81432de4e249195f328e0cb547277b6e4c765a9",
+              "modelMs": 4066
+            },
+            {
+              "repo": "sindresorhus/pretty-ms",
+              "draft": "unchanged",
+              "request": "f0350f4cb7c9e501da1793058fc4f755364c65f69bf35ada56511089923a2bfb",
+              "modelMs": 2724
+            },
+            {
+              "repo": "pinojs/pino-std-serializers",
+              "draft": "repeated",
+              "request": "d51aa4e69c9d52b9001a82aff4b001751870f12c84c8bcf4d4baecc2310a2ec5",
+              "modelMs": 2045
+            },
+            {
+              "repo": "sindresorhus/indent-string",
+              "draft": "unchanged",
+              "request": "c0caaa3b5d038e240e612166838400aeaa956715445f98d5d56a1e6b22b0df04",
+              "modelMs": 2703
+            },
+            {
+              "repo": "npm/abbrev-js",
+              "draft": "repeated",
+              "request": "80ed44f1ea443896a5b879a42c178b23d09fbe800aed1148a5e1629dc2f90d25",
+              "modelMs": 3302
+            },
+            {
+              "repo": "npm/validate-npm-package-name",
+              "draft": "proposed",
+              "request": "69e4a02b5086d0b2e54c81c4a7da015838e540a4e7774f2cc8e4e16d4deadd8e",
+              "modelMs": 4245,
+              "job": "98b556f98edadf5da3b2a540efb364696fc073a48c74274e295e9ab12baa098e",
+              "change": "055a4a0c1343b374a378891c53f5932a3c02480e6539ec5e04a0504a7e086d02",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "a5a1528f1ae22d37770c26e98400459d8ca115512e42c4e7b737d88958cbfeb8",
+                  "disk": "07ac19d8f4d19e060cf7c48fa79e8fc80300a66eed3aa9d70a2d422582bd1fc1"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 1,
+                  "worker": "worker-2",
+                  "vm": "b1a859d42c4222d05c7d09b663abb30b91cef6ef370c88065f8137c9562e6ea2",
+                  "disk": "8366747c9abcec35fc767fdb39ec71b5d0869293121992f9c80c58b80f8ca557"
+                },
+                {
+                  "phase": "replay",
+                  "tests": 1,
+                  "passed": 1,
+                  "worker": "worker-1",
+                  "vm": "7e3d8af73f9d973e621bd9a1cc976edf8dbf250628f98b1d6cb562bb3024cafc",
+                  "disk": "633fe403679d64503972c257102081c1ae7a77618fbac7431c46e6662f039ff5"
+                }
+              ],
+              "status": "succeeded",
+              "download": 200,
+              "patchHash": "ed69634f4f89ddef8deb9de284a4a864350526894c1577faac2d2397154fc74f"
+            },
+            {
+              "repo": "wooorm/trim-trailing-lines",
+              "draft": "proposed",
+              "request": "d1c277109644b385c2e88c805bdf216de72df2629446388add57f595d1d5506e",
+              "modelMs": 3121,
+              "job": "33e3e7dada2a0e370b3621b7182a07f734f269afe0ff7d8a0f8543bd56bbd4bc",
+              "change": "163d4169d9f5abb011939544609f943a6a51a18fda5d17e376a970aea3cf15f1",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "fe4dbeace39859a52aeaf6b3e38fea268d472c5cd670b8d2d31e2da324326f5d",
+                  "disk": "9895e510b2ca1fc9f02798cede5558c2e8f03a21a84ebb2023d53e03bb12aaae"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-2",
+                  "vm": "5f0aeaddaf59ef616340fff89ab5615ae29160bd191aaf85cca76e85ea551c1c",
+                  "disk": "d197afe99fc74174d002e58ec34a303af9df9ddb81748e61487b7e5647747b56"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "wooorm/longest-streak",
+              "draft": "unchanged",
+              "request": "76db7b3696d4b557a5dd3964fcf13c43c2efa485879f974f4d8994bbcfc36c81",
+              "modelMs": 11642
+            }
+          ]
+        },
+        {
+          "feedback": true,
+          "rewrite": true,
+          "hints": false,
+          "preparationMs": 60028,
+          "verificationMs": 5287,
+          "reclaimed": 11,
+          "proposed": 5,
+          "accepted": 1,
+          "cases": [
+            {
+              "repo": "tj/commander.js",
+              "draft": "unchanged",
+              "request": "c4bc1e007a2075cda5c7cdfc8052e2b03e82fc54e89283af2561165878d45344",
+              "modelMs": 6703
+            },
+            {
+              "repo": "fastify/fastify-plugin",
+              "draft": "proposed",
+              "request": "bd0cdf7c05c639d516f0dcb0dabc7817df1ea8aa2776c82282b1fc0ea384811c",
+              "modelMs": 7331,
+              "job": "ead3aeb0c9a1cebff9691bd9cd3d605f5fba0dbd0edb67eadca04b9fd7260406",
+              "change": "5df8afc3123036a49c39c76f56e8e354a3a8963cf4c3a929e55ea3f54ef77a73",
+              "tests": 14,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 14,
+                  "passed": 13,
+                  "worker": "worker-1",
+                  "vm": "f7c29e752c65fa0977adf1c8118fb0799625e07c801cd0bc62504b9917a92321",
+                  "disk": "d265d4dae0b0e53f24976195db1a9e5cc4c552f8f32da72cdc6dbd3c9534e80b"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 14,
+                  "passed": 13,
+                  "worker": "worker-2",
+                  "vm": "3a2e8c08e9303801e432fec5063132279cab9ced1ba34cb2cece7a6484a10aae",
+                  "disk": "0a642cebe939575151799da9c8d2f40d56d580956d54a1fb9524169946fe8e01"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "npm/npm-normalize-package-bin",
+              "draft": "unchanged",
+              "request": "9c1e6a943b43948cbdbad61da963c0a674705dadd141c3af1d402e1448f2a2d0",
+              "modelMs": 4186
+            },
+            {
+              "repo": "sindresorhus/pretty-ms",
+              "draft": "unchanged",
+              "request": "9935d200c23d92f4f82229a447c961b24bfdb98fd7a5c068accdbf695aaa978f",
+              "modelMs": 3663
+            },
+            {
+              "repo": "pinojs/pino-std-serializers",
+              "draft": "proposed",
+              "request": "e9f8a847810c80c98259c0f74d2a66fd610d523c2412868b81383e783de9af63",
+              "modelMs": 2810,
+              "job": "c6ea3cc65ad05446ce3bba4a0b38a8c641374113adcb46ef54262792fc32cf3b",
+              "change": "4d13f48499be86370c0625591b6f7dcb9450772e07e79ecf81e8fedf77ee314d",
+              "tests": 33,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 33,
+                  "passed": 32,
+                  "worker": "worker-1",
+                  "vm": "b63f8f9f89ffb2a88d5fd06abddd8da08963a63db25ccdef9c61afa42dd8edec",
+                  "disk": "92b477d97b8a8fdf600700a259c98f6d0b906cda19a3b6da32f1b6db63f0da73"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 33,
+                  "passed": 32,
+                  "worker": "worker-2",
+                  "vm": "7879126f81c69aab5e5efe9ac044d4edaf96a1a05c07efa6c4a61ccefac83a34",
+                  "disk": "b675fc738a8e3ebff449870388ab726a27f675924640a9eaa665f21fa9bff4c2"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "sindresorhus/indent-string",
+              "draft": "unchanged",
+              "request": "bb67d9727381f26164e0b5cc8f3d3f96cd6ca1d1450403037c7a5bd12a193519",
+              "modelMs": 3629
+            },
+            {
+              "repo": "npm/abbrev-js",
+              "draft": "proposed",
+              "request": "d52351e8284f1f95633d1515bccda1e72ecde4f603b7c1711770500c32f48c91",
+              "modelMs": 4054,
+              "job": "a5278a902555dcaff83ff5aa34d9296c8e55b5896f3d968d619a388d8b923e36",
+              "change": "9330e2903ffa0f5190ef4e321c7e2a206170b72162d3c2171bd3915b2b6089e7",
+              "tests": 5,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 5,
+                  "passed": 4,
+                  "worker": "worker-1",
+                  "vm": "48f71799ef2170749a7be614fc1e6a5c668a997571208b73851a02b3f668f97f",
+                  "disk": "829b2fed22ff9b8417bbd3e85f552001995404c3a851ead0445c0e30869f30d3"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 5,
+                  "passed": 4,
+                  "worker": "worker-2",
+                  "vm": "1a1d97d00f6e4c1ec761128bb212daddf397a233d57a856b547e07e19ae971aa",
+                  "disk": "664a2e143277918034e9353cbee384962322db8e8bafc3c04ab40f30d0af37c8"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "wooorm/trim-trailing-lines",
+              "draft": "proposed",
+              "request": "bc37c447b231b7873d9e14ddd556871fe910aa392b2587308dbb9e74763d81b5",
+              "modelMs": 3756,
+              "job": "505082d80df2ec9650c4c3bf99268434186e835c8d6efcbcfdc0397c5fddac05",
+              "change": "7ccacaf3d1c26e7acdd67ec910c4b9629212a1748304378c3e27987fdc82a8eb",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "55734807208ca6564acab1ee86ac78c57b73c2923d7f5ebf5dfcc0be2c5a2d82",
+                  "disk": "8153cb7b8142f612596af17af56ca0943ea3cb4c4afa7c188474a21f296391c5"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 1,
+                  "worker": "worker-2",
+                  "vm": "37ed13c5883affd7e92d90b806660f97d38e9f9f1014acf4388b992a814888fa",
+                  "disk": "a3e5519286a3441e4baacf4dda47126c102b60a2969c9b4cc15c477ee95ead75"
+                },
+                {
+                  "phase": "replay",
+                  "tests": 1,
+                  "passed": 1,
+                  "worker": "worker-1",
+                  "vm": "1abf7ba611b7487f208d59d58d3d52a4c7ea13fbfb9323db0073bc5137fdf37d",
+                  "disk": "ca041ec872482c53cf4b10016c9314fa918ce664d68211eb90aadd1dfbb4f217"
+                }
+              ],
+              "status": "succeeded",
+              "download": 200,
+              "patchHash": "b3c63cd6bfc3bb778425c9e080c0b248a44c1611be602d1796cb31bfd551f8de"
+            },
+            {
+              "repo": "wooorm/longest-streak",
+              "draft": "proposed",
+              "request": "c1a2cdde4c8c75cc26f08505e78c60fdc8411d3fe1d96a4aeef2ae6bb37a6ffe",
+              "modelMs": 13660,
+              "job": "32751d7daed8b7cd2f2aeb7576c733dfae90ccfc9a4b69245cbed9a990c574a1",
+              "change": "5760f22a7292da1c18d9833bdd58b76f5861c05019920f18669232a02f4839c6",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "28c20cdbef15f551282244aae46483122cee38783c4dade3788fdee1b6f802fc",
+                  "disk": "c4486538d3bf3ec1896ff20189b6944964c4104a8ae3cb7ecc02bd71af2f72fd"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-2",
+                  "vm": "69bf521e150856340937c17721e95e22a2eee402223e85ae539a8bc666379126",
+                  "disk": "aa0aafa8964f8013209350076fc893dac5ff36bc1c3261e23c9d6a7c40d96004"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            }
+          ]
+        },
+        {
+          "feedback": true,
+          "rewrite": true,
+          "hints": true,
+          "preparationMs": 51695,
+          "verificationMs": 4078,
+          "reclaimed": 8,
+          "proposed": 4,
+          "accepted": 0,
+          "cases": [
+            {
+              "repo": "tj/commander.js",
+              "draft": "proposed",
+              "request": "950f6184008ff602cf47bd04f83440b24444016a8aef3733cb2b390ffe3e28b8",
+              "modelMs": 8887,
+              "job": "191514c6205b25853bfe91907e949a3b0d9fc3d74782982982909140a6fcce4d",
+              "change": "d1f0ba435558f9f2f6cd5332df1d2e2afbfdd8d700a071d93dd6b33bbc1bae65",
+              "tests": 23,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 23,
+                  "passed": 22,
+                  "worker": "worker-1",
+                  "vm": "bf64f3e5085a3b9ad634d61846c6416678b0a8459b0e8ee2e086cb2f6b37c466",
+                  "disk": "9f47c638fe50f7e86c8bc9e760eb6e3b963d226ad5bca2b4664894d232a95a33"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 0,
+                  "passed": 0,
+                  "worker": "worker-2",
+                  "vm": "cefda8a3ffba068b3cee37f6b462c0396472dafa351a41f4d08f07a25af5ae8a",
+                  "disk": "7b3d02951920c5eac4a02cbd35c95f87c4afe96532abd143b1c1c21210855343"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "fastify/fastify-plugin",
+              "draft": "proposed",
+              "request": "4bfb4529f83cc6acbcac38cea308289022eba94d45a56c817c67da12328076f7",
+              "modelMs": 7467,
+              "job": "859aadacabd090e67d3dd1798ba5a70285ee57e91eb52e724aaa64405c0e6b46",
+              "change": "2705e39d69997c42bf358a3cf3526cf042845b0b12a0f287d381c5accde62af3",
+              "tests": 14,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 14,
+                  "passed": 13,
+                  "worker": "worker-1",
+                  "vm": "b7a743aa98b9acc7f62f7979cc0734c0a91ead8eb9d1f02a7472754757696a8e",
+                  "disk": "d9d81c9f3f304ec246049977fcb1bd4b4fc9fc5ad063f50818f6f8decded5dcd"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 14,
+                  "passed": 12,
+                  "worker": "worker-2",
+                  "vm": "96f8167885508e79efa253a39fcf90fd8c533c316485e6d29801e5fc8127a975",
+                  "disk": "f75c35fb94539d6c013265a7083a8dc640f5cc4bcdd0f259d41441bc7c9c4fbd"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "npm/npm-normalize-package-bin",
+              "draft": "unchanged",
+              "request": "36f07675f25b7fbf9b0b25db070e0b7ec4311abe3ce9fac6518a2b13ad1a54b1",
+              "modelMs": 2797
+            },
+            {
+              "repo": "sindresorhus/pretty-ms",
+              "draft": "unchanged",
+              "request": "559f6ecc895581f7024b9fd83224648be355eca96dd6f9eeb5c1875bf1e21156",
+              "modelMs": 2314
+            },
+            {
+              "repo": "pinojs/pino-std-serializers",
+              "draft": "repeated",
+              "request": "2788ac49c085a54701febf34c243723dadbffb99fc59516ac858689c40ed2f3c",
+              "modelMs": 2906
+            },
+            {
+              "repo": "sindresorhus/indent-string",
+              "draft": "unchanged",
+              "request": "ddf270af214a7d6de460df262c45cf1b1490004f236006255e5adc0fcff06629",
+              "modelMs": 2609
+            },
+            {
+              "repo": "npm/abbrev-js",
+              "draft": "proposed",
+              "request": "f9968160722d07d06aa2a94af65a9507bd87462a38a1c0a821b6db57e690e0d9",
+              "modelMs": 4022,
+              "job": "603e9400bfc9368b5cd3766893048aa065acbd156cb1c8f2aed2e6959b3faedb",
+              "change": "13c4f49d1847fe948c966e9db249139378ee683b50adfd9d8965aba750d1fdbc",
+              "tests": 5,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 5,
+                  "passed": 4,
+                  "worker": "worker-1",
+                  "vm": "eef96ffaa9a2e7a7d28e28f474cec18f9692fb49aa3b41d41aa51186caeb1b50",
+                  "disk": "86cb31c027ec0790f42d5f8f15889354efb025104dc6ab65c91e4bfdd858e219"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 5,
+                  "passed": 1,
+                  "worker": "worker-2",
+                  "vm": "515f41b167e5287ac0480873b58f4683379df73e362b9481d181825b0e31e4cd",
+                  "disk": "869681e740c5170fbc81258c938585e832d7d38a6f5db2bcca6ddae6c02cf0cd"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "wooorm/longest-streak",
+              "draft": "proposed",
+              "request": "924eacc7e9a71cba7b183bb80f47b86acec977cef286c5b0ddf62c10fb8b8b61",
+              "modelMs": 11200,
+              "job": "219b48895f8f8e68abd84479461fd040a8ed88a64ce7e840289f93f2815f1f3d",
+              "change": "11b5f3b411ed37ea1ebb297392a9c21a6c6008ee63b2174fc69302d48ef2636f",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "435d0adeadaa4ba1bfc1d0f7619136b1e1cabb91907145f8e2faae9800fc3565",
+                  "disk": "e4984a4938cdd25dc001e30cf8cf5dc783688607cf28a13c369029bc3a450fdb"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-2",
+                  "vm": "45064c950cc1e8ff9d644dd1638c31c949e0c83c80f0a2026b60b9398c7ed4b4",
+                  "disk": "a5f00864ee6ac2239cd661bd439eb5301311901937ddab0e114f3d43071716e7"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            }
+          ]
+        }
+      ],
+      "requested": 10,
+      "proposed": 16,
+      "accepted": 2
+    },
+    {
+      "model": "Qwen2.5-Coder-7B-Instruct · Q4_K_M",
+      "stages": [
+        {
+          "feedback": false,
+          "rewrite": false,
+          "hints": false,
+          "preparationMs": 188615,
+          "verificationMs": 9183,
+          "reclaimed": 20,
+          "proposed": 8,
+          "accepted": 4,
+          "cases": [
+            {
+              "repo": "tj/commander.js",
+              "draft": "unchanged",
+              "request": "b93b5e0b824c03fa7d66bdd823e84f17085aa1d8ff29134a653ea0e452812a56",
+              "modelMs": 25135
+            },
+            {
+              "repo": "fastify/fastify-plugin",
+              "draft": "proposed",
+              "request": "d1cd836716ca260c1f1d4817c174a1d1a57645e474f676d2e839ed7d0da4fe19",
+              "modelMs": 23217,
+              "job": "44a3181309bf8d6d42338785850c4f360e1071b69697d783d16755cb1b301a28",
+              "change": "6b6218b16cd0af6c273a50316f24e8230597d20a9009e92f2e4431911cbf1656",
+              "tests": 14,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 14,
+                  "passed": 13,
+                  "worker": "worker-1",
+                  "vm": "d42f4e987b79d8b0d712e03efb848aaed857a158ba2bc0ca94b676f83353c0f4",
+                  "disk": "8bbcc4f0e311818fbe21e93300bac1e32a236d4763ea0e0ac21ab752d39b1e6b"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 14,
+                  "passed": 12,
+                  "worker": "worker-2",
+                  "vm": "7de59e69ddd02681f156956cb1d686ed9e67e0927358a687af771fc3479c47cf",
+                  "disk": "607cfe484a0c7a514cff199db9515d4a7684ed04449823bdf4f33bf213197303"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "npm/npm-normalize-package-bin",
+              "draft": "proposed",
+              "request": "fbe520f8c1fd506f30dec55da8e87d1d109d9c0f4a5d93bf5c63a81fd065e2ca",
+              "modelMs": 10584,
+              "job": "e6c118126dbd0c53d7145a9247707f881ee94d54b2200e73fdbf73f61182bb75",
+              "change": "4f71911c17eb2dcaedfef2d4c78c9f7dfa185f4287ea10d7b59950c1ab554de9",
+              "tests": 16,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 16,
+                  "passed": 15,
+                  "worker": "worker-1",
+                  "vm": "8d2fe440a6f15ae534e93ddab5967e2e3c84890cd3036171a931f75ca876bac1",
+                  "disk": "9d06b33c560a3411886e34682e7aae227d316a4cf2a2431a8fded6e04a70216b"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 16,
+                  "passed": 6,
+                  "worker": "worker-2",
+                  "vm": "a3c23bafe9d481a18231eb92c8285ba2f5804cb580edf86c62e4a3af62ba21fb",
+                  "disk": "1b2c3ddfe1fa95882a5c87d8241f12e527f4e0c7e5a627e073809478c151f518"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "sindresorhus/pretty-ms",
+              "draft": "proposed",
+              "request": "7bd12684530686b09f7703ad5829fa280ef10e320aa8fec3e76311c37226390b",
+              "modelMs": 12446,
+              "job": "46b15eb9738416d03b6dc87e299d08ea9780e9a0110a91d7967d73bcecb12f9d",
+              "change": "136101fc9c8b5cfff22561eafec6296fbd7381c8b512f7e62ade5bc46c3411a8",
+              "tests": 59,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 59,
+                  "passed": 57,
+                  "worker": "worker-1",
+                  "vm": "3a3fb654d6c1da494f9adeac4ee4e8aabcf8c6755f9099cca9bcbabe124716a5",
+                  "disk": "7d00e95fc09dab249f22dbece705c7b1fc1b2f66548f331da1e46e64fb5b4a5b"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 59,
+                  "passed": 48,
+                  "worker": "worker-2",
+                  "vm": "3a1cf857dd59f8e3c8a24d5177b8ec2d938b1fd1b6e1b78f4d02032d47426a67",
+                  "disk": "023bcfc18760e5ed58750eb779c5ee7f7a6361bca6d8bd310e09fc420882f00a"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "pinojs/pino-std-serializers",
+              "draft": "proposed",
+              "request": "5d4bff0164787f7e9eeab3ea4d0c0caa3d28d3364de49f39d71474414359e664",
+              "modelMs": 12419,
+              "job": "c0fb4e6d82c3001b9ad94eb6335f5c9e5554045a2fb580b8d0b1fc32bc76b782",
+              "change": "b3f7fb1ff4010adc4f7f3c2a14f3575cd08d12c481f6bbe797f11b9302302269",
+              "tests": 33,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 33,
+                  "passed": 32,
+                  "worker": "worker-1",
+                  "vm": "99d1a85c15770c0702d92eaf811a8d0854f75284d253cb99a7379e805a664c47",
+                  "disk": "7809e009edc42b2c0a2a5fe2eaf8265c1455f1f097b5151ec607edd5e0529769"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 33,
+                  "passed": 33,
+                  "worker": "worker-2",
+                  "vm": "453376d381e6e3f85a92847a026f48c3ecfae000b08981d622d4987cc6b5e463",
+                  "disk": "ba44b94401e3823917f855c1feccf7c260873e1bfddef0da6cc2a5a365dbc283"
+                },
+                {
+                  "phase": "replay",
+                  "tests": 33,
+                  "passed": 33,
+                  "worker": "worker-1",
+                  "vm": "9462ca8cc58d90fefcb624b471fea20ea200d1a25678583f8134839b6a4bb585",
+                  "disk": "cb378f976b5e33709a41d0da27421787485dde25f618e2478d45522053910c8c"
+                }
+              ],
+              "status": "succeeded",
+              "download": 200,
+              "patchHash": "ecbd459ff5d9962b2a3d66ede246e82ca623667038990e18b1787fc4e1a0007c"
+            },
+            {
+              "repo": "sindresorhus/indent-string",
+              "draft": "unchanged",
+              "request": "cb6bd08edd9decb5910989b71665bbd9a91d98e71675d5278a9501b20b63b05f",
+              "modelMs": 10392
+            },
+            {
+              "repo": "npm/abbrev-js",
+              "draft": "proposed",
+              "request": "2d62201fb90cc760329726eefa1452104daf97db25e271dfe711b1d0a598f802",
+              "modelMs": 14786,
+              "job": "f55caa5d4dded74678dff6d36437db6efbc5b08c58d31a8fa6c5cacd93168b6a",
+              "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+              "tests": 5,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 5,
+                  "passed": 4,
+                  "worker": "worker-1",
+                  "vm": "5022ce41a3ddfc0ea4291e81e18fef078138463c181c81f063ffc1590eb1234f",
+                  "disk": "2b227b619fbf738456cf17cb8537de06b443525eaf214c491b21e2ece90944e0"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 5,
+                  "passed": 5,
+                  "worker": "worker-2",
+                  "vm": "ced3e81405b8a77ace5fa760f7627eba996af42e4f2d1f0ed6ca927fed4286ec",
+                  "disk": "9ceeadc4620f7786140d62fec2dbb0b01fe77e8704f8d0b8afa9f0eec755f740"
+                },
+                {
+                  "phase": "replay",
+                  "tests": 5,
+                  "passed": 5,
+                  "worker": "worker-1",
+                  "vm": "568146576f9966c95fea0e3226dcfc8749e623cdb59e743bd1603423e26981a1",
+                  "disk": "0d748d8e66c705c37233027ce85006569fadb471920ddec8e1dde8c6d31483f6"
+                }
+              ],
+              "status": "succeeded",
+              "download": 200,
+              "patchHash": "81ec92c755e1263918934f48b5665f527eaf7ab71198d590c37e6bf684bfc78f"
+            },
+            {
+              "repo": "npm/validate-npm-package-name",
+              "draft": "proposed",
+              "request": "9d0882cc5be4d7da6e309687a8c7702dde151dc23148a22c0cdbfeb2d06bf4ff",
+              "modelMs": 14293,
+              "job": "4cd5e767c8bfc168d107b39316eadd57419052c0f6582366b91264dde3b71e80",
+              "change": "4d462f2aa45fc7757f9c7035a81dbe3af67481bdb7dddb247ab47260a87a92bf",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "a1c773951b2f1e0ffeecd6b6c12181faf45a5dadca8be4ee51ed9d31c3ed3ab4",
+                  "disk": "d0be75a5e28947394827475ac7c79829054bd49e2010a2957f953d3287f66dcc"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 1,
+                  "worker": "worker-2",
+                  "vm": "b3ff022f34399dee38c67436d525a9bfe229e53c83cfb3cb0309bca057adc87a",
+                  "disk": "68ae2a77b5e84a4affcfc80d2c01e9968548ca52ce180b771543d50b5646aa91"
+                },
+                {
+                  "phase": "replay",
+                  "tests": 1,
+                  "passed": 1,
+                  "worker": "worker-1",
+                  "vm": "8d3f2c06c3295dfce5d8768259504c00c2e7989b91abeed7d61484daea8e7b6a",
+                  "disk": "d60a25f44a5c3ef2560c76bfc522ac453b6f05a0e53a9a4b19b1555576a2d1dd"
+                }
+              ],
+              "status": "succeeded",
+              "download": 200,
+              "patchHash": "474d64cd0247e8c4664bfd6ff959c49d1d451b427832b18a734018b103426e0a"
+            },
+            {
+              "repo": "wooorm/trim-trailing-lines",
+              "draft": "proposed",
+              "request": "d08986c25387b66958f0eb3dec2577a2652e6760a287de97d33cfdf6a8b0dbd1",
+              "modelMs": 11140,
+              "job": "e220ab96a688b641f10c527e89c5e896e7ca927c4922119c8e5b2c00fc743468",
+              "change": "824355beeff3b45570e1ecc5aca017fa2713af38ed47f701aed22bfba03eb0ed",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "8eca58f1f0ff05a2177b5187e386bbe5f76f4c3126b440f90ecbde31e808ea91",
+                  "disk": "1143ce74c6c6a278f95e33efdbeb31c37edf2480468440928eb83dc7a0525cb3"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 1,
+                  "worker": "worker-2",
+                  "vm": "5bea4bb9da4a7437a4f5d1c373bfd55860dc9f33d26bb79136da64cd38e58100",
+                  "disk": "acc6fb0f80b98832e044dec18a191984c7335149157ecfe810e828e734431818"
+                },
+                {
+                  "phase": "replay",
+                  "tests": 1,
+                  "passed": 1,
+                  "worker": "worker-1",
+                  "vm": "695eae73b2d43f5360578ae0a2fbed28728844643bebfd621067fbc887a3a3f1",
+                  "disk": "c435c53b0405db8fe17b08b1062c85a271158f0f19610eed7d83d0d21c9fd63e"
+                }
+              ],
+              "status": "succeeded",
+              "download": 200,
+              "patchHash": "90cefb60b094ed9706508a155e7eb2c2912f51ae46bbea04a27bdfb57b93193d"
+            },
+            {
+              "repo": "wooorm/longest-streak",
+              "draft": "proposed",
+              "request": "2c9783609561a1379b05c268167dab8b6d6f6999e0cd758f3331866a0a0f2836",
+              "modelMs": 45029,
+              "job": "5b9e9eb5012981e83b50d8dc14e8d15ae781726a053fa6f90cb95675b989b453",
+              "change": "70309272f9afb5efbb8fff8bb3d6970b8c03f82fc10de572b5a8c4ba3c73d436",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "e993ed6cb99936ab696944eb71264607c705ad3b5cc45860221bda7dc6097b14",
+                  "disk": "49e00c85ae69cd0a171637fbbc25d510443dfd8f1438a667e416181983c313ba"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-2",
+                  "vm": "e691d28e2a361175b47f97f5ed460fa93aa503db949f3e347d0ff276dd96af96",
+                  "disk": "97e07e638908f374dae9b30f197d697f16f4fea85d5e7f7712c5abbc42b65395"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            }
+          ]
+        },
+        {
+          "feedback": true,
+          "rewrite": false,
+          "hints": false,
+          "preparationMs": 159265,
+          "verificationMs": 8882,
+          "reclaimed": 9,
+          "proposed": 4,
+          "accepted": 1,
+          "cases": [
+            {
+              "repo": "tj/commander.js",
+              "draft": "proposed",
+              "request": "3266cb1fd1bbf137e783efad69ce14ed5dbe809a5ebf57a0c62ff44a1b59a423",
+              "modelMs": 26318,
+              "job": "5550165276f6aa1e919f3a86f7324e58555f4969c89eeca2ca16373b02f3209d",
+              "change": "370743c416deb9712d4abd8367b594d41e56e870314c8ba29d9a431741cc3e1f",
+              "tests": 23,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 23,
+                  "passed": 22,
+                  "worker": "worker-1",
+                  "vm": "5e48e4530f444d575f27c66fd38b7ff3fc34d9491a230415310a31c5eac08e75",
+                  "disk": "5d342139d998621f1f2edc6563119fff1813f458875d1426893e88ac19ee73f8"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 23,
+                  "passed": 22,
+                  "worker": "worker-2",
+                  "vm": "8819da790256288f30f85fea5fd80f3902af7850b57f01412f94abb9985dddb4",
+                  "disk": "a41ee39d373ebd2059d906580466cc6b0450e859e00a3fd48171f3ee50a3bd53"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "fastify/fastify-plugin",
+              "draft": "proposed",
+              "request": "926d4522fd1888428dca54e20093e14d38c8039cf68ee44e4ef26ea65d2a19d8",
+              "modelMs": 31029,
+              "job": "ea070427266098451bf1873068e82a25578ddabfd0756ef25d0554dacc0a449e",
+              "change": "284df9df4856bb7c9c55e8f1e43281e4e0a2a87f8ffc95b8866641e3637edf47",
+              "tests": 14,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 14,
+                  "passed": 13,
+                  "worker": "worker-1",
+                  "vm": "c18f74f726cb14ac54d6f035f24a057ef098387705a6f86d417674f461eec3b6",
+                  "disk": "58733f4af485d3e3385c633fcd6c9a51b6237b50b9646c2995c9a7ec2105de23"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 14,
+                  "passed": 13,
+                  "worker": "worker-2",
+                  "vm": "375bbd1f9339e033deee935af4236e59ce79e326060cc158df63022c6be5d299",
+                  "disk": "48504ddd1a2576c490859f60b21fb16b69ec081612464e16bd7190850d9da7bf"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "npm/npm-normalize-package-bin",
+              "draft": "proposed",
+              "request": "2419823833f65d0fd3a8795f55cfff22f1ae402371f61a14645d6f6f92cc4932",
+              "modelMs": 18646,
+              "job": "d370db401d37bf14690516cd4b3584f18206de8fa00d7a84fd7202db1f6096f6",
+              "change": "40ba1cd157e79a23ec8cdc478857cfff3afaff1968d9d069936cd326fe097c3b",
+              "tests": 16,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 16,
+                  "passed": 15,
+                  "worker": "worker-1",
+                  "vm": "172ac48e404f18d6b89c73e2c5702e16673aaee87f8170b0773d9d1b77ba6a5e",
+                  "disk": "0b9abff39014fa022957e6ea0a00feb8a49004ad02aafda317f7291975518022"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 16,
+                  "passed": 6,
+                  "worker": "worker-2",
+                  "vm": "24c7c9d2f0834d811567d9e09d75ab46463dcb178f8fb1e66e56c15fa67edf0d",
+                  "disk": "c93213b02e3280eed207e78a2fac79e516ddc461e576d3e342222a3197490d74"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "sindresorhus/pretty-ms",
+              "draft": "proposed",
+              "request": "82958501a272eeeee57413123cbc8bcc9890742bbd2b8451f1d03292e7b27396",
+              "modelMs": 17391,
+              "job": "59c6c7f3ea35af9f889d5d906db72d11b1ea26f3992d8c6d5fabcc57820fed74",
+              "change": "e01e50e31a79b6fd2b36bd41f95bf373f2b8b203c3088de82e7fbe9a12468c07",
+              "tests": 59,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 59,
+                  "passed": 57,
+                  "worker": "worker-1",
+                  "vm": "720130a1d55e7b06f8c45c1b1507462df9dad38650a26250ac3513392874e1ad",
+                  "disk": "bbb974dee2d6d385971a6ed5a50a56687653096fba4c9d7d554fff9df0b255de"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 59,
+                  "passed": 59,
+                  "worker": "worker-2",
+                  "vm": "f798d276798dc7efb748e34637b9cbadf480ec59995b373b79b04d048cb0cbfc",
+                  "disk": "a633a71b472d9e5b54bd68619442d11259840d4cc5508ef4f130ced2ae132503"
+                },
+                {
+                  "phase": "replay",
+                  "tests": 59,
+                  "passed": 59,
+                  "worker": "worker-1",
+                  "vm": "c06afd83538bc2997f62f62165b907ed1ae0901fecbaa406310dd554b25fbbf1",
+                  "disk": "7ba9df8562d153d85539a7cf30a6eebbaa63c36270e4bef996ff4d7a44a5e78d"
+                }
+              ],
+              "status": "succeeded",
+              "download": 200,
+              "patchHash": "3aa1930c811283b30ae05bb49f4c9690b80da5dea2d2c08a71f3ce4c9fb885e3"
+            },
+            {
+              "repo": "sindresorhus/indent-string",
+              "draft": "unchanged",
+              "request": "c0caaa3b5d038e240e612166838400aeaa956715445f98d5d56a1e6b22b0df04",
+              "modelMs": 12451
+            },
+            {
+              "repo": "wooorm/longest-streak",
+              "draft": "unchanged",
+              "request": "30122d04c8d8d51fb6d56f2ea1ad68f7e6e0260a0473ab02f978462a4efa8a5d",
+              "modelMs": 48411
+            }
+          ]
+        },
+        {
+          "feedback": true,
+          "rewrite": true,
+          "hints": false,
+          "preparationMs": 152936,
+          "verificationMs": 5910,
+          "reclaimed": 9,
+          "proposed": 4,
+          "accepted": 1,
+          "cases": [
+            {
+              "repo": "tj/commander.js",
+              "draft": "repeated",
+              "request": "3b0a7a8898522e819a7ebb31b154c8a0e912f4118a33c3561548162fe959a8d0",
+              "modelMs": 30867
+            },
+            {
+              "repo": "fastify/fastify-plugin",
+              "draft": "proposed",
+              "request": "a8d37531b2ae976349ff61da836f73e4043542b41170cddfa25046550a66ff41",
+              "modelMs": 32103,
+              "job": "5a921d7e1776a2c562e218fcc956081e85fc7115e108003f9e38b4e1d72ceb6b",
+              "change": "08ef0522d8644d9681c1b3bba3e267416fa9585ecd82f57766b49e50a5a8eb6f",
+              "tests": 14,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 14,
+                  "passed": 13,
+                  "worker": "worker-1",
+                  "vm": "5473776da5f2fbe05bb7852a3a0f0647674580302e1a15ca01278c8107bfbf2f",
+                  "disk": "3601f0fef5cdb9cfdb7014be2aaf390f7a1cff1eb77503a968a4765ba69aa615"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 14,
+                  "passed": 14,
+                  "worker": "worker-2",
+                  "vm": "ea276945fb8de1bc08c7db95514982e4af52d827a9cf60576bdf3f25414c3678",
+                  "disk": "aea392a81b7a0f2eb61fa5c06944e73a6dfa6793fa7708ebc44927f0cf3ce2fa"
+                },
+                {
+                  "phase": "replay",
+                  "tests": 14,
+                  "passed": 14,
+                  "worker": "worker-1",
+                  "vm": "eb00c5940b5d05a409066823da6df8b12a8182ed98717ed8718cf13c8fdc95bb",
+                  "disk": "c0c9671566b4038550175324b729f58e5bc47d1a4c6ab34888df352809663cd7"
+                }
+              ],
+              "status": "succeeded",
+              "download": 200,
+              "patchHash": "dff1309622072895871fb44ea0c29bbdae84cb7d82348ee15f1b0966982bc223"
+            },
+            {
+              "repo": "npm/npm-normalize-package-bin",
+              "draft": "proposed",
+              "request": "e11be084b396b212f7be86085171cdc1151e8fb383578d1b4cf1a9d9a0f3c774",
+              "modelMs": 22599,
+              "job": "50f99d131e351db65813ca16eef6d3fe29d046cb279863c0b64578f919e318f2",
+              "change": "c51fd01d30311adfbb096246edeb9835d80751f8746db5d05d463998ab9d07d6",
+              "tests": 16,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 16,
+                  "passed": 15,
+                  "worker": "worker-1",
+                  "vm": "3ed54b4af09a06dedbdbd390449946de41e4be5941da88decff2c84b7304de24",
+                  "disk": "6c739bf5f485e84470eae5a4cd0f9677c60f9bda368f614364075677392a5360"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 16,
+                  "passed": 15,
+                  "worker": "worker-2",
+                  "vm": "6d65475be8febb6604722df53dab46a239d0a7c6c8ea666d1a56c93ffdf7fdfd",
+                  "disk": "41d804b171100baab54bdf8c5449dfec3ec46767660445edf17ddadc29b59b80"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "sindresorhus/indent-string",
+              "draft": "proposed",
+              "request": "bb67d9727381f26164e0b5cc8f3d3f96cd6ca1d1450403037c7a5bd12a193519",
+              "modelMs": 16196,
+              "job": "dedb6bdca15633665f3b96c689a7f220f244286925bb9dfbde54082a49ba543f",
+              "change": "4d483be12b48bd163833d8bb87b92ca3772e81bf6ea5e2702b48f075b1c62623",
+              "tests": 15,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 15,
+                  "passed": 14,
+                  "worker": "worker-1",
+                  "vm": "019f2cb08f1019cd50118e18f07ed24f2976bd03a9dcf06e2446621d22a2c300",
+                  "disk": "66402b7a3bc179333d05351dce4907b0a926d619f50c4044213f59509b22ece3"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 15,
+                  "passed": 14,
+                  "worker": "worker-2",
+                  "vm": "6d6a4a3730ea890d276a363944341f05a5b7a472b8d5624ec5a67594f3aac4b0",
+                  "disk": "1754d96780922cf333886a0ac002d74209f359e99a9e0a73cd3b6151a35da30d"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "wooorm/longest-streak",
+              "draft": "proposed",
+              "request": "c1a2cdde4c8c75cc26f08505e78c60fdc8411d3fe1d96a4aeef2ae6bb37a6ffe",
+              "modelMs": 46648,
+              "job": "fb2b51a0cbe1c2befbd6c3c8b4a5d51815de1510bee8d8e06c77702637c3f9c4",
+              "change": "ef6b198d307efc90eae5fb5187946340d21309367922a50925dd68a9204d6479",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "2fdf55e20120bee15ecda309e17e2ce42f6d367c06a86372b213d8f9f17aabee",
+                  "disk": "005943001b41ba0a14ff29cba0b119e2915d6edef789b9f31d6c9a6be01bb974"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-2",
+                  "vm": "d67ba372bd42798d909fb87dfb7bbe5fe8f58b2db07f36f87c321f7a1beff929",
+                  "disk": "42e5f60ab907bcf2db79a922c60afc738af7c55a9b343892f7be7f2a83749ade"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            }
+          ]
+        },
+        {
+          "feedback": true,
+          "rewrite": true,
+          "hints": true,
+          "preparationMs": 105163,
+          "verificationMs": 5992,
+          "reclaimed": 10,
+          "proposed": 4,
+          "accepted": 2,
+          "cases": [
+            {
+              "repo": "tj/commander.js",
+              "draft": "proposed",
+              "request": "950f6184008ff602cf47bd04f83440b24444016a8aef3733cb2b390ffe3e28b8",
+              "modelMs": 25430,
+              "job": "ad67d52aefd0609c672d8a30b3075685996f9461d92278201816f9ecd7d8ae50",
+              "change": "adf7d34afcf30ae6125bc3f7cdcb11ee138a56ac4e9c2ab3a2fe3b79e3ab7410",
+              "tests": 23,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 23,
+                  "passed": 22,
+                  "worker": "worker-1",
+                  "vm": "083307e69964e01801a79080b2e3cbfd4e6a0bcca1f6767dd66dce42e2b9a18b",
+                  "disk": "59c101ac2cc11422083a1dfb523c05663993aab1836a3d4493f1f8805777380f"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 23,
+                  "passed": 23,
+                  "worker": "worker-2",
+                  "vm": "354dff99b88b09cccc74ec1457b44b99f9572cad632017bb899e1a41be708fc9",
+                  "disk": "af5df3ec2f156d30f72b213fb00d83a2950ed0660d4f79b20e2ab21212ae3ac6"
+                },
+                {
+                  "phase": "replay",
+                  "tests": 23,
+                  "passed": 23,
+                  "worker": "worker-1",
+                  "vm": "c8699038f38d5898f89e9a93deadaf0019692679247440e5395d8a539f4cd4de",
+                  "disk": "0cefdf2d00cf79ff2a0f23200971b6f3167315b0667cf319471c60c1076f1cc7"
+                }
+              ],
+              "status": "succeeded",
+              "download": 200,
+              "patchHash": "5d771f6d35f1ccf9e1d7a3b547a58a3e18ef40938f310c183b9509732ae0c428"
+            },
+            {
+              "repo": "npm/npm-normalize-package-bin",
+              "draft": "proposed",
+              "request": "568f17f40bc6fa7be09a0908a96d807978c7443aa80c25598872a65640b1eb76",
+              "modelMs": 17356,
+              "job": "bd18e8d64059f5243c0c763476cb120e8ff4e4da5f45f329609996d84820ed89",
+              "change": "a912dfb8a1ca56017de6c31ab4fd529864ec6e30c7670e7d6e60dfaa5452fab7",
+              "tests": 16,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 16,
+                  "passed": 15,
+                  "worker": "worker-1",
+                  "vm": "94d0db315b84803e877e508ba96d9a68f28addde80e758865a8c4e0825b9aad9",
+                  "disk": "6f9b30e903795173fda0038ecb461c156cf4d02b5e3a090e72ca4ac5e436786b"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 16,
+                  "passed": 16,
+                  "worker": "worker-2",
+                  "vm": "2d038ca66766993220720e6294d133e037bc00930d5689aee83657f935a797ac",
+                  "disk": "6a360f9c0c5b395a513feacadae77922f4a1a8a00db765d38c1a3a36e4fddfe1"
+                },
+                {
+                  "phase": "replay",
+                  "tests": 16,
+                  "passed": 16,
+                  "worker": "worker-1",
+                  "vm": "646531125c06b85694c78d94608fa238fc317cf14baf0a5a5f23a0634942a0ba",
+                  "disk": "f8f6e95a4cdd0b447d7497f5ea686461ebcc83d5278e6f01637006d29e2c4dba"
+                }
+              ],
+              "status": "succeeded",
+              "download": 200,
+              "patchHash": "07fb5083abfb1ff65c5c4ea3f81fcbd86aaf10df41f64d0fd9361e1a920153e2"
+            },
+            {
+              "repo": "sindresorhus/indent-string",
+              "draft": "proposed",
+              "request": "98de31e6d618d1944b9e8c018229dbe9004f43b19671a771e8805bfd873658a3",
+              "modelMs": 19510,
+              "job": "d6cb8d7f4bfabeb2e9abd440162618b293a0ad9fc21eb82996c648378c70169a",
+              "change": "84c597a98c6f8f37c4e8522910ffe0e7ad827547c1f953300103899f18b647f0",
+              "tests": 15,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 15,
+                  "passed": 14,
+                  "worker": "worker-1",
+                  "vm": "ef4676871044e5bee75ca56f4e3b6df3083999287e85c2cc9e5c6c4f74345c06",
+                  "disk": "841fe0f783fedc1fbe2a2c474937f90cb0285895f3c0fc16c76112d60dc19af4"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 15,
+                  "passed": 7,
+                  "worker": "worker-2",
+                  "vm": "bccdb1f280a3e30dfd47e2b0ebabdfe96961ca4c9b8a71b78333b4f54f64eae9",
+                  "disk": "fd9cddb14d0688373630a1aea0c271660649ebcd6b5d4a5452b007f08af9f64b"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            },
+            {
+              "repo": "wooorm/longest-streak",
+              "draft": "proposed",
+              "request": "924eacc7e9a71cba7b183bb80f47b86acec977cef286c5b0ddf62c10fb8b8b61",
+              "modelMs": 39554,
+              "job": "914bead1b1b3d47baaed982431b8a344317b24a79cc8de4626de1620fb8b3610",
+              "change": "3aad69c592baa95f3451d625c01cb73c1b9574fb342dddc2f93edcbb1092d58f",
+              "tests": 1,
+              "phases": [
+                {
+                  "phase": "baseline",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-1",
+                  "vm": "3987311e80153e34f9868b75c1b21a743c79d23ab9b3880f33176aab4d8c45c7",
+                  "disk": "bcd2bd3cb44c93842f3577a6997c3e7d70938e2e0909a0e91e909c0241f5aa65"
+                },
+                {
+                  "phase": "candidate",
+                  "tests": 1,
+                  "passed": 0,
+                  "worker": "worker-2",
+                  "vm": "8950eee0e9edffd30303f1371f32dc403d2fe2066d28a2f7aa8b2117ccc8d1fb",
+                  "disk": "826691f747e41a95861873770d9c1088afed356513d69f2e467f7f03d80f86ad"
+                }
+              ],
+              "status": "failed",
+              "download": 409
+            }
+          ]
+        }
+      ],
+      "requested": 10,
+      "proposed": 20,
+      "accepted": 8
+    }
+  ]
+}

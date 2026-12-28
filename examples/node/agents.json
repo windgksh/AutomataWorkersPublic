@@ -1,0 +1,305 @@
+[
+  {
+    "name": "Agent · tj/commander.js",
+    "repository": "https://github.com/tj/commander.js.git",
+    "commit": "c807ce933836d0d99719bac82ee477f3d7eb4268",
+    "testsAt": "1536d5bb9da38d1d94926aedfa31c8ece1f7dce5",
+    "editable": [
+      "lib/command.js"
+    ],
+    "include": [
+      "index.js",
+      "lib/argument.js",
+      "lib/error.js",
+      "lib/help.js",
+      "lib/option.js",
+      "lib/suggestSimilar.js",
+      "package.json"
+    ],
+    "tests": {
+      "tests/options.optsWithGlobals.test.js": 9,
+      "tests/args.literal.test.js": 2,
+      "tests/args.variadic.test.js": 7,
+      "tests/argument.chain.test.js": 5
+    },
+    "regression": {
+      "path": "tests/options.optsWithGlobals.test.js",
+      "includes": "when same named option used in sub CLI and program set value"
+    },
+    "timeout": 10,
+    "draft": {
+      "path": "lib/command.js",
+      "lines": [
+        976,
+        982
+      ],
+      "prompt": "When a command and an ancestor both define the same CLI option, an explicitly set ancestor value may have an undefined source. The source result must still follow the winning value. Each command records its own keys in cmd._optionValueSources. Keep the existing iteration order and return the entire snippet."
+    }
+  },
+  {
+    "name": "Agent · fastify/fastify-plugin",
+    "repository": "https://github.com/fastify/fastify-plugin.git",
+    "commit": "1471db655fdfda1dfaca38bf1a3c0f620acb5c53",
+    "testsAt": "7ba9af53e3c400588e844f9f2e497a9b069759cc",
+    "editable": [
+      "lib/getPluginName.js"
+    ],
+    "include": [
+      "index.js",
+      "lib/toCamelCase.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/extractPluginName.test.js": 1,
+      "test/bundlers.test.js": 9,
+      "test/checkVersion.test.js": 3,
+      "test/composite.test.js": 1
+    },
+    "regression": {
+      "path": "test/extractPluginName.test.js",
+      "includes": "extractPluginName tests"
+    },
+    "timeout": 10,
+    "draft": {
+      "path": "lib/getPluginName.js",
+      "lines": [
+        19,
+        24
+      ],
+      "prompt": "Extract the plugin name from a stack frame. File names can contain multiple dots, hyphens and spaces. Accept Windows and POSIX paths and ignore the line and column trailer and the last extension. Fall back to 'anonymous' if no frame matches. Keep the function name and existing stack matcher."
+    }
+  },
+  {
+    "name": "Agent · npm/npm-normalize-package-bin",
+    "repository": "https://github.com/npm/npm-normalize-package-bin.git",
+    "commit": "148c452ac1140425fc3d9dbaadd547f5caf5adda",
+    "testsAt": "5dfc8916bcaa1e6f4f4f233737dfc49dfec894d2",
+    "editable": [
+      "lib/index.js"
+    ],
+    "include": [
+      "package.json"
+    ],
+    "tests": {
+      "test/array.js": 5,
+      "test/nobin.js": 5,
+      "test/object.js": 6
+    },
+    "regression": {
+      "path": "test/array.js",
+      "includes": "dotty array with backslashes"
+    },
+    "timeout": 10,
+    "draft": {
+      "path": "lib/index.js",
+      "lines": [
+        44,
+        45
+      ],
+      "prompt": "Fix normalization of executable paths containing backslash separators and dot segments on a POSIX host. The target should be relative and cannot escape the package root. Use the existing join helper. Only return the variable definition."
+    }
+  },
+  {
+    "name": "Agent · sindresorhus/pretty-ms",
+    "repository": "https://github.com/sindresorhus/pretty-ms.git",
+    "commit": "c501a70c1954ca23b0d5407b081e72e6da90ca6f",
+    "testsAt": "c77bbd0026de7e4b996930640da5585ff9d0a0fe",
+    "editable": [
+      "index.js"
+    ],
+    "include": [
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 59
+    },
+    "regression": {
+      "path": "test.js",
+      "includes": "pad the days to 3 digits"
+    },
+    "timeout": 10,
+    "draft": {
+      "path": "index.js",
+      "lines": [
+        87,
+        87
+      ],
+      "prompt": "In a colon-formatted duration, the first field is never zero-padded. Later day fields, identified by short === 'd', should fit 364. Other later fields should fit 59. Return the minLength declaration."
+    }
+  },
+  {
+    "name": "Agent · pinojs/pino-std-serializers",
+    "repository": "https://github.com/pinojs/pino-std-serializers.git",
+    "commit": "334a1080acf8ef05bb5bf22c287a1aea47cd0396",
+    "testsAt": "a8f47a7dbf5ea8cf517d44d65fc74104c917193d",
+    "editable": [
+      "lib/err.js"
+    ],
+    "include": [
+      "index.js",
+      "lib/err-helpers.js",
+      "lib/err-proto.js",
+      "lib/err-with-cause.js",
+      "lib/req.js",
+      "lib/res.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/err.test.js": 20,
+      "test/err-with-cause.test.js": 13
+    },
+    "regression": {
+      "path": "test/err.test.js",
+      "includes": "uses toJSON() from class prototype"
+    },
+    "timeout": 10,
+    "draft": {
+      "path": "lib/err.js",
+      "lines": [
+        43,
+        44
+      ],
+      "prompt": "An error serialized through a custom toJSON must retain the original error as json.raw. It must stay writable and configurable but must not appear in enumerated keys or JSON. Preserve the return statement."
+    }
+  },
+  {
+    "name": "Agent · sindresorhus/indent-string",
+    "repository": "https://github.com/sindresorhus/indent-string.git",
+    "commit": "5a32e48a3e9ec58866abb61767bd7dd39a42e8e8",
+    "testsAt": "55fb1b1da3a8f5d2cabf5de01f75a3e8f983fcb3",
+    "editable": [
+      "index.js"
+    ],
+    "include": [
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 15
+    },
+    "regression": {
+      "path": "test.js",
+      "includes": "keeps CRLF intact"
+    },
+    "timeout": 10,
+    "draft": {
+      "path": "index.js",
+      "lines": [
+        35,
+        35
+      ],
+      "prompt": "Indent real lines without touching the inside of a CRLF. When includeEmptyLines is false skip whitespace-only lines, including long runs of blank lines, in linear time. Return the single regex declaration only."
+    }
+  },
+  {
+    "name": "Agent · npm/abbrev-js",
+    "repository": "https://github.com/npm/abbrev-js.git",
+    "commit": "7d26b01237bea985524e6d46f2d9e21b658788b1",
+    "testsAt": "d7ef5a960c41fd8ae996fd8be697b0f1b90c8c1b",
+    "editable": [
+      "lib/index.js"
+    ],
+    "include": [
+      "package.json"
+    ],
+    "tests": {
+      "test/test.js": 5
+    },
+    "regression": {
+      "path": "test/test.js",
+      "includes": "test 0"
+    },
+    "timeout": 10,
+    "draft": {
+      "path": "lib/index.js",
+      "lines": [
+        4,
+        4
+      ],
+      "prompt": "The function accepts rest arguments. Treat one string as a single entry instead of splitting it into characters. Also accept one array by taking a shallow copy. Multiple arguments must remain separate. Return only the declaration of list."
+    }
+  },
+  {
+    "name": "Agent · npm/validate-npm-package-name",
+    "repository": "https://github.com/npm/validate-npm-package-name.git",
+    "commit": "52ff0f181afeb60126ec0e623991130dd94785e2",
+    "testsAt": "23f220dad912024af5f3a48501f8f1bfbf8fa311",
+    "editable": [
+      "lib/index.js"
+    ],
+    "include": [
+      "package.json"
+    ],
+    "tests": {
+      "test/index.js": 1
+    },
+    "regression": {
+      "path": "test/index.js",
+      "includes": "validate-npm-package-name"
+    },
+    "timeout": 10,
+    "draft": {
+      "path": "lib/index.js",
+      "lines": [
+        33,
+        35
+      ],
+      "prompt": "Retain the existing check and add the equivalent rejection for a leading hyphen. The exact new message required by callers is 'name cannot start with a hyphen'. Use the same errors array."
+    }
+  },
+  {
+    "name": "Agent · wooorm/trim-trailing-lines",
+    "repository": "https://github.com/wooorm/trim-trailing-lines.git",
+    "commit": "8a42ce86e99aeded27e3c91879d9674ce1687ad4",
+    "testsAt": "b6c2331fc4d501c1cb38dafd7796260970e5bc0b",
+    "editable": [
+      "index.js"
+    ],
+    "include": [
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "regression": {
+      "path": "test.js",
+      "includes": "trimTrailingLines"
+    },
+    "timeout": 10,
+    "draft": {
+      "path": "index.js",
+      "lines": [
+        7,
+        9
+      ],
+      "prompt": "Remove all trailing CR and LF characters from the coerced string, including mixed CRLF endings. Preserve interior newlines and all other whitespace. Avoid quadratic worst-case behavior on a long run of non-final newlines. Preserve the named export."
+    }
+  },
+  {
+    "name": "Agent · wooorm/longest-streak",
+    "repository": "https://github.com/wooorm/longest-streak.git",
+    "commit": "f9c98198b3df838b8be506f58fdb49b91fcd2b2b",
+    "testsAt": "78b75946773103a49bd9000ff21027d3f50825e5",
+    "editable": [
+      "index.js"
+    ],
+    "include": [
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "regression": {
+      "path": "test.js",
+      "includes": "longestStreak"
+    },
+    "timeout": 10,
+    "draft": {
+      "path": "index.js",
+      "lines": [
+        11,
+        36
+      ],
+      "prompt": "Support repeated non-empty substrings of arbitrary length. Return the longest uninterrupted run, with non-overlapping occurrences. Reject empty or non-string patterns and keep the named export. Preserve the existing error semantics."
+    }
+  }
+]

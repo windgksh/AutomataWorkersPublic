@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "operator": "test harness",
+  "fieldReviews": 0,
+  "engine": "chromium",
+  "project": "npm/abbrev-js",
+  "job": "cfd84c5ac5201c42052d5dccf74ba3ee315d2ac4eb5ccf93d4ca9b6bc1f93576",
+  "patch": "5615e8248100105b3f1a93e47c34067ffdb9d21c1ca08fe1fd593c29cdc56641",
+  "passed": [
+    4,
+    6,
+    7,
+    7
+  ],
+  "checks": 7,
+  "attempts": 4,
+  "reclaimed": 4,
+  "verifiedDownloads": 2,
+  "emptyInboxes": 3,
+  "cancelBeforeSave": true,
+  "decision": "unsure",
+  "persistedVotes": 1,
+  "revoked": 403,
+  "clearedOnRefresh": true,
+  "idle": true,
+  "digest": "98b7dbef68eb47710346724c065064d4a3efbf76ce2a79237af026694106db3e"
+}

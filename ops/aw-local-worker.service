@@ -1,0 +1,29 @@
+[Unit]
+Description=Automata Workers | Virtax on the controller host
+Wants=aw-main.service virtax-worker.service
+After=aw-main.service virtax-worker.service systemd-tmpfiles-setup.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=aw-worker
+Group=aw-worker
+WorkingDirectory=/opt/automata-workers/current
+Environment=AW_LOCAL_QUEUE=1
+Environment=AW_SLOTS=8
+LoadCredential=virtax:/root/automata-workers/virtax/.virtax-state/api-key
+ExecStart=/opt/automata-workers/node/bin/node app/worker/daemon.mjs
+Restart=always
+RestartSec=4s
+TimeoutStopSec=50
+UMask=0077
+PrivateTmp=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+CapabilityBoundingSet=
+MemoryMax=768M
+CPUWeight=60
+[Install]
+WantedBy=multi-user.target

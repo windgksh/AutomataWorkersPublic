@@ -1,0 +1,895 @@
+{
+  "version": 1,
+  "repo": "npm/abbrev-js",
+  "commit": "7d26b01237bea985524e6d46f2d9e21b658788b1",
+  "testsAt": "d7ef5a960c41fd8ae996fd8be697b0f1b90c8c1b",
+  "reviewerCheck": "0e7ec5a3e1ff9bca9b7794a8b753a8396adba33b58b54486b6b01f2b8261bff6",
+  "delayMsPerReviewerFile": 4500,
+  "tests": 7,
+  "workflow": "fallback",
+  "jobs": 6,
+  "stopped": 3,
+  "reclaimed": 25,
+  "logicalBatches": 22,
+  "resultsDigest": "71cd2abe327d5f8513d65a52bf7c66e202aa8157d493e2c8991269858228678e",
+  "runs": [
+    {
+      "scenario": "control",
+      "job": "246189acb7c1fbcfc516c9f7e8fafdb4271049e4bcdd25ab7ea8e5965a29a797",
+      "scope": "15f05881b8e9b5d1ab4c00d1f09b9440bd6e0490f908a2e719c981b98fbbd352",
+      "elapsedMs": 20527,
+      "stop": null,
+      "events": [
+        "fallback_queued",
+        "replay_queued",
+        "job_succeeded"
+      ],
+      "action": "review_patch",
+      "stages": [
+        {
+          "phase": "baseline",
+          "variant": 0,
+          "passed": 4,
+          "worker": "worker-1",
+          "change": "b4d1f68b4ed36cc5c7dcef3040508986e5ea7c09985078fd353ab44cef953775",
+          "attempts": 1
+        },
+        {
+          "phase": "candidate",
+          "variant": 1,
+          "passed": 6,
+          "worker": "worker-2",
+          "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+          "attempts": 1
+        },
+        {
+          "phase": "candidate",
+          "variant": 2,
+          "passed": 7,
+          "worker": "worker-1",
+          "change": "e9a46d85e71a23ace76fc3689b4763c7bde29123bcac142441c78e7b04017dab",
+          "attempts": 1
+        },
+        {
+          "phase": "replay",
+          "variant": 2,
+          "passed": 7,
+          "worker": "worker-2",
+          "change": "e9a46d85e71a23ace76fc3689b4763c7bde29123bcac142441c78e7b04017dab",
+          "attempts": 1
+        }
+      ],
+      "attempts": [
+        {
+          "ordinal": 0,
+          "worker": "worker-1",
+          "status": "failed",
+          "startMs": 120,
+          "endMs": 7204,
+          "completed": 2,
+          "vm": "4eb109826487d01ecfa17ddd3fb129172f1d5476a768b6b951007d37b44a4dc6",
+          "disk": "63b5683aeee7ee012e4ac8bd1168211e3cc180d07f4bc58fe37aadb10fa84d75",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 1,
+          "worker": "worker-2",
+          "status": "failed",
+          "startMs": 580,
+          "endMs": 7887,
+          "completed": 2,
+          "vm": "315d0890883a425deb4dc14c0ff6cb01493ce8f5cac6235c604dbb7a10f9f956",
+          "disk": "7f4b863c53131c3ef2705adc829e5e6357a0e9b5a070f97407ef83b6c4a3442f",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 2,
+          "worker": "worker-1",
+          "status": "succeeded",
+          "startMs": 7976,
+          "endMs": 14052,
+          "completed": 2,
+          "vm": "f8bd5d62fb212124f426436a7f3fc0576993201cf88e3ea2efe29463f4c4a100",
+          "disk": "732cb310867a95cbf87878fee77e17cc41c449c0a455e19e4769253234ac4c54",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 3,
+          "worker": "worker-2",
+          "status": "succeeded",
+          "startMs": 14280,
+          "endMs": 20524,
+          "completed": 2,
+          "vm": "cc494ca7a8f0cb03c2e559ead60b0282a3ff3a78b96aac0a5df7e1aca0df8f60",
+          "disk": "8803f842351c0e201da2615803f8795b8be1f9734e3c6f550ac243d642e0de90",
+          "reclaimed": true
+        }
+      ],
+      "retries": [],
+      "rejected": [
+        {
+          "tests": 7,
+          "passed": 6,
+          "candidate": 1,
+          "failedFiles": [
+            "contract.test.mjs"
+          ],
+          "next": 2
+        }
+      ],
+      "beforeRelease": [
+        409,
+        409,
+        409,
+        409,
+        409,
+        409
+      ],
+      "patch": 200,
+      "review": 200,
+      "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+      "duplicateReturnedOriginal": true,
+      "changedRequest": 409,
+      "after": {
+        "waiting": 0,
+        "active": 0,
+        "unresolved": 0,
+        "stream": 0,
+        "workers": [
+          {
+            "id": "worker-1",
+            "checkedAfterMs": 2934,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          },
+          {
+            "id": "worker-2",
+            "checkedAfterMs": 462,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "draft",
+      "job": "47e6587f45ade8eac633eb765964ee2af0ac650e2d21326226f6f4a13dfc15d1",
+      "scope": "15f05881b8e9b5d1ab4c00d1f09b9440bd6e0490f908a2e719c981b98fbbd352",
+      "elapsedMs": 23422,
+      "stop": 1,
+      "events": [
+        "retry",
+        "fallback_queued",
+        "replay_queued",
+        "job_succeeded"
+      ],
+      "action": "review_patch",
+      "stages": [
+        {
+          "phase": "baseline",
+          "variant": 0,
+          "passed": 4,
+          "worker": "worker-1",
+          "change": "b4d1f68b4ed36cc5c7dcef3040508986e5ea7c09985078fd353ab44cef953775",
+          "attempts": 1
+        },
+        {
+          "phase": "candidate",
+          "variant": 1,
+          "passed": 6,
+          "worker": "worker-1",
+          "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+          "attempts": 2
+        },
+        {
+          "phase": "candidate",
+          "variant": 2,
+          "passed": 7,
+          "worker": "worker-1",
+          "change": "e9a46d85e71a23ace76fc3689b4763c7bde29123bcac142441c78e7b04017dab",
+          "attempts": 1
+        },
+        {
+          "phase": "replay",
+          "variant": 2,
+          "passed": 7,
+          "worker": "worker-2",
+          "change": "e9a46d85e71a23ace76fc3689b4763c7bde29123bcac142441c78e7b04017dab",
+          "attempts": 1
+        }
+      ],
+      "attempts": [
+        {
+          "ordinal": 0,
+          "worker": "worker-1",
+          "status": "failed",
+          "startMs": 67,
+          "endMs": 6280,
+          "completed": 2,
+          "vm": "0c600a95c9b94115f458b4148db2ce83faa66789f41d3e5910fcc422ec02d36b",
+          "disk": "5aadff192e694902d307c25ddf7ded303ac8c72aa5dbe1a70f5a105e9dc5c10a",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 1,
+          "worker": "worker-2",
+          "status": "worker_error",
+          "startMs": 96,
+          "endMs": 4646,
+          "completed": 1,
+          "vm": "b590c2d1a599ad63af953cc5156795d4ffe4615636560bc6f5608370465925a5",
+          "disk": "9c313014d7ad9fb8e8f7e00c52b20c6b9708b5c0cbd16a4abd6a7cddf67ca9e3",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 1,
+          "worker": "worker-1",
+          "status": "failed",
+          "startMs": 4757,
+          "endMs": 10910,
+          "completed": 2,
+          "vm": "3bc28d919aa88d6400cfcfc8073fe0d945637e66054514a8bc7785da7570fe1b",
+          "disk": "ce1966b750dadca01ea947f7f8a0fad17d91a4b3d84e2bfd1677828206e3c105",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 2,
+          "worker": "worker-1",
+          "status": "succeeded",
+          "startMs": 10934,
+          "endMs": 17196,
+          "completed": 2,
+          "vm": "0abd15b9789b6a5d0d907532b30a937f476ae31cd45fd8dee437cc62bab11fc6",
+          "disk": "23d05c69b3a7354021bc5229df278b0fea2d2cbd3adb5e2e1c9017c46058828e",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 3,
+          "worker": "worker-2",
+          "status": "succeeded",
+          "startMs": 17236,
+          "endMs": 23420,
+          "completed": 2,
+          "vm": "62b98e969f6c043b068403db680a51ecdd935ff2705328c89d48c2093167f621",
+          "disk": "ae236a48f0f7eeca93476c37834c99e0a44de09277e97949f8313fd1d2fbec32",
+          "reclaimed": true
+        }
+      ],
+      "retries": [
+        {
+          "ordinal": 1,
+          "phase": "candidate",
+          "variant": 1,
+          "reason": "worker_error",
+          "completedBeforeStop": 1,
+          "from": "worker-2",
+          "to": "worker-1",
+          "recovered": true
+        }
+      ],
+      "rejected": [
+        {
+          "tests": 7,
+          "passed": 6,
+          "candidate": 1,
+          "failedFiles": [
+            "contract.test.mjs"
+          ],
+          "next": 2
+        }
+      ],
+      "beforeRelease": [
+        409,
+        409,
+        409,
+        409,
+        409,
+        409
+      ],
+      "patch": 200,
+      "review": 200,
+      "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+      "duplicateReturnedOriginal": true,
+      "changedRequest": 409,
+      "after": {
+        "waiting": 0,
+        "active": 0,
+        "unresolved": 0,
+        "stream": 0,
+        "workers": [
+          {
+            "id": "worker-1",
+            "checkedAfterMs": 38,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          },
+          {
+            "id": "worker-2",
+            "checkedAfterMs": 70,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "correction",
+      "job": "6071944f632307f3dcc7a5fa965dfe6fad98394f21cddc952a2b9d719283576c",
+      "scope": "15f05881b8e9b5d1ab4c00d1f09b9440bd6e0490f908a2e719c981b98fbbd352",
+      "elapsedMs": 23543,
+      "stop": 2,
+      "events": [
+        "fallback_queued",
+        "retry",
+        "replay_queued",
+        "job_succeeded"
+      ],
+      "action": "review_patch",
+      "stages": [
+        {
+          "phase": "baseline",
+          "variant": 0,
+          "passed": 4,
+          "worker": "worker-1",
+          "change": "b4d1f68b4ed36cc5c7dcef3040508986e5ea7c09985078fd353ab44cef953775",
+          "attempts": 1
+        },
+        {
+          "phase": "candidate",
+          "variant": 1,
+          "passed": 6,
+          "worker": "worker-2",
+          "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+          "attempts": 1
+        },
+        {
+          "phase": "candidate",
+          "variant": 2,
+          "passed": 7,
+          "worker": "worker-2",
+          "change": "e9a46d85e71a23ace76fc3689b4763c7bde29123bcac142441c78e7b04017dab",
+          "attempts": 2
+        },
+        {
+          "phase": "replay",
+          "variant": 2,
+          "passed": 7,
+          "worker": "worker-2",
+          "change": "e9a46d85e71a23ace76fc3689b4763c7bde29123bcac142441c78e7b04017dab",
+          "attempts": 1
+        }
+      ],
+      "attempts": [
+        {
+          "ordinal": 0,
+          "worker": "worker-1",
+          "status": "failed",
+          "startMs": 39,
+          "endMs": 6253,
+          "completed": 2,
+          "vm": "33916fb7c928bda3c3111dcd60793437229a205e823459bb67b733a1420318f8",
+          "disk": "0db6edcebdd03e45a1275f26257cb9367c5c286300caa946199496503ddb4d2e",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 1,
+          "worker": "worker-2",
+          "status": "failed",
+          "startMs": 149,
+          "endMs": 6533,
+          "completed": 2,
+          "vm": "2e534e8380fab20ea33ceb887164910979a9e491efea734c9f30a85105997a9c",
+          "disk": "77d5503655f6d13db1c839cdc04cbe566753d0dfb8238280203b0e25245333a9",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 2,
+          "worker": "worker-1",
+          "status": "worker_error",
+          "startMs": 6607,
+          "endMs": 10796,
+          "completed": 1,
+          "vm": "592d79e190d4f3ccc25df697068462c37510e706b37460ef36d7885a9bd46273",
+          "disk": "e98d591363d91d8bcd4c188ed6d03cb011e76fd4620e31d37e3f24541c64b358",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 2,
+          "worker": "worker-2",
+          "status": "succeeded",
+          "startMs": 11294,
+          "endMs": 17450,
+          "completed": 2,
+          "vm": "bf23c71b6c56f549722f722c09c7283f1dda8e6164f4badaeb2412984281c749",
+          "disk": "ee7352af2425a2176cbd37d92885ddc937c394f466c9b262bc3aea26be714fd1",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 3,
+          "worker": "worker-2",
+          "status": "succeeded",
+          "startMs": 17464,
+          "endMs": 23540,
+          "completed": 2,
+          "vm": "200556c90eafec4d6f0933549d8abd9bf4b1d0e7fc5bf9ffbbbe4421a1938784",
+          "disk": "20cee409e95efdfaae08bc38f5fa8a84aabdab44083c194a525041055e04feb1",
+          "reclaimed": true
+        }
+      ],
+      "retries": [
+        {
+          "ordinal": 2,
+          "phase": "candidate",
+          "variant": 2,
+          "reason": "worker_error",
+          "completedBeforeStop": 1,
+          "from": "worker-1",
+          "to": "worker-2",
+          "recovered": true
+        }
+      ],
+      "rejected": [
+        {
+          "tests": 7,
+          "passed": 6,
+          "candidate": 1,
+          "failedFiles": [
+            "contract.test.mjs"
+          ],
+          "next": 2
+        }
+      ],
+      "beforeRelease": [
+        409,
+        409,
+        409,
+        409,
+        409,
+        409
+      ],
+      "patch": 200,
+      "review": 200,
+      "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+      "duplicateReturnedOriginal": true,
+      "changedRequest": 409,
+      "after": {
+        "waiting": 0,
+        "active": 0,
+        "unresolved": 0,
+        "stream": 0,
+        "workers": [
+          {
+            "id": "worker-1",
+            "checkedAfterMs": 2473,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          },
+          {
+            "id": "worker-2",
+            "checkedAfterMs": 10,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "replay",
+      "job": "ba2fd831e32df44a95f269cd5901bf6a2b49d7cbe74e7540eb40d5c54686e206",
+      "scope": "15f05881b8e9b5d1ab4c00d1f09b9440bd6e0490f908a2e719c981b98fbbd352",
+      "elapsedMs": 23127,
+      "stop": 3,
+      "events": [
+        "fallback_queued",
+        "replay_queued",
+        "retry",
+        "job_succeeded"
+      ],
+      "action": "review_patch",
+      "stages": [
+        {
+          "phase": "baseline",
+          "variant": 0,
+          "passed": 4,
+          "worker": "worker-1",
+          "change": "b4d1f68b4ed36cc5c7dcef3040508986e5ea7c09985078fd353ab44cef953775",
+          "attempts": 1
+        },
+        {
+          "phase": "candidate",
+          "variant": 1,
+          "passed": 6,
+          "worker": "worker-2",
+          "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+          "attempts": 1
+        },
+        {
+          "phase": "candidate",
+          "variant": 2,
+          "passed": 7,
+          "worker": "worker-1",
+          "change": "e9a46d85e71a23ace76fc3689b4763c7bde29123bcac142441c78e7b04017dab",
+          "attempts": 1
+        },
+        {
+          "phase": "replay",
+          "variant": 2,
+          "passed": 7,
+          "worker": "worker-1",
+          "change": "e9a46d85e71a23ace76fc3689b4763c7bde29123bcac142441c78e7b04017dab",
+          "attempts": 2
+        }
+      ],
+      "attempts": [
+        {
+          "ordinal": 0,
+          "worker": "worker-1",
+          "status": "failed",
+          "startMs": 30,
+          "endMs": 6291,
+          "completed": 2,
+          "vm": "4af2727794c336a4c6297b235a70109ff42e483893397aba297586ca64650f53",
+          "disk": "ff733c2a47e6f61677b50dc464bbf01aa0695e2aedbc2d35568b9db871a37c95",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 1,
+          "worker": "worker-2",
+          "status": "failed",
+          "startMs": 197,
+          "endMs": 6388,
+          "completed": 2,
+          "vm": "8cea98364d22c21c3cdf418b95159bc8274a89543a3b7d3d72f01b5e93f9eb9b",
+          "disk": "1d4067b9377099ea7ccbf5d535d2613306280d6efadaec6ee4c94840bc90efb2",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 2,
+          "worker": "worker-1",
+          "status": "succeeded",
+          "startMs": 6444,
+          "endMs": 12565,
+          "completed": 2,
+          "vm": "e797587d1d6185d54bc9ce9c98398b978fa80025634343a3dafba64ca34fce3d",
+          "disk": "6ce30a2064c811e42f610109bcdb93ebbaf55f0cd174c4d2dd0019bc2ecac1d3",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 3,
+          "worker": "worker-2",
+          "status": "worker_error",
+          "startMs": 12771,
+          "endMs": 16626,
+          "completed": 1,
+          "vm": "282305051263c5d18ac2fe5b51685e70e6c0bb315e367393c23e85bcc688c9eb",
+          "disk": "fcc0d924410ab0f3f33b2c58db6e871d8ce6db25dc1e7a6dc3f6b1e1cf44e8a2",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 3,
+          "worker": "worker-1",
+          "status": "succeeded",
+          "startMs": 17046,
+          "endMs": 23124,
+          "completed": 2,
+          "vm": "4f6c26b37f729fc914543b6b6843178ce05615c41798465796981be57ac81f61",
+          "disk": "f6c982124e71e770bfa0c4a8794fe8391a8a79b29e19e05dd6c44fcbd60a1d19",
+          "reclaimed": true
+        }
+      ],
+      "retries": [
+        {
+          "ordinal": 3,
+          "phase": "replay",
+          "variant": 2,
+          "reason": "worker_error",
+          "completedBeforeStop": 1,
+          "from": "worker-2",
+          "to": "worker-1",
+          "recovered": true
+        }
+      ],
+      "rejected": [
+        {
+          "tests": 7,
+          "passed": 6,
+          "candidate": 1,
+          "failedFiles": [
+            "contract.test.mjs"
+          ],
+          "next": 2
+        }
+      ],
+      "beforeRelease": [
+        409,
+        409,
+        409,
+        409,
+        409,
+        409
+      ],
+      "patch": 200,
+      "review": 200,
+      "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+      "duplicateReturnedOriginal": true,
+      "changedRequest": 409,
+      "after": {
+        "waiting": 0,
+        "active": 0,
+        "unresolved": 0,
+        "stream": 0,
+        "workers": [
+          {
+            "id": "worker-1",
+            "checkedAfterMs": 104,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          },
+          {
+            "id": "worker-2",
+            "checkedAfterMs": 2646,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "early",
+      "job": "b22bca9f4ea8dbae29243a0686aa18f93f43d14062a822b3d209c7a58107dfec",
+      "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+      "elapsedMs": 4402,
+      "stop": null,
+      "events": [
+        "replay_queued",
+        "job_succeeded"
+      ],
+      "action": "review_patch",
+      "stages": [
+        {
+          "phase": "baseline",
+          "variant": 0,
+          "passed": 4,
+          "worker": "worker-1",
+          "change": "b4d1f68b4ed36cc5c7dcef3040508986e5ea7c09985078fd353ab44cef953775",
+          "attempts": 1
+        },
+        {
+          "phase": "candidate",
+          "variant": 1,
+          "passed": 7,
+          "worker": "worker-2",
+          "change": "e9a46d85e71a23ace76fc3689b4763c7bde29123bcac142441c78e7b04017dab",
+          "attempts": 1
+        },
+        {
+          "phase": "replay",
+          "variant": 1,
+          "passed": 7,
+          "worker": "worker-1",
+          "change": "e9a46d85e71a23ace76fc3689b4763c7bde29123bcac142441c78e7b04017dab",
+          "attempts": 1
+        }
+      ],
+      "attempts": [
+        {
+          "ordinal": 1,
+          "worker": "worker-2",
+          "status": "succeeded",
+          "startMs": 63,
+          "endMs": 2725,
+          "completed": 2,
+          "vm": "7396fc2fa887d0a69b6dd6ee7f4acc2079b92dd7b9c2f4253ebe90f8636f3c07",
+          "disk": "623aa20ce07e7f51c6b4bcce07ae7bd2753bfdbfaa8a48212bd633ac963f89f2",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 0,
+          "worker": "worker-1",
+          "status": "failed",
+          "startMs": 331,
+          "endMs": 2847,
+          "completed": 2,
+          "vm": "1dd47230e995ceec9fe1fa761f99d287078caa2986b2fe5e4f9864d991f16d08",
+          "disk": "90d74808b08f08f447a838db3f86cdcfecadcbe4f2a069896802f5317343e6bf",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 2,
+          "worker": "worker-1",
+          "status": "succeeded",
+          "startMs": 2861,
+          "endMs": 4399,
+          "completed": 2,
+          "vm": "4da51c0b7cb2bd076e2b3c4a9c722cc31e51c1d2fecaf2c70e7aa1e27103a96f",
+          "disk": "04706c0167f2f9903d9a50a83f7fe80a05afb2c54d03640192f6c596f6e38631",
+          "reclaimed": true
+        }
+      ],
+      "retries": [],
+      "rejected": [],
+      "beforeRelease": [],
+      "patch": 200,
+      "review": 200,
+      "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+      "duplicateReturnedOriginal": true,
+      "changedRequest": 409,
+      "after": {
+        "waiting": 0,
+        "active": 0,
+        "unresolved": 0,
+        "stream": 0,
+        "workers": [
+          {
+            "id": "worker-1",
+            "checkedAfterMs": 492,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          },
+          {
+            "id": "worker-2",
+            "checkedAfterMs": 1538,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          }
+        ]
+      }
+    },
+    {
+      "scenario": "exhausted",
+      "job": "069c916697bd5a0124dca45c88596ed210c1d340d50d7a39c7b7e4cf9a7eda74",
+      "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+      "elapsedMs": 3564,
+      "stop": null,
+      "events": [
+        "fallback_queued",
+        "job_failed"
+      ],
+      "action": "revise",
+      "stages": [
+        {
+          "phase": "baseline",
+          "variant": 0,
+          "passed": 4,
+          "worker": "worker-1",
+          "change": "b4d1f68b4ed36cc5c7dcef3040508986e5ea7c09985078fd353ab44cef953775",
+          "attempts": 1
+        },
+        {
+          "phase": "candidate",
+          "variant": 1,
+          "passed": 6,
+          "worker": "worker-2",
+          "change": "a165b18da8dd67a70530c92c2cb5d4aa28f320551f5fb4f362a9dceb0b92a210",
+          "attempts": 1
+        },
+        {
+          "phase": "candidate",
+          "variant": 2,
+          "passed": 6,
+          "worker": "worker-1",
+          "change": "b6b6aa254442404bf0cefbab018186fe438944176fe1a08dd8f0c7d9d682e863",
+          "attempts": 1
+        }
+      ],
+      "attempts": [
+        {
+          "ordinal": 1,
+          "worker": "worker-2",
+          "status": "failed",
+          "startMs": 145,
+          "endMs": 1717,
+          "completed": 2,
+          "vm": "92798514a479f235a2f9d760ae5ee230b235eecea7c156e79e59ffb05cdcb5e8",
+          "disk": "5fc6f473c7816c372099d43a1d84239555966bba1d4fae2d65bb6c50f64dfbba",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 0,
+          "worker": "worker-1",
+          "status": "failed",
+          "startMs": 470,
+          "endMs": 2040,
+          "completed": 2,
+          "vm": "abbc252e8f316850bcb8855df6a141a90b2cda4a22f649ffed0ba33ff04a1da2",
+          "disk": "d567027381ff87108bd80ad341235f27944e77bcf55a00ede406d3b01030d903",
+          "reclaimed": true
+        },
+        {
+          "ordinal": 2,
+          "worker": "worker-1",
+          "status": "failed",
+          "startMs": 2052,
+          "endMs": 3562,
+          "completed": 2,
+          "vm": "2586d115db15615ae8f194640193f37ed57d35345189c1376d51309c35a86ace",
+          "disk": "df4dc921a47a0c1fed0307713f9ea29df7f8a937477192e55088c3b7723e1ddb",
+          "reclaimed": true
+        }
+      ],
+      "retries": [],
+      "rejected": [
+        {
+          "tests": 7,
+          "passed": 6,
+          "candidate": 1,
+          "failedFiles": [
+            "contract.test.mjs"
+          ],
+          "next": 2
+        },
+        {
+          "tests": 7,
+          "passed": 6,
+          "candidate": 2,
+          "failedFiles": [
+            "contract.test.mjs"
+          ],
+          "next": null
+        }
+      ],
+      "beforeRelease": [],
+      "patch": 409,
+      "review": 409,
+      "patchHash": null,
+      "duplicateReturnedOriginal": true,
+      "changedRequest": 409,
+      "after": {
+        "waiting": 0,
+        "active": 0,
+        "unresolved": 0,
+        "stream": 0,
+        "workers": [
+          {
+            "id": "worker-1",
+            "checkedAfterMs": 150,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          },
+          {
+            "id": "worker-2",
+            "checkedAfterMs": 1198,
+            "machines": 0,
+            "writableDisks": 0,
+            "orphanedLeases": 0,
+            "untrackedResources": 0,
+            "reservedMiB": 0
+          }
+        ]
+      }
+    }
+  ]
+}

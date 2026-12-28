@@ -1,0 +1,478 @@
+{
+  "version": 1,
+  "measuredAt": "2026-12-27T16:21:19+00:00",
+  "topology": "two temporary control stacks and one isolated Virtax worker on host 2",
+  "thirdVoter": "operator laptop",
+  "transport": "private loopback via pinned SSH",
+  "slots": 2,
+  "memoryMiB": 256,
+  "defaultServiceIdleAfter": true,
+  "history": [
+    {
+      "fault": "test-controller-stopped",
+      "from": 1,
+      "to": 2,
+      "term": 2,
+      "controllerMs": 13473,
+      "workerMs": 15759,
+      "samples": 12,
+      "oldEndpointClosed": true
+    },
+    {
+      "fault": "test-links-separated",
+      "from": 2,
+      "to": 1,
+      "term": 3,
+      "controllerMs": 11800,
+      "workerMs": 16310,
+      "samples": 11,
+      "oldEndpointClosed": true
+    }
+  ],
+  "beforeStop": {
+    "active": 2,
+    "waiting": 11,
+    "finished": 2,
+    "jobs": 1
+  },
+  "rejoins": [
+    {
+      "primary": 2,
+      "term": 2,
+      "elapsedMs": 26451,
+      "observation": {
+        "electedTerm": 2,
+        "samples": 22,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 568,
+            "term": 2
+          }
+        ]
+      }
+    },
+    {
+      "primary": 1,
+      "term": 3,
+      "elapsedMs": 26970,
+      "observation": {
+        "electedTerm": 3,
+        "samples": 26,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 710,
+            "term": 3
+          }
+        ]
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "name": "fastify",
+      "id": "a8f09b830a97330712a54918a15c0214d8724be3ee2e84a75e5aaf6329cd8d17",
+      "scope": "2da7b4a44a23431338d4fb307f9395ffe92294975a5a3b4a1fcc9ab7f83ed7b1",
+      "receipt": "d0dd4d48ee8747ec2357b2653fb32604665990ae84a9ce1e4f656e160488f802",
+      "status": "succeeded",
+      "passed": [
+        24,
+        24,
+        25,
+        25
+      ],
+      "tasks": 20,
+      "attempts": 20,
+      "reclaimed": 20,
+      "machines": [
+        "b54b3a5176f57c1d52f88ed5cc91631be9b73a67d68e2f4c89d9d68dc915f007",
+        "18a6bc56a24626f7490718f3d25ee6d5dbd9044a7388cf34681f5db488c774f5",
+        "0efcdd619a5820c067cba9e812d5ab606161d0c17d2f9df864191c593116f97c",
+        "bc10ba7079502b46ec60f96d1bc4a9b66c580290516d955948d882b62fd647da",
+        "185c0d9fee05e2b0440a5f2a147b325354e7833d4314dc5060c9b5d9de5c24a5",
+        "a5d625d8febe67a9881faebd1974f03cf30676501ebb0623824948ba6acf0ffd",
+        "9a635e14076cda6037ad3404bd411fa77b357275c4f9d1b6dae65beaa024b9df",
+        "73a5f41c0ab6f5c0d8a1b605ca55bae2cdfa8e770e942c75731ded3d1e915f8f",
+        "f7a7a64ca721cf765e46901711bd72a20f0a5e6c659ac894d4c06afccd472b39",
+        "778972bb8f0d2cf3ca732c3203fab16c17fc0a2325d933c96fb2f35700022da9",
+        "1266a3aeec73ddeee200c0b163a4041de54db488182940ea8a41677bfa899dd1",
+        "4a057cac94d16a2b42a7ad142675b5aafe6cac5fcbd33ecdd1559e2bc8602de8",
+        "f96c823118297be2222b94fbc73dc5f0996bd02d0b2fb39bffcd698d6976309c",
+        "1729bd9d7b104e123b2ad08c5199e73494c6a533d5807da4ad70db482d3c5e3f",
+        "23e1a2677fda52b93d99050b97802aa41f0ca50ca1e3c82b820a2e3c699957e5",
+        "2f9723db4ab87767074d5e55599af43a677894bf4997805869e848a40535a70e",
+        "650f93f3503f4d04be2fdbc74ff616122747f2a94d5ee948c29f1103b65cd4a3",
+        "322ed82a2a8aacc259ad65c4f0526dd518d63e512d062963a26db2227d3cff5f",
+        "1fd28cca2154efaad9636cd0c9d58c7c7d09ffb83bc4406c733c5d7cabd0f5e4",
+        "a8ade14a266f590c913423a4df62fb7e8f2795e4e6f50aef69de23ac22ecdb05"
+      ],
+      "disks": [
+        "798e5144ef09b79fd0484e40b8a916fd3d6f3efce8f73ba91e6b5aec0b594c6d",
+        "e07271aaac12f3d54ef5366c481dc68ab1260d7d1b426e4d03769d05ff412fc8",
+        "a9e95cfa5412d34d4e4c1858e99abfab0f7c741aa37b9a3076ede9e4b1e62302",
+        "7913ec290de43d6bd4cee6e4cb6d6461e487d7ed866dd5d089044f667af04d49",
+        "af49e05b05aa7cb19c68b7489178132440e39494d58a9794d31f8af91895323e",
+        "0384fe9e31e3ff9593d05e74fa87832882f90040d5bc23bdc3f10c8ed393e8c6",
+        "f4093a325cdbc15295661012dd21ccc4b83efab3f5c4064e97d712045cc60c86",
+        "e5a0bd52bf34a2166de05c1e7e3dcdbf7be1992535359b52aeaca790c52b79c6",
+        "fc55743b54f5211af1aef0eca9c8c92ca2067d71260c87dea8554b5986f2aafa",
+        "79714b38036883572168ae10e98c249b6b89dfd03b5b45367aa80edadd7fae1a",
+        "17a0cb41cfd7e9330ae9d7c3a351beddeb2b7e7bce7ba3e7140a7bbd09402b86",
+        "762c7be043eafd4ad30a87abc99b8ed3e092b23e0ce1e4a6e0a024bab6135c24",
+        "5f19421d8943cf55ef1f578d2d70d08ec841298f597e36a881294a721f1489b6",
+        "a49dca7dfdecc5403eeba93e7fa16e56b9a818f2b1d14982ef895efee3940146",
+        "2bb9d0b9c98215feb66d8b168aa5749238c9e7769658d0108506ab05eb1d34a0",
+        "fec4f0e35487ec52891d78a4da3a8c79b98c533fee3ab84350a6d652b2e3c8b9",
+        "b5b7841a1ae0658771dba9bb89d48cf89af3981988c539d537adde7a2bde126e",
+        "6a2def7c86818ab85c20fc2dbc3257ad626c727248d1264a67d9a6ba508fb8c2",
+        "b88c7249665d9780a41bf0591086fa2b9cf4a87141a1bf6fef22828a12e29b42",
+        "b9268dce77f8e3cf07039e0e6d0ab6b3cc0e832ab4c26a7a9445f20a7ffd079e"
+      ],
+      "patchHash": "9adb13334982f0ca1bfa708e3ed8c49e15efd005bc97da105213d313e250bc3b",
+      "noteHash": "1bcb4c9b618a82869b70ca6d60602de3ace2b0c06755ca5d6ecf9354490de10f",
+      "download": 200
+    },
+    {
+      "name": "rejected",
+      "id": "0859e1643f23d042ff9da29c9759e4898659ea9ad660de5d65555b4aff7b55b1",
+      "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+      "receipt": "edb563abea10da78044cd95fd49a86b6fed53a09876d5cf1316d925137d41d51",
+      "status": "failed",
+      "passed": [
+        4,
+        6
+      ],
+      "tasks": 2,
+      "attempts": 2,
+      "reclaimed": 2,
+      "machines": [
+        "7a40fd5a5abbfdbb752cf5895cbe9c51bd568e9f2edd2a89037caf19617a3ba2",
+        "3347b9aaba32a567db70a1bc14f8f69f3f9eb06a263805399c72864121e98efb"
+      ],
+      "disks": [
+        "0603e96945e2579519b112f34f573add67f4611d6d1bc5616bef1d04ce0ba28c",
+        "81fe7d6cced16a4b7b1f72f1ce69c9b17d54b202e31ab1d321ba2d0b5799403a"
+      ],
+      "patchHash": null,
+      "noteHash": null,
+      "download": 409
+    },
+    {
+      "name": "corrected",
+      "id": "98350327b1c80d13e8d3334a0e57252d3439c745ecf6feaab0e2a471d64a13b2",
+      "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+      "receipt": "e97ec2b0e76bb832e9635ce83dcce0acd21c0204507b2e8ab51606e29bfdb7e8",
+      "status": "succeeded",
+      "passed": [
+        4,
+        6,
+        7,
+        7
+      ],
+      "tasks": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "machines": [
+        "a91be73f32f2c8bf244f9ffd565115699ff241249de8ff14e0bffbe9ef9c626e",
+        "fefbeb03e369c90656e78f5ebb672fce1c7e540b4462b1cb250a4c9e4c21a9ed",
+        "ba5b27d5877e013acaec6d819b017d3ee24e28f51c216b5f6e3471552274650a",
+        "a3588d0b1b972050c4b38cef401b73a3f43de9f56d95b78d8082ad034f6a8264"
+      ],
+      "disks": [
+        "af0fc1a67dd7fc7a7e713c621287634965c59ee3b02f0ff0835a869a04df5ffc",
+        "ceb31498483cb7dfe646360e0ad3cf3fe667a3492ad28f5aaf53cfa91be5da6c",
+        "e218bfc8b479be41b2a9f46243259405a0d1807fd18c55f0c925e1fb2a00bf77",
+        "b5a618eba77cd0afde935336258b7faa94523e126416f2b4d573daae669c6836"
+      ],
+      "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+      "noteHash": "b221d6515607ca0c614219e20fb143b09cf81d33c14bb04a5622b31fa7f29f0c",
+      "download": 200
+    }
+  ],
+  "initialDownloadsBlocked": true,
+  "duplicateReturnedOriginal": true,
+  "changedRequest": 409,
+  "restoredReviews": 3,
+  "receiptsUnchanged": true,
+  "observedDualPrimaries": 0,
+  "samples": 71,
+  "final": {
+    "jobs": 3,
+    "inputs": "52",
+    "waiting": 0,
+    "active": 0,
+    "finished": 26,
+    "reclaimed": 26,
+    "retained": 0,
+    "draining": 0,
+    "unresolved": 0
+  },
+  "controllerEvents": {
+    "1": [
+      {
+        "ms": 0,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 9781,
+        "event": "elected",
+        "term": 1
+      },
+      {
+        "ms": 10305,
+        "event": "primary",
+        "term": 1
+      },
+      {
+        "ms": 10765,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 31487,
+        "event": "synchronous",
+        "term": 1
+      },
+      {
+        "ms": 115054,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 120192,
+        "event": "copy",
+        "term": null
+      },
+      {
+        "ms": 135018,
+        "event": "replica",
+        "term": 2
+      },
+      {
+        "ms": 189722,
+        "event": "elected",
+        "term": 3
+      },
+      {
+        "ms": 190355,
+        "event": "primary",
+        "term": 3
+      },
+      {
+        "ms": 190790,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 222644,
+        "event": "synchronous",
+        "term": 3
+      }
+    ],
+    "2": [
+      {
+        "ms": 0,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 12384,
+        "event": "copy",
+        "term": null
+      },
+      {
+        "ms": 19728,
+        "event": "replica",
+        "term": 1
+      },
+      {
+        "ms": 79491,
+        "event": "elected",
+        "term": 2
+      },
+      {
+        "ms": 80022,
+        "event": "primary",
+        "term": 2
+      },
+      {
+        "ms": 80409,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 108122,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 108774,
+        "event": "renew-overlap",
+        "term": 2
+      },
+      {
+        "ms": 133098,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 140313,
+        "event": "ignored-seal-ack",
+        "term": 2
+      },
+      {
+        "ms": 140590,
+        "event": "ignored-seal-ack",
+        "term": 2
+      },
+      {
+        "ms": 140590,
+        "event": "seal-retry",
+        "term": 2
+      },
+      {
+        "ms": 141054,
+        "event": "synchronous",
+        "term": 2
+      },
+      {
+        "ms": 141583,
+        "event": "masked-renewal",
+        "term": 2
+      },
+      {
+        "ms": 142113,
+        "event": "ignored-renew-ack",
+        "term": 2
+      },
+      {
+        "ms": 142409,
+        "event": "ignored-renew-ack",
+        "term": 2
+      },
+      {
+        "ms": 143034,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 143090,
+        "event": "masked-renewal",
+        "term": 2
+      },
+      {
+        "ms": 143569,
+        "event": "ignored-renew-ack",
+        "term": 2
+      },
+      {
+        "ms": 143694,
+        "event": "renew-overlap",
+        "term": 2
+      },
+      {
+        "ms": 143721,
+        "event": "ignored-renew-ack",
+        "term": 2
+      },
+      {
+        "ms": 144229,
+        "event": "renew-recovered",
+        "term": 2
+      },
+      {
+        "ms": 181206,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 181733,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 182057,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 182440,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 182838,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 183137,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 183367,
+        "event": "seal-retry",
+        "term": 2
+      },
+      {
+        "ms": 183538,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 183609,
+        "event": "seal-retry",
+        "term": 2
+      },
+      {
+        "ms": 183826,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 183855,
+        "event": "fenced",
+        "term": 2
+      },
+      {
+        "ms": 183870,
+        "event": "app-exit",
+        "term": null
+      },
+      {
+        "ms": 183961,
+        "event": "seal-refused",
+        "term": 2
+      },
+      {
+        "ms": 200816,
+        "event": "copy",
+        "term": 2
+      },
+      {
+        "ms": 219727,
+        "event": "replica",
+        "term": 3
+      }
+    ]
+  },
+  "dropSealReplies": true,
+  "dropRenewReplies": true,
+  "machinePointDiskCounts": {
+    "before": [
+      0,
+      0,
+      0
+    ],
+    "after": [
+      0,
+      0,
+      0
+    ]
+  }
+}

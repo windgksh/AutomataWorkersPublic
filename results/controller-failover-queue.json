@@ -1,0 +1,204 @@
+{
+  "measuredAt": "2026-12-27T10:23:37+00:00",
+  "dataNodes": 2,
+  "voters": 3,
+  "thirdVoter": "operator laptop",
+  "worker": "worker-2",
+  "transport": "loopback via pinned SSH",
+  "supervisor": "Automata Workers",
+  "workloads": [
+    {
+      "name": "Handoff orders 71",
+      "inputs": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "runtimes": {
+        "rust": 4
+      },
+      "outcomes": {
+        "succeeded": 4
+      }
+    },
+    {
+      "name": "Handoff http 71",
+      "inputs": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "runtimes": {
+        "rust": 4
+      },
+      "outcomes": {
+        "succeeded": 4
+      }
+    },
+    {
+      "name": "Handoff shipping 71",
+      "inputs": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "runtimes": {
+        "rust": 4
+      },
+      "outcomes": {
+        "succeeded": 4
+      }
+    },
+    {
+      "name": "Handoff sensors 71",
+      "inputs": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "runtimes": {
+        "rust": 4
+      },
+      "outcomes": {
+        "succeeded": 4
+      }
+    },
+    {
+      "name": "Handoff support 71",
+      "inputs": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "runtimes": {
+        "python": 4
+      },
+      "outcomes": {
+        "succeeded": 4
+      }
+    },
+    {
+      "name": "Handoff support 91",
+      "inputs": 1,
+      "attempts": 1,
+      "reclaimed": 1,
+      "runtimes": {
+        "python": 1
+      },
+      "outcomes": {
+        "succeeded": 1
+      }
+    },
+    {
+      "name": "Handoff http 92",
+      "inputs": 1,
+      "attempts": 1,
+      "reclaimed": 1,
+      "runtimes": {
+        "rust": 1
+      },
+      "outcomes": {
+        "succeeded": 1
+      }
+    }
+  ],
+  "history": [
+    {
+      "fault": "main-crash",
+      "from": 1,
+      "to": 2,
+      "term": 3,
+      "controllerMs": 14143,
+      "workerMs": 15524,
+      "samples": 15,
+      "oldEndpointClosed": true
+    },
+    {
+      "fault": "control-partition",
+      "from": 2,
+      "to": 1,
+      "term": 4,
+      "controllerMs": 12569,
+      "workerMs": 17700,
+      "samples": 12,
+      "oldEndpointClosed": true
+    },
+    {
+      "fault": "quorum-restored",
+      "from": 1,
+      "to": 2,
+      "term": 6,
+      "controllerMs": 12993,
+      "workerMs": 16138,
+      "samples": 13,
+      "oldEndpointClosed": true
+    }
+  ],
+  "atCrash": {
+    "active": 2,
+    "waiting": 18,
+    "finished": 0,
+    "jobs": 5
+  },
+  "receipts": {
+    "restored": 5,
+    "duplicateReturnedOriginal": true,
+    "conflict": 409
+  },
+  "rejoins": [
+    {
+      "primary": 2,
+      "term": 3,
+      "elapsedMs": 26523
+    },
+    {
+      "primary": 1,
+      "term": 4,
+      "elapsedMs": 27478
+    },
+    {
+      "primary": 1,
+      "term": 5,
+      "elapsedMs": 16999
+    },
+    {
+      "primary": 2,
+      "term": 6,
+      "elapsedMs": 25040
+    }
+  ],
+  "staleReplica": {
+    "observedMs": 17538,
+    "samples": 19,
+    "refused": true
+  },
+  "withoutWitness": {
+    "committed": true,
+    "observedMs": 20026
+  },
+  "lostQuorum": {
+    "observedMs": 17965,
+    "samples": 17,
+    "refused": true
+  },
+  "returningVoter": {
+    "term": 6,
+    "observedMs": 12573,
+    "samples": 12
+  },
+  "final": {
+    "jobs": 7,
+    "inputs": "22",
+    "waiting": 0,
+    "active": 0,
+    "finished": 22,
+    "reclaimed": 22,
+    "retained": 0,
+    "draining": 0,
+    "unresolved": 0
+  },
+  "roleSamples": 122,
+  "dualPrimariesObserved": 0,
+  "machinePointDiskCounts": {
+    "before": [
+      0,
+      0,
+      0
+    ],
+    "after": [
+      0,
+      0,
+      0
+    ]
+  }
+}

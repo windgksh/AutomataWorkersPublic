@@ -1,0 +1,890 @@
+/* Automatic worker selection uses the console's native controls and palette. */
+.routeField,
+.routePlan,
+.jobRoute {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-inline-size: 0;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.routeField {
+  margin-block-start: 16px;
+  padding: 12px 14px;
+  background: var(--faint);
+  border-radius: 10px;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.routeField label {
+  display: grid;
+  gap: 5px;
+  font-weight: 680;
+  color: var(--ink);
+  min-inline-size: 134px;
+}
+.routePlan {
+  flex: 1 1 205px;
+}
+.routePlan output {
+  min-inline-size: 0;
+  display: grid;
+  gap: 2px;
+}
+.routePlan strong,
+.jobRoute strong {
+  font-weight: 750;
+  color: var(--ink);
+}
+.routePlan .icon,
+.jobRoute .icon {
+  color: var(--deep);
+  flex: none;
+}
+.jobRoute {
+  margin-block-start: 8px;
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+.jobRoute span {
+  flex: 0 1 auto;
+}
+.jobRoute .byWorker {
+  font-variant-numeric: tabular-nums;
+  color: var(--deep);
+  font-weight: 650;
+}
+.poolOption {
+  margin-top: 15px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+.poolOption input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  accent-color: #855dea;
+  margin-top: 2px;
+}
+.poolOption span {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+.poolOption small {
+  font-size: 13px;
+  color: var(--muted);
+}
+.poolOption:has(:disabled) {
+  opacity: 0.65;
+  cursor: default;
+}
+.jobPool {
+  color: var(--ink);
+  font-weight: 650;
+}
+.jobhead > div:first-child {
+  flex: 1 1 auto;
+  min-inline-size: 0;
+}
+.jobmeta {
+  flex-wrap: wrap;
+  row-gap: 2px;
+}
+.vmid {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .routeField {
+    gap: 12px;
+  }
+  .routeField label {
+    flex: 1 1 100%;
+  }
+  .routeField select {
+    font-size: 16px;
+  }
+  .routePlan {
+    flex-basis: 100%;
+  }
+  .jobRoute span {
+    flex-basis: 100%;
+  }
+}
+
+/* Worker budgets use actual guest reservations, including idle VMs. */
+.limitsCard {
+  background: var(--surface);
+  min-width: 0;
+  padding: 19px 24px;
+  border-radius: var(--curve);
+  box-shadow: var(--frame);
+}
+.limitsCard :is(header, h2, footer, .memNumbers),
+#limitForm footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.limitsCard h2 {
+  font-size: 17px;
+}
+.limitsCard h2 svg {
+  color: var(--accent);
+}
+.limitsCard .ghost {
+  font-size: 13px;
+  min-height: 34px;
+  padding: 6px 11px;
+}
+.cpuStatus {
+  margin-top: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.cpuStats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.cpuStats span,
+.cpuDetail {
+  font-size: 13px;
+  color: var(--muted);
+}
+.cpuStats strong {
+  font-size: 23px;
+  line-height: 1.25;
+  letter-spacing: -0.03em;
+  display: block;
+  margin-top: 3px;
+}
+.cpuStats small {
+  font-size: 15px;
+  font-weight: 570;
+  color: var(--muted);
+}
+.cpuSlots,
+.cpuDetail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+.cpuSlots {
+  margin: 15px 0 7px;
+}
+.cpuSlots i {
+  flex: 1;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--line);
+}
+.cpuSlots .open {
+  background: var(--soft);
+  box-shadow: inset 0 0 0 1px var(--brand);
+}
+.cpuSlots .filled {
+  background: var(--good);
+}
+.cpuSlots .above {
+  background: var(--red);
+}
+.cpuDetail {
+  flex-wrap: wrap;
+}
+.cpuDetail + .cpuDetail {
+  margin-top: 10px;
+}
+.cpuDetail b {
+  font-size: 12px;
+  font-weight: 710;
+  background: var(--light);
+  border-radius: 6px;
+  padding: 4px 9px;
+}
+.cpuDetail .adaptive {
+  color: var(--deep);
+  background: var(--selected);
+}
+.startInfo {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+}
+.startInfo strong,
+.workSummary dd {
+  font-variant-numeric: tabular-nums;
+}
+.workSummary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0;
+}
+.workSummary article {
+  flex: 1 1 300px;
+  background: var(--surface);
+  padding: 16px;
+  border-radius: var(--curve);
+  box-shadow: var(--frame);
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.workSummary .startTiming {
+  flex-basis: 100%;
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.startTiming span {
+  color: var(--muted);
+}
+.startTiming span:first-of-type b {
+  color: var(--deep);
+}
+.workSummary header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  font-size: 14px;
+}
+.workSummary header span {
+  color: var(--deep);
+  font-weight: 680;
+  font-variant-numeric: tabular-nums;
+}
+.workSummary dl {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+.workSummary p,
+.workSummary dt {
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.workSummary p {
+  margin: 6px 0 0;
+}
+.workSummary dd {
+  font-size: 15px;
+  font-weight: 650;
+  margin: 4px 0 0;
+}
+#limitForm #policyNote {
+  margin: 2px 0 15px;
+}
+@media (max-width: 520px) {
+  .cpuStats strong {
+    font-size: 18px;
+  }
+  .cpuStats small {
+    font-size: 13px;
+  }
+  .cpuStats span,
+  .cpuDetail {
+    font-size: 12px;
+  }
+  .cpuSlots {
+    gap: 4px;
+  }
+}
+.limitsCard .memNumbers {
+  font-size: 14px;
+  margin: 16px 0 9px;
+}
+.memNumbers span {
+  color: var(--muted);
+}
+.memNumbers b {
+  font-size: 23px;
+  color: var(--ink);
+  padding-left: 4px;
+}
+.memNumbers span + span {
+  font: 500 13px var(--mono);
+  color: var(--blue);
+}
+.limitsCard progress {
+  width: 100%;
+  height: 7px;
+  display: block;
+  accent-color: var(--accent);
+  background-color: var(--line);
+  border: none;
+  border-radius: 9px;
+  overflow: hidden;
+}
+.limitsCard progress::-webkit-progress-bar {
+  background-color: var(--line);
+}
+.limitsCard progress::-webkit-progress-value {
+  background-color: var(--accent);
+}
+.limitsCard footer,
+.memNote,
+#limitForm p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+.limitsCard footer {
+  margin-top: 10px;
+}
+.memNote {
+  margin: 13px 0 22px;
+}
+#limitForm .memFields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+#limitForm label {
+  font-size: 14px;
+  font-weight: 650;
+}
+#limitForm :is(select, input) {
+  display: block;
+  color: var(--ink);
+  background: var(--faint);
+  font: 500 15px var(--mono);
+  margin: 8px 0;
+  width: 100%;
+  height: 42px;
+  border: 1px solid var(--control);
+  border-radius: 8px;
+  padding: 0 10px;
+}
+#budgetPreview {
+  display: grid;
+  gap: 7px;
+  padding: 16px 18px;
+  background: var(--selected);
+  color: var(--deep);
+  margin: 18px 0 12px;
+  border-radius: 11px;
+  font-size: 14px;
+}
+#budgetPreview strong {
+  font-size: 21px;
+}
+#budgetPreview span {
+  font: 500 14px var(--mono);
+}
+#budgetPreview small {
+  font-size: 13px;
+  color: var(--ink);
+}
+#budgetPreview .limitTrack {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  height: 8px;
+  border-radius: 8px;
+}
+.limitTrack rect {
+  fill: var(--slice);
+}
+.limitLegend b::before {
+  background: var(--slice);
+}
+:is(.limitTrack, .limitLegend) > :first-child {
+  --slice: var(--brand);
+}
+:is(.limitTrack, .limitLegend) > :nth-child(2) {
+  --slice: var(--good);
+}
+:is(.limitTrack, .limitLegend) > :last-child {
+  --slice: var(--control);
+}
+#budgetPreview .limitLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px 15px;
+  font: inherit;
+  color: var(--ink);
+  font-size: 13px;
+}
+.limitLegend b {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.limitLegend b::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+#limitForm #limitError {
+  color: var(--red);
+  margin-top: 6px;
+}
+#limitForm footer {
+  justify-content: flex-end;
+  margin-top: 19px;
+}
+@media (max-width: 520px) {
+  .limitsCard {
+    padding: 16px;
+  }
+  .limitsCard .ghost {
+    font-size: 12px;
+  }
+  #limitForm .memFields {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+  .limitsCard h2 {
+    font-size: 15px;
+  }
+}
+.sharePanel {
+  min-width: 0;
+  padding: 18px 24px;
+  background: var(--surface);
+  box-shadow: var(--frame);
+  border-radius: var(--curve);
+}
+#shares:not(:empty) {
+  margin: 22px 0;
+}
+#infrastructure > .sharePanel {
+  margin: 0 0 22px;
+}
+.sharePanel header,
+.sharePanel h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.sharePanel header {
+  justify-content: space-between;
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.sharePanel h2 {
+  font-size: 16px;
+  color: var(--ink);
+}
+.sharePanel h2 svg {
+  color: var(--accent);
+}
+.shareRow {
+  display: grid;
+  grid-template-columns:
+    minmax(120px, 1fr) minmax(120px, 1.4fr)
+    102px 70px 125px;
+  align-items: center;
+  text-align: right;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+  padding: 10px 0;
+  gap: 16px;
+}
+.shareRow b,
+.shareRow em {
+  font-weight: 550;
+  font-style: normal;
+}
+.shareRow > :first-child {
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.shareRow strong,
+.shareRow em {
+  font-family: var(--mono);
+}
+.shareRow em,
+.shareLegend,
+.shareRow small,
+.sharePanel p {
+  color: var(--muted);
+  font-size: 13px;
+}
+.shareLegend {
+  font-size: 12px;
+  border: none;
+}
+.shareRow:hover b {
+  color: var(--accent);
+}
+.sharePanel p {
+  line-height: 1.65;
+  margin: 6px 0 0;
+}
+.shareMeter {
+  display: flex;
+  gap: 4px;
+}
+.shareMeter i {
+  height: 12px;
+  border-radius: 3px;
+  background: var(--line);
+  flex: 1;
+}
+.shareMeter .assigned {
+  background: var(--accent);
+}
+.shareMeter .target {
+  background: var(--soft);
+  box-shadow: inset 0 0 0 1px var(--brand);
+}
+.shareMeter .excess {
+  background: var(--blue);
+}
+.shareRow[data-draining="true"] small {
+  color: var(--blue);
+}
+@media (max-width: 1060px) {
+  .shareRow {
+    grid-template-columns: minmax(96px, 1fr) minmax(80px, 1fr) 86px 58px 110px;
+    gap: 8px;
+  }
+}
+@media (max-width: 755px) {
+  .shareRow {
+    grid-template-columns: 1fr 79px 48px;
+    column-gap: 5px;
+    row-gap: 6px;
+    font-size: 13px;
+  }
+  .shareRow .shareMeter {
+    grid-row: 2;
+    grid-column: 1/3;
+    gap: 2px;
+  }
+  .shareMeter i {
+    height: 7px;
+  }
+  .shareLegend > span:is(:nth-child(2), :nth-child(5)) {
+    display: none;
+  }
+  .shareRow small {
+    grid-row: 3;
+    grid-column: 1/-1;
+    text-align: left;
+    font-size: 12px;
+  }
+  .sharePanel {
+    padding: 16px;
+  }
+  .shareRow.shareLegend {
+    font-size: 11px;
+  }
+}
+
+/* A five-job example stays visible after the live schedule drains. */
+#home .overviewActions {
+  gap: 9px;
+}
+#home .overviewActions .healthtime {
+  margin-right: 10px;
+}
+#mixRun {
+  height: 36px;
+  padding-inline: 13px;
+  color: var(--deep);
+  border-color: var(--soft);
+  background: color-mix(in srgb, var(--selected) 56%, var(--surface));
+}
+#mixRun:hover {
+  background: var(--soft);
+}
+.mixProgress {
+  flex: 1;
+  min-width: 0;
+}
+.mixSummary,
+.mixJob b,
+.mixJob small {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.mixSummary {
+  gap: 12px;
+  min-height: 35px;
+  font-size: 14px;
+}
+.mixSummary span {
+  margin-left: auto;
+  font: 500 13px var(--mono);
+  color: var(--muted);
+}
+#inflight .mixSummary button {
+  margin-left: 0;
+}
+.mixLinks {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-block: 6px;
+}
+.mixJob {
+  padding: 10px 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+.mixJob:hover,
+.mixJob:focus-visible {
+  border-color: var(--brand);
+  background: var(--hover);
+}
+.mixJob b {
+  justify-content: space-between;
+  font-size: 14px;
+  font-weight: 650;
+}
+.mixJob b svg {
+  color: var(--subtle);
+}
+.mixJob span,
+.mixJob small {
+  font-size: 12px;
+  color: var(--muted);
+}
+.mixJob small {
+  color: var(--deep);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.mixJob.succeeded small {
+  color: var(--good);
+}
+.mixJob.failed small,
+.mixJob.cancelled small {
+  color: var(--red);
+}
+@media (max-width: 1030px) {
+  .mixJob {
+    padding-inline: 9px;
+  }
+  .mixJob b {
+    font-size: 13px;
+  }
+  .mixLinks {
+    gap: 5px;
+  }
+  .mixJob span,
+  .mixJob small {
+    font-size: 11px;
+  }
+}
+@media (max-width: 870px) {
+  .mixLinks {
+    display: block;
+  }
+  .mixJob {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(130px, 1fr) 140px;
+    align-items: center;
+    padding: 8px 0;
+    background: transparent;
+    border-radius: 0;
+    border: none;
+    border-top: 1px solid var(--line);
+  }
+  .mixJob small {
+    justify-content: flex-end;
+  }
+  .mixJob b {
+    justify-content: flex-start;
+  }
+}
+@media (max-width: 610px) {
+  #home .overviewHead {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  #home .overviewActions {
+    width: 100%;
+    gap: 7px;
+  }
+  #home .overviewActions button {
+    flex: 1;
+    justify-content: center;
+    padding: 5px;
+    gap: 5px;
+    font-size: 12px;
+  }
+  .mixSummary {
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+  .mixSummary strong {
+    font-size: 13px;
+  }
+  .mixSummary span {
+    font-size: 11px;
+  }
+  .mixJob {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 1px 6px;
+  }
+  .mixJob b {
+    font-size: 12px;
+  }
+  .mixJob span {
+    grid-column: 1;
+  }
+  .mixJob small {
+    grid-row: 1/3;
+    grid-column: 2;
+  }
+}
+
+#home #globalStats span {
+  white-space: normal;
+}
+#home #globalStats > div {
+  min-width: 0;
+  padding-inline: 20px;
+}
+@media (max-width: 1340px) {
+  #home #globalStats > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    padding-inline: 6px;
+  }
+  #home #globalStats span {
+    justify-content: center;
+    text-align: center;
+  }
+}
+@media (max-width: 540px) {
+  #home #globalStats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 0;
+  }
+  #home #globalStats > div:nth-child(3) {
+    border-left: 0;
+  }
+  #home #globalStats > div {
+    gap: 3px;
+  }
+  #home #globalStats b {
+    font-size: 19px;
+  }
+  #home #globalStats span {
+    font-size: 12px;
+  }
+  .mixSummary {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 2px 6px;
+  }
+  .mixSummary span {
+    margin: 0;
+    grid-column: 1;
+  }
+  .mixSummary button {
+    grid-column: 2;
+    grid-row: 1/3;
+    justify-self: end;
+  }
+  .mixSummary strong {
+    font-size: 14px;
+  }
+  .mixLinks {
+    margin-top: 12px;
+  }
+}
+
+.bootProfile {
+  margin-block: 18px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.bootProfile h3,
+.bootProfile dl > div,
+.bootProfile dd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0;
+}
+.bootProfile h3 {
+  font-size: 14px;
+  letter-spacing: -0.02em;
+}
+.bootProfile strong,
+.bootProfile dd {
+  font: 12px var(--mono);
+}
+.bootProfile dl {
+  display: grid;
+  gap: 8px;
+  margin: 14px 0 0;
+}
+.bootProfile dt {
+  font-size: 13px;
+  color: var(--muted);
+}
+.bootProfile dd {
+  width: 56%;
+  white-space: nowrap;
+}
+.bootProfile progress {
+  width: calc(100% - 76px);
+  height: 6px;
+  border-radius: 4px;
+  overflow: hidden;
+  accent-color: var(--accent);
+  background: var(--line);
+  border: 0;
+}
+.bootProfile progress::-webkit-progress-bar {
+  background: var(--line);
+}
+.bootProfile progress::-webkit-progress-value {
+  background: var(--accent);
+}
+.bootProfile progress::-moz-progress-bar {
+  background: var(--accent);
+}
+@media (max-width: 460px) {
+  .bootProfile {
+    padding: 12px;
+  }
+  .bootProfile dt,
+  .bootProfile dd {
+    font-size: 11px;
+  }
+  .bootProfile progress {
+    width: calc(100% - 62px);
+  }
+}
+.historyMore {
+  width: 100%;
+  justify-content: center;
+  margin: 10px 0;
+}

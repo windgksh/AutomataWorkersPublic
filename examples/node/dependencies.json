@@ -1,0 +1,167 @@
+[
+  {
+    "mode": "suite",
+    "repository": "https://github.com/npm/nopt.git",
+    "commit": "9c341d2f1f166e8856a913ad111142f2319ff8f4",
+    "include": [
+      "package.json",
+      "lib/nopt-lib.js",
+      "lib/nopt.js",
+      "lib/type-defs.js"
+    ],
+    "tests": {
+      "test/basic.js": 26,
+      "test/dynamic-types.js": 1,
+      "test/lib.js": 16,
+      "test/resolve-short.js": 1,
+      "test/type-default.js": 1,
+      "test/type-defs.js": 2
+    },
+    "packages": [
+      {
+        "name": "abbrev",
+        "version": "5.0.0",
+        "integrity": "sha512-/XrFJgzQQQHpti1raDJC6m4ws6aNktmjBlhk8Fdlk7LwCEuDoieEJJY9OFHjfiFJFFRM2tK+Ky/IsfbbmlMu1w==",
+        "include": [
+          "lib/index.js",
+          "package.json"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/fastify/accept-negotiator.git",
+    "commit": "e2e3213249cb80160cfbaa8fe9731421a891ec15",
+    "include": [
+      "package.json",
+      "index.js",
+      "test/testCases.js"
+    ],
+    "tests": {
+      "test/Negotiator.test.js": 58,
+      "test/negotiate.test.js": 57
+    },
+    "packages": [
+      {
+        "name": "@matteo.collina/tspl",
+        "version": "0.2.0",
+        "integrity": "sha512-VEjxrBW/NTz2bMSUx6DFP4KH2nVspTBEbV/082Qsqi3lQ0fqK5m4KVHzqm/Noy3OJmpGR1lm2ps/gvERVRpsaA==",
+        "include": [
+          "package.json",
+          "tspl.js"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/npm/unique-filename.git",
+    "commit": "c84caad73118b013adb23e0b15931a04590f0ecb",
+    "include": [
+      "package.json",
+      "lib/index.js"
+    ],
+    "tests": {
+      "test/index.js": 6
+    },
+    "packages": [
+      {
+        "name": "unique-slug",
+        "version": "7.0.0",
+        "integrity": "sha512-bkJkvG71gk5uh2NFAfTI8qKRZNOGmY2VZoR5iHENRU6LTdY434AUHMXeIfcyzGzWrwP4aLu3As+4fmeLYczh9Q==",
+        "include": [
+          "lib/index.js",
+          "package.json"
+        ]
+      },
+      {
+        "name": "imurmurhash",
+        "version": "0.1.4",
+        "integrity": "sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA==",
+        "include": [
+          "imurmurhash.js",
+          "package.json"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/chalk/strip-ansi.git",
+    "commit": "a27c6e05e06318f47c5b2635597355d7b44d3361",
+    "include": [
+      "package.json",
+      "index.js"
+    ],
+    "tests": {
+      "test.js": 11
+    },
+    "packages": [
+      {
+        "name": "ansi-regex",
+        "version": "6.6.0",
+        "integrity": "sha512-XZ5apbzreCbXSKwPjJstu8R0zOi247w3XYwWxtwBXgpZrCyc1Ka7p9/xY0A9/diMewmHbEKz+FIraWaEWjlN5g==",
+        "include": [
+          "index.js",
+          "package.json"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/is-alphanumerical.git",
+    "commit": "bd4d94bcd38af7d939bae991894c620d6814e354",
+    "include": [
+      "package.json",
+      "index.js"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "packages": [
+      {
+        "name": "is-alphabetical",
+        "version": "2.0.1",
+        "integrity": "sha512-FWyyY60MeTNyeSRpkM2Iry0G9hpr7/9kD40mD/cGQEuilcZYS4okz8SN2Q6rLCJ8gbCt6fN+rC+6tMGS99LaxQ==",
+        "include": [
+          "index.js",
+          "package.json"
+        ]
+      },
+      {
+        "name": "is-decimal",
+        "version": "2.0.1",
+        "integrity": "sha512-AAB9hiomQs5DXWcRB1rqsxGUstbRroFOPPVAomNk/3XHR5JyEZChOyTWe2oayKnsSsr/kcGqF+z6yuH6HHpN0A==",
+        "include": [
+          "index.js",
+          "package.json"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/npm/unique-slug.git",
+    "commit": "4364badae72803448bc684c6879d1a3269d2dcd0",
+    "include": [
+      "package.json",
+      "lib/index.js"
+    ],
+    "tests": {
+      "test/index.js": 5
+    },
+    "packages": [
+      {
+        "name": "imurmurhash",
+        "version": "0.1.4",
+        "integrity": "sha512-JmXMZ6wuvDmLiHEml9ykzqO6lwFbof0GG4IkcGaENdCRDDmMVnny7s5HsIgHCbaq0w2MyPhDqkhTUgS2LU2PHA==",
+        "include": [
+          "imurmurhash.js",
+          "package.json"
+        ]
+      }
+    ]
+  }
+]

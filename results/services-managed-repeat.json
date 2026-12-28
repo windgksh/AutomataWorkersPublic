@@ -1,0 +1,564 @@
+{
+  "version": 3,
+  "ttlSeconds": 60,
+  "controls": {
+    "capacity": {
+      "role": "capacity",
+      "decision": "revise",
+      "requested": 8,
+      "placed": 6
+    },
+    "review": [
+      {
+        "role": "placement",
+        "decision": "propose"
+      },
+      {
+        "role": "capacity",
+        "decision": "accept"
+      },
+      {
+        "role": "lifecycle",
+        "decision": "protect"
+      },
+      {
+        "role": "operator",
+        "decision": "confirm"
+      }
+    ],
+    "declined": "No changes made. Operator approval was not received.",
+    "stale": "Service already exists",
+    "idempotent": true,
+    "system": {
+      "os": "Alpine Linux v3.25",
+      "arch": "x86_64",
+      "kernel": "6.18.66",
+      "python": "3.12.16",
+      "packages": [
+        "pip==25.0.1"
+      ]
+    },
+    "stopConfirmedAtMs": 12181,
+    "observedAfterStopMs": 2579,
+    "initialReadyMs": 6367,
+    "calls": [
+      {
+        "worker": "worker-1",
+        "slot": 0,
+        "profile": "checks",
+        "vm": "ca737bb7dee74c462f2f174c53fd6fb47930fdea99d92735fd0939eda4a2dcaa",
+        "priceMinor": 2930,
+        "quantity": 9,
+        "result": true
+      },
+      {
+        "worker": "worker-1",
+        "slot": 2,
+        "profile": "checks",
+        "vm": "1c8e1edc1372494672f800e1646dcb19365eaaba092c432d6ed44dfa2b279269",
+        "priceMinor": 2930,
+        "quantity": -3,
+        "result": false
+      },
+      {
+        "worker": "worker-2",
+        "slot": 1,
+        "profile": "orders",
+        "vm": "58d92c327003ad4c6857a0f45e022e11307318471292c697e32224b6fbeca08d",
+        "priceMinor": 2930,
+        "quantity": 9,
+        "result": 26370
+      },
+      {
+        "worker": "worker-1",
+        "slot": 0,
+        "profile": "orders",
+        "vm": "3dc4a7984fd2edeb95cb7f1786b7064eec41d7340a6f53aa4359de4cb9157e87",
+        "priceMinor": 200,
+        "quantity": 5,
+        "result": 1000
+      }
+    ],
+    "disconnectedMs": 47440,
+    "expiryObservedMs": 62059,
+    "expiredRead": "Service has no ready replicas",
+    "afterExpiry": {
+      "worker": "worker-1",
+      "slot": 0,
+      "profile": "orders",
+      "vm": "3dc4a7984fd2edeb95cb7f1786b7064eec41d7340a6f53aa4359de4cb9157e87",
+      "priceMinor": 4200,
+      "quantity": 3,
+      "result": 12600
+    },
+    "audit": [
+      "create",
+      "expired",
+      "scale",
+      "scale",
+      "stop",
+      "resume",
+      "delete"
+    ],
+    "approvals": 7
+  },
+  "observations": [
+    {
+      "stage": "empty",
+      "ms": 390,
+      "revision": 0,
+      "workers": [
+        {
+          "worker": "worker-1",
+          "machines": 0,
+          "writableDisks": 0,
+          "points": 0,
+          "pending": 0
+        },
+        {
+          "worker": "worker-2",
+          "machines": 0,
+          "writableDisks": 0,
+          "points": 0,
+          "pending": 0
+        }
+      ],
+      "guests": []
+    },
+    {
+      "stage": "ready",
+      "ms": 8116,
+      "revision": 1,
+      "workers": [
+        {
+          "worker": "worker-1",
+          "machines": 3,
+          "writableDisks": 3,
+          "points": 2,
+          "pending": 0
+        },
+        {
+          "worker": "worker-2",
+          "machines": 3,
+          "writableDisks": 3,
+          "points": 2,
+          "pending": 0
+        }
+      ],
+      "guests": [
+        {
+          "worker": "worker-1",
+          "profile": "orders",
+          "slot": 0,
+          "vmMiB": 256,
+          "vm": "27d8dd3c32ea5c7a767e15cf7bdfc1e0ee07a37ace524f1806de4d68f9efae60",
+          "disk": "36ff8dc017e63095327730610d43c5dae7fa8807bd096cb850fab23b34db5633",
+          "point": "f30a261528c7f9b79452e76d11a00415d59a8a92c9128cbfb2c6e88fb376253a",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 1
+        },
+        {
+          "worker": "worker-1",
+          "profile": "checks",
+          "slot": 0,
+          "vmMiB": 128,
+          "vm": "ca737bb7dee74c462f2f174c53fd6fb47930fdea99d92735fd0939eda4a2dcaa",
+          "disk": "5afeabbb378d1787452357532910503251ee786f7895defedfa54876682e0caa",
+          "point": "8da1fa0e7165e8086119818b5db8146dcbe9337785f04aaba64cde4f47756225",
+          "build": "f37ba50cc2e16916",
+          "probe": true,
+          "requests": 1
+        },
+        {
+          "worker": "worker-1",
+          "profile": "checks",
+          "slot": 2,
+          "vmMiB": 128,
+          "vm": "1c8e1edc1372494672f800e1646dcb19365eaaba092c432d6ed44dfa2b279269",
+          "disk": "64a68dd631e108c7c78de0eeaba2d75611df9873fadb98a34e13556c6aa3a6ec",
+          "point": "8da1fa0e7165e8086119818b5db8146dcbe9337785f04aaba64cde4f47756225",
+          "build": "f37ba50cc2e16916",
+          "probe": true,
+          "requests": 1
+        },
+        {
+          "worker": "worker-2",
+          "profile": "orders",
+          "slot": 1,
+          "vmMiB": 256,
+          "vm": "58d92c327003ad4c6857a0f45e022e11307318471292c697e32224b6fbeca08d",
+          "disk": "8e17ed194c7b880870971a4eab9c42bfc93c23bc8f405d5d996f66a90cdf9817",
+          "point": "b8b08b2da060cca99c9c81599a13f39dec4e1215e7aa364197e7bbf90aa357bd",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 1
+        },
+        {
+          "worker": "worker-2",
+          "profile": "checks",
+          "slot": 1,
+          "vmMiB": 128,
+          "vm": "0fa592563cc0ef75413e8ad13ca34a86b6a3d86b36e83bbc9ffcc2b20c2158a3",
+          "disk": "ccacf24a056115412d2cace1ff87f4dcc32dfce7b865f9bde9a922419976a52a",
+          "point": "36b607c47f657ec5d25b9ea31a99e69e68302619e060bfa0b676aefb2ab4411d",
+          "build": "f37ba50cc2e16916",
+          "probe": true,
+          "requests": 1
+        },
+        {
+          "worker": "worker-2",
+          "profile": "checks",
+          "slot": 3,
+          "vmMiB": 128,
+          "vm": "db5508571d1503504856679d0f79a9ede034297d3ce796244eb23abf2adc0cec",
+          "disk": "61b660d12961c7011919897bbe6eced6e12679aae4de0fd78cf14d0108f4609d",
+          "point": "36b607c47f657ec5d25b9ea31a99e69e68302619e060bfa0b676aefb2ab4411d",
+          "build": "f37ba50cc2e16916",
+          "probe": true,
+          "requests": 1
+        }
+      ]
+    },
+    {
+      "stage": "repaired",
+      "ms": 14757,
+      "revision": 1,
+      "workers": [
+        {
+          "worker": "worker-1",
+          "machines": 3,
+          "writableDisks": 3,
+          "points": 2,
+          "pending": 0
+        },
+        {
+          "worker": "worker-2",
+          "machines": 3,
+          "writableDisks": 3,
+          "points": 2,
+          "pending": 0
+        }
+      ],
+      "guests": [
+        {
+          "worker": "worker-1",
+          "profile": "orders",
+          "slot": 0,
+          "vmMiB": 256,
+          "vm": "3dc4a7984fd2edeb95cb7f1786b7064eec41d7340a6f53aa4359de4cb9157e87",
+          "disk": "49b2171b00734d1df6d14888e97eee68533e08c60ab4070c92fc048c18450160",
+          "point": "f30a261528c7f9b79452e76d11a00415d59a8a92c9128cbfb2c6e88fb376253a",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 1
+        },
+        {
+          "worker": "worker-1",
+          "profile": "checks",
+          "slot": 0,
+          "vmMiB": 128,
+          "vm": "ca737bb7dee74c462f2f174c53fd6fb47930fdea99d92735fd0939eda4a2dcaa",
+          "disk": "5afeabbb378d1787452357532910503251ee786f7895defedfa54876682e0caa",
+          "point": "8da1fa0e7165e8086119818b5db8146dcbe9337785f04aaba64cde4f47756225",
+          "build": "f37ba50cc2e16916",
+          "probe": true,
+          "requests": 5
+        },
+        {
+          "worker": "worker-1",
+          "profile": "checks",
+          "slot": 2,
+          "vmMiB": 128,
+          "vm": "1c8e1edc1372494672f800e1646dcb19365eaaba092c432d6ed44dfa2b279269",
+          "disk": "64a68dd631e108c7c78de0eeaba2d75611df9873fadb98a34e13556c6aa3a6ec",
+          "point": "8da1fa0e7165e8086119818b5db8146dcbe9337785f04aaba64cde4f47756225",
+          "build": "f37ba50cc2e16916",
+          "probe": true,
+          "requests": 5
+        },
+        {
+          "worker": "worker-2",
+          "profile": "orders",
+          "slot": 1,
+          "vmMiB": 256,
+          "vm": "58d92c327003ad4c6857a0f45e022e11307318471292c697e32224b6fbeca08d",
+          "disk": "8e17ed194c7b880870971a4eab9c42bfc93c23bc8f405d5d996f66a90cdf9817",
+          "point": "b8b08b2da060cca99c9c81599a13f39dec4e1215e7aa364197e7bbf90aa357bd",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 5
+        },
+        {
+          "worker": "worker-2",
+          "profile": "checks",
+          "slot": 1,
+          "vmMiB": 128,
+          "vm": "0fa592563cc0ef75413e8ad13ca34a86b6a3d86b36e83bbc9ffcc2b20c2158a3",
+          "disk": "ccacf24a056115412d2cace1ff87f4dcc32dfce7b865f9bde9a922419976a52a",
+          "point": "36b607c47f657ec5d25b9ea31a99e69e68302619e060bfa0b676aefb2ab4411d",
+          "build": "f37ba50cc2e16916",
+          "probe": true,
+          "requests": 5
+        },
+        {
+          "worker": "worker-2",
+          "profile": "checks",
+          "slot": 3,
+          "vmMiB": 128,
+          "vm": "db5508571d1503504856679d0f79a9ede034297d3ce796244eb23abf2adc0cec",
+          "disk": "61b660d12961c7011919897bbe6eced6e12679aae4de0fd78cf14d0108f4609d",
+          "point": "36b607c47f657ec5d25b9ea31a99e69e68302619e060bfa0b676aefb2ab4411d",
+          "build": "f37ba50cc2e16916",
+          "probe": true,
+          "requests": 5
+        }
+      ]
+    },
+    {
+      "stage": "expired",
+      "ms": 63808,
+      "revision": 2,
+      "workers": [
+        {
+          "worker": "worker-1",
+          "machines": 1,
+          "writableDisks": 1,
+          "points": 1,
+          "pending": 0
+        },
+        {
+          "worker": "worker-2",
+          "machines": 1,
+          "writableDisks": 1,
+          "points": 1,
+          "pending": 0
+        }
+      ],
+      "guests": [
+        {
+          "worker": "worker-1",
+          "profile": "orders",
+          "slot": 0,
+          "vmMiB": 256,
+          "vm": "3dc4a7984fd2edeb95cb7f1786b7064eec41d7340a6f53aa4359de4cb9157e87",
+          "disk": "49b2171b00734d1df6d14888e97eee68533e08c60ab4070c92fc048c18450160",
+          "point": "f30a261528c7f9b79452e76d11a00415d59a8a92c9128cbfb2c6e88fb376253a",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 36
+        },
+        {
+          "worker": "worker-2",
+          "profile": "orders",
+          "slot": 1,
+          "vmMiB": 256,
+          "vm": "58d92c327003ad4c6857a0f45e022e11307318471292c697e32224b6fbeca08d",
+          "disk": "8e17ed194c7b880870971a4eab9c42bfc93c23bc8f405d5d996f66a90cdf9817",
+          "point": "b8b08b2da060cca99c9c81599a13f39dec4e1215e7aa364197e7bbf90aa357bd",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 41
+        }
+      ]
+    },
+    {
+      "stage": "scaled",
+      "ms": 66442,
+      "revision": 3,
+      "workers": [
+        {
+          "worker": "worker-1",
+          "machines": 2,
+          "writableDisks": 2,
+          "points": 1,
+          "pending": 0
+        },
+        {
+          "worker": "worker-2",
+          "machines": 1,
+          "writableDisks": 1,
+          "points": 1,
+          "pending": 0
+        }
+      ],
+      "guests": [
+        {
+          "worker": "worker-1",
+          "profile": "orders",
+          "slot": 0,
+          "vmMiB": 256,
+          "vm": "3dc4a7984fd2edeb95cb7f1786b7064eec41d7340a6f53aa4359de4cb9157e87",
+          "disk": "49b2171b00734d1df6d14888e97eee68533e08c60ab4070c92fc048c18450160",
+          "point": "f30a261528c7f9b79452e76d11a00415d59a8a92c9128cbfb2c6e88fb376253a",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 39
+        },
+        {
+          "worker": "worker-1",
+          "profile": "orders",
+          "slot": 2,
+          "vmMiB": 256,
+          "vm": "e1becadae694fd7ddc6e32efc866ca019c33dd9d9c4f8f746e945def3ccde7c9",
+          "disk": "73b46384195740ba96777f9b5c7a36113b7f7ca698522cab908199c1a65451a0",
+          "point": "f30a261528c7f9b79452e76d11a00415d59a8a92c9128cbfb2c6e88fb376253a",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 1
+        },
+        {
+          "worker": "worker-2",
+          "profile": "orders",
+          "slot": 1,
+          "vmMiB": 256,
+          "vm": "58d92c327003ad4c6857a0f45e022e11307318471292c697e32224b6fbeca08d",
+          "disk": "8e17ed194c7b880870971a4eab9c42bfc93c23bc8f405d5d996f66a90cdf9817",
+          "point": "b8b08b2da060cca99c9c81599a13f39dec4e1215e7aa364197e7bbf90aa357bd",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 43
+        }
+      ]
+    },
+    {
+      "stage": "resized",
+      "ms": 73143,
+      "revision": 4,
+      "workers": [
+        {
+          "worker": "worker-1",
+          "machines": 1,
+          "writableDisks": 1,
+          "points": 1,
+          "pending": 0
+        },
+        {
+          "worker": "worker-2",
+          "machines": 1,
+          "writableDisks": 1,
+          "points": 1,
+          "pending": 0
+        }
+      ],
+      "guests": [
+        {
+          "worker": "worker-1",
+          "profile": "orders",
+          "slot": 0,
+          "vmMiB": 192,
+          "vm": "76fc44dc5bce35f8516fa48b65944c35446420a8988e14a2a5371ca054ac2456",
+          "disk": "6d87841364d0af83cb7b4263e8fee461772753a7be5857f07bb98d4168d5d987",
+          "point": "d75c8a9ed69fc816f1baa43e42aa69e37d978ec32574ae439a2f0da958613416",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 1
+        },
+        {
+          "worker": "worker-2",
+          "profile": "orders",
+          "slot": 1,
+          "vmMiB": 192,
+          "vm": "48e44f78f10ae0144c7641956de23e2ef753dfc54daf4cfde6dbfbfe6e3fb038",
+          "disk": "a948071895b6dd4a1149b0b8d772c89dd28924cff36ea75c2f9b022a66e4f4b9",
+          "point": "43638b3e534759c97d8b9c8f9d2cb531c58b3c3323ea6557be7b6c7228d66c1a",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 1
+        }
+      ]
+    },
+    {
+      "stage": "stopped",
+      "ms": 74349,
+      "revision": 5,
+      "workers": [
+        {
+          "worker": "worker-1",
+          "machines": 0,
+          "writableDisks": 0,
+          "points": 0,
+          "pending": 0
+        },
+        {
+          "worker": "worker-2",
+          "machines": 0,
+          "writableDisks": 0,
+          "points": 0,
+          "pending": 0
+        }
+      ],
+      "guests": []
+    },
+    {
+      "stage": "resumed",
+      "ms": 80847,
+      "revision": 6,
+      "workers": [
+        {
+          "worker": "worker-1",
+          "machines": 1,
+          "writableDisks": 1,
+          "points": 1,
+          "pending": 0
+        },
+        {
+          "worker": "worker-2",
+          "machines": 1,
+          "writableDisks": 1,
+          "points": 1,
+          "pending": 0
+        }
+      ],
+      "guests": [
+        {
+          "worker": "worker-1",
+          "profile": "orders",
+          "slot": 0,
+          "vmMiB": 192,
+          "vm": "722234ffe1f13f25b3f2db92c9baa45d706ea4de20e4d5ac0e7ffc3b64b9e995",
+          "disk": "cbb2568e50a66d3385b09165f1c1ec80e72c7a64aef3fd9483f2f01f3cbaec84",
+          "point": "18c45ebd1bd385dd93c3e6be9e7119c20fb27880bfc46b045cc8e2d9ca7ca817",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 1
+        },
+        {
+          "worker": "worker-2",
+          "profile": "orders",
+          "slot": 1,
+          "vmMiB": 192,
+          "vm": "27426acec98d931d0c80d2a18ee28b9527f6cc0e55ff7292b97e0ed4d57095ec",
+          "disk": "8f8b6d43e4a837830da805fd11ca693ca2888edf0320da251fbc8f5f03d7d41d",
+          "point": "1f5e32e346a01d791c469599fd53fd864a65821e2ddac68c2d8600517f3d53c0",
+          "build": "f37ba50cc2e16916",
+          "probe": 69,
+          "requests": 1
+        }
+      ]
+    },
+    {
+      "stage": "deleted",
+      "ms": 83225,
+      "revision": 7,
+      "workers": [
+        {
+          "worker": "worker-1",
+          "machines": 0,
+          "writableDisks": 0,
+          "points": 0,
+          "pending": 0
+        },
+        {
+          "worker": "worker-2",
+          "machines": 0,
+          "writableDisks": 0,
+          "points": 0,
+          "pending": 0
+        }
+      ],
+      "guests": []
+    }
+  ],
+  "digest": "afcf205bf9e47638f5be07b14840bbb62b998dfa8288e731bb260a9dc156c3c2"
+}

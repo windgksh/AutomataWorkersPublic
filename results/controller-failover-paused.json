@@ -1,0 +1,667 @@
+{
+  "version": 1,
+  "dateUTC": "2026-12-27",
+  "source": "Partial mixed-workload drill with filtered roles and controller event trace",
+  "dataNodes": 2,
+  "voters": 3,
+  "thirdVoter": "operator laptop",
+  "complete": false,
+  "failedCheck": "Writer 2 lost authority in term 5 during the 14-second observation after the witness restarted",
+  "atCrash": {
+    "active": 2,
+    "waiting": 16,
+    "finished": 2,
+    "jobs": 5
+  },
+  "history": [
+    {
+      "fault": "main-crash",
+      "from": 1,
+      "to": 2,
+      "term": 2,
+      "controllerMs": 14138,
+      "workerMs": 15697,
+      "samples": 14,
+      "oldEndpointClosed": true
+    },
+    {
+      "fault": "control-partition",
+      "from": 2,
+      "to": 1,
+      "term": 3,
+      "controllerMs": 13656,
+      "workerMs": 16801,
+      "samples": 13,
+      "oldEndpointClosed": true
+    },
+    {
+      "fault": "quorum-restored",
+      "from": 1,
+      "to": 2,
+      "term": 5,
+      "controllerMs": 13374,
+      "workerMs": 16724,
+      "samples": 14,
+      "oldEndpointClosed": true
+    }
+  ],
+  "rejoins": [
+    {
+      "primary": 2,
+      "term": 2,
+      "elapsedMs": 27578,
+      "observation": {
+        "electedTerm": 2,
+        "samples": 27,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 645,
+            "term": 2
+          }
+        ]
+      }
+    },
+    {
+      "primary": 1,
+      "term": 3,
+      "elapsedMs": 16892,
+      "observation": {
+        "electedTerm": 3,
+        "samples": 17,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 636,
+            "term": 3
+          }
+        ]
+      }
+    },
+    {
+      "primary": 1,
+      "term": 4,
+      "elapsedMs": 16121,
+      "observation": {
+        "electedTerm": null,
+        "samples": 16,
+        "unavailableSamples": 12,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 822,
+            "term": null
+          },
+          {
+            "ms": 13354,
+            "term": 4
+          }
+        ]
+      }
+    },
+    {
+      "primary": 2,
+      "term": 5,
+      "elapsedMs": 28841,
+      "observation": {
+        "electedTerm": 5,
+        "samples": 30,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 640,
+            "term": 5
+          }
+        ]
+      }
+    }
+  ],
+  "lastVerified": {
+    "inputs": 22,
+    "jobs": 7
+  },
+  "final": null,
+  "machinePointDiskCounts": null,
+  "pausedWitness": {
+    "term": 4,
+    "observedMs": 12721,
+    "samples": 13,
+    "renewals": 7,
+    "read": true
+  },
+  "withoutWitness": {
+    "committed": true,
+    "observedMs": 20346,
+    "term": 4,
+    "monitor": {
+      "observedMs": 11247,
+      "samples": 11,
+      "renewals": 6
+    }
+  },
+  "staleReplica": {
+    "observedMs": 17321,
+    "samples": 17,
+    "refused": true
+  },
+  "lostQuorum": {
+    "observedMs": 17035,
+    "samples": 16,
+    "refused": true
+  },
+  "samples": 202,
+  "recent": [
+    {
+      "ms": 277609,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": false,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 278548,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": true,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 279187,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": true,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 280123,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": true,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 281171,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": true,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 282029,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": true,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 282929,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": true,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 283918,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": true,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 285217,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": true,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 286410,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": true,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 287470,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "primary",
+          "primary": true,
+          "admitting": true,
+          "sync": true,
+          "term": 5
+        }
+      }
+    },
+    {
+      "ms": 288726,
+      "roles": {
+        "1": {
+          "phase": "replica",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        },
+        "2": {
+          "phase": "waiting",
+          "primary": false,
+          "admitting": false,
+          "sync": false,
+          "term": 5
+        }
+      }
+    }
+  ],
+  "controllerEvents": {
+    "1": [
+      {
+        "ms": 0,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 11663,
+        "event": "elected",
+        "term": 1
+      },
+      {
+        "ms": 12595,
+        "event": "primary",
+        "term": 1
+      },
+      {
+        "ms": 13059,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 31499,
+        "event": "synchronous",
+        "term": 1
+      },
+      {
+        "ms": 95054,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 96220,
+        "event": "copy",
+        "term": null
+      },
+      {
+        "ms": 116327,
+        "event": "replica",
+        "term": 2
+      },
+      {
+        "ms": 133957,
+        "event": "elected",
+        "term": 3
+      },
+      {
+        "ms": 134869,
+        "event": "primary",
+        "term": 3
+      },
+      {
+        "ms": 135253,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 158054,
+        "event": "synchronous",
+        "term": 3
+      },
+      {
+        "ms": 161650,
+        "event": "single",
+        "term": 3
+      },
+      {
+        "ms": 188008,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 199464,
+        "event": "elected",
+        "term": 4
+      },
+      {
+        "ms": 200318,
+        "event": "primary",
+        "term": 4
+      },
+      {
+        "ms": 200680,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 203030,
+        "event": "synchronous",
+        "term": 4
+      },
+      {
+        "ms": 213999,
+        "event": "renew-missed",
+        "term": 4
+      },
+      {
+        "ms": 227525,
+        "event": "renew-missed",
+        "term": 4
+      },
+      {
+        "ms": 282170,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 285472,
+        "event": "copy",
+        "term": null
+      },
+      {
+        "ms": 305706,
+        "event": "replica",
+        "term": 5
+      }
+    ],
+    "2": [
+      {
+        "ms": 0,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 15720,
+        "event": "copy",
+        "term": null
+      },
+      {
+        "ms": 23745,
+        "event": "replica",
+        "term": 1
+      },
+      {
+        "ms": 70373,
+        "event": "elected",
+        "term": 2
+      },
+      {
+        "ms": 71482,
+        "event": "primary",
+        "term": 2
+      },
+      {
+        "ms": 71899,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 123115,
+        "event": "synchronous",
+        "term": 2
+      },
+      {
+        "ms": 124029,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 124348,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 124744,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 125081,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 125491,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 125914,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 126227,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 126325,
+        "event": "seal-retry",
+        "term": 2
+      },
+      {
+        "ms": 126537,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 126554,
+        "event": "seal-retry",
+        "term": 2
+      },
+      {
+        "ms": 126795,
+        "event": "fenced",
+        "term": 2
+      },
+      {
+        "ms": 126808,
+        "event": "app-exit",
+        "term": null
+      },
+      {
+        "ms": 126900,
+        "event": "seal-refused",
+        "term": 2
+      },
+      {
+        "ms": 145009,
+        "event": "copy",
+        "term": 2
+      },
+      {
+        "ms": 154697,
+        "event": "replica",
+        "term": 3
+      },
+      {
+        "ms": 272950,
+        "event": "elected",
+        "term": 5
+      },
+      {
+        "ms": 273989,
+        "event": "primary",
+        "term": 5
+      },
+      {
+        "ms": 274385,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 311123,
+        "event": "synchronous",
+        "term": 5
+      },
+      {
+        "ms": 313243,
+        "event": "renew-missed",
+        "term": 5
+      },
+      {
+        "ms": 318659,
+        "event": "renew-missed",
+        "term": 5
+      },
+      {
+        "ms": 320162,
+        "event": "renew-missed",
+        "term": 5
+      },
+      {
+        "ms": 321224,
+        "event": "app-exit",
+        "term": null
+      },
+      {
+        "ms": 321589,
+        "event": "fenced",
+        "term": 5
+      },
+      {
+        "ms": 322297,
+        "event": "lease-expired",
+        "term": 5
+      }
+    ]
+  }
+}

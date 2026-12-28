@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.mp4 -text
+*.png -text
+results/fix.patch -text whitespace=-blank-at-eol

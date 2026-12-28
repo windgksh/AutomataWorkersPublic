@@ -1,0 +1,981 @@
+[
+  {
+    "mode": "suite",
+    "repository": "https://github.com/jsdom/webidl-conversions.git",
+    "commit": "6852716767c468d7c190ad3e0f3a949f335843cd",
+    "include": [
+      "lib/index.js",
+      "package.json",
+      "test/helpers/assertThrows.js"
+    ],
+    "tests": {
+      "test/any.js": 15,
+      "test/boolean.js": 7,
+      "test/buffer-source.js": 6372,
+      "test/dom-time-stamp.js": 1,
+      "test/double.js": 80,
+      "test/integer-types.js": 451,
+      "test/object.js": 12,
+      "test/string-types.js": 36,
+      "test/undefined.js": 1
+    },
+    "timeout": 30
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/tj/commander.js.git",
+    "commit": "6d7d1143f1a681dae2116f216cf255212a6208f8",
+    "include": [
+      "index.js",
+      "lib/argument.js",
+      "lib/command.js",
+      "lib/error.js",
+      "lib/help.js",
+      "lib/option.js",
+      "lib/suggestSimilar.js",
+      "package.json",
+      "tests/testHelpers.js"
+    ],
+    "tests": {
+      "tests/args.literal.test.js": 2,
+      "tests/args.variadic.test.js": 7,
+      "tests/argument.chain.test.js": 5,
+      "tests/argument.choices.test.js": 5,
+      "tests/argument.custom-processing.test.js": 17,
+      "tests/argument.required.test.js": 5,
+      "tests/argument.variadic.test.js": 10,
+      "tests/option.bad-flags.test.js": 19,
+      "tests/option.chain.test.js": 8,
+      "tests/options.bool.combo.test.js": 21,
+      "tests/options.bool.small.combined.test.js": 1,
+      "tests/options.bool.test.js": 13,
+      "tests/options.camelcase.test.js": 6,
+      "tests/options.choices.test.js": 5,
+      "tests/options.custom-processing.test.js": 13,
+      "tests/options.default.test.js": 26,
+      "tests/options.dual-options.test.js": 13,
+      "tests/options.env.test.js": 39,
+      "tests/options.flags.test.js": 10,
+      "tests/options.getset.test.js": 9,
+      "tests/options.implies.test.js": 21,
+      "tests/options.mandatory.test.js": 20,
+      "tests/options.optional.test.js": 8,
+      "tests/options.opts.test.js": 12,
+      "tests/options.optsWithGlobals.test.js": 9,
+      "tests/options.preset.test.js": 8,
+      "tests/options.registerClash.test.js": 6,
+      "tests/options.required.test.js": 6,
+      "tests/options.twice.test.js": 6,
+      "tests/options.values.test.js": 25,
+      "tests/options.variadic.test.js": 19,
+      "tests/options.version.test.js": 13
+    }
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/fastify/busboy.git",
+    "commit": "ac7194890d9969bbb0c2c4c5288349a8e15579f9",
+    "include": [
+      "deps/dicer/lib/Dicer.js",
+      "deps/dicer/lib/HeaderParser.js",
+      "deps/dicer/lib/PartStream.js",
+      "deps/streamsearch/sbmh.js",
+      "index.js",
+      "lib/types/multipart.js",
+      "lib/types/urlencoded.js",
+      "lib/utils/Decoder.js",
+      "lib/utils/basename.js",
+      "lib/utils/decodeText.js",
+      "lib/utils/getLimit.js",
+      "lib/utils/parseParams.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/basename.test.js": 11,
+      "test/busboy-constructor.test.js": 11,
+      "test/busboy-emit.test.js": 2,
+      "test/decode-text-coverage.test.js": 1,
+      "test/decode-text.test.js": 16,
+      "test/decoder.test.js": 16,
+      "test/dicer-constructor.test.js": 3,
+      "test/dicer-coverage.test.js": 3,
+      "test/dicer-endfinish.test.js": 2,
+      "test/dicer-export.test.js": 3,
+      "test/dicer-headerparser-split-limit.test.js": 3,
+      "test/dicer-headerparser.test.js": 29,
+      "test/dicer-malformed-header.test.js": 2,
+      "test/dicer-write.test.js": 2,
+      "test/file-stream-limit.test.js": 1,
+      "test/get-limit.test.js": 3,
+      "test/multipart-constructor.test.js": 3,
+      "test/multipart-stream-pause.test.js": 1,
+      "test/parse-params.test.js": 33,
+      "test/streamsearch.test.js": 21,
+      "test/types-multipart-coverage.test.js": 10,
+      "test/types-multipart-epilogue.test.js": 2,
+      "test/types-multipart-incomplete-header.test.js": 10,
+      "test/types-multipart-skipped-backpressure.test.js": 8,
+      "test/types-multipart.test.js": 27,
+      "test/types-urlencoded-limits.test.js": 8,
+      "test/types-urlencoded.test.js": 41
+    }
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/postcss/postcss-value-parser.git",
+    "commit": "21b59342e29a58eb3805dd2f441180c97a06b56b",
+    "include": [
+      "lib/index.js",
+      "lib/parse.js",
+      "lib/stringify.js",
+      "lib/unit.js",
+      "lib/walk.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/index.js": 5,
+      "test/parse.js": 74,
+      "test/stringify.js": 20,
+      "test/unit.js": 67
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/quick-lru.git",
+    "commit": "651b51f02e3bae95918c51d8f4fd4fb5d8effda2",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 205
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/jsdom/whatwg-mimetype.git",
+    "commit": "4d0b69cba004bbd32c3e8546c7fb3fdc8d2260ec",
+    "include": [
+      "lib/index.js",
+      "lib/mime-type-parameters.js",
+      "lib/mime-type.js",
+      "lib/parser.js",
+      "lib/serializer.js",
+      "lib/sniff.js",
+      "lib/utils.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/api.js": 28,
+      "test/sniff.js": 109
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/p-some.git",
+    "commit": "59fc9af881d9cbf0aa5d2cb551a82e435b1af1ad",
+    "include": [
+      "helpers.js",
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 18,
+      "test-psome.js": 46,
+      "test-pevery.js": 37
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/fastify/fastify-plugin.git",
+    "commit": "358e22c8ef259370a7005d7dadf3c650ad71e288",
+    "include": [
+      "index.js",
+      "lib/getPluginName.js",
+      "lib/toCamelCase.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/bundlers.test.js": 9,
+      "test/checkVersion.test.js": 3,
+      "test/composite.test.js": 1,
+      "test/esm/esm.test.mjs": 1,
+      "test/extractPluginName.test.js": 1,
+      "test/mu1tip1e.composite.test.js": 1,
+      "test/toCamelCase.test.js": 4
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/ai/nanoid.git",
+    "commit": "194748e3074ecf4252bde95afabf28141b83aade",
+    "include": [
+      "index.browser.js",
+      "index.js",
+      "non-secure/index.js",
+      "package.json",
+      "url-alphabet/index.js"
+    ],
+    "tests": {
+      "test/index.test.js": 63,
+      "test/non-secure.test.js": 13,
+      "test/pool.test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/svg-element-attributes.git",
+    "commit": "6e4c50b795f6729092b236efd41dbd496b3be0a4",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 100
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/fastify/fast-content-type-parse.git",
+    "commit": "c12e5dc4cebf2508893d5e2c77997484db867ad6",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/index.test.js": 98
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/chalk/chalk.git",
+    "commit": "96a79b9fd859b1d0b9e2d2a6ea53803262f22a7f",
+    "include": [
+      "package.json",
+      "source/index.js",
+      "source/utilities.js",
+      "source/vendor/ansi-styles/index.js",
+      "source/vendor/supports-color/browser.js",
+      "source/vendor/supports-color/index.js"
+    ],
+    "tests": {
+      "test/chalk.js": 31,
+      "test/instance.js": 7,
+      "test/visible.js": 3
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/npm/npm-normalize-package-bin.git",
+    "commit": "5dfc8916bcaa1e6f4f4f233737dfc49dfec894d2",
+    "include": [
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/array.js": 5,
+      "test/nobin.js": 5,
+      "test/object.js": 6,
+      "test/string.js": 6
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/npm/json-parse-even-better-errors.git",
+    "commit": "48254482ecbc2ec8b6b7f75ac65e4f4eff252c25",
+    "include": [
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/index.js": 60
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/pretty-ms.git",
+    "commit": "a0410bb189906b25000fc118ce06ba84c07971c6",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 59
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/pinojs/pino-std-serializers.git",
+    "commit": "ecb1732f48f1b7e12e83b07a954438352aa3ed87",
+    "include": [
+      "index.js",
+      "lib/err-helpers.js",
+      "lib/err-proto.js",
+      "lib/err-with-cause.js",
+      "lib/err.js",
+      "lib/req.js",
+      "lib/res.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/err-with-cause.test.js": 13,
+      "test/err.test.js": 20
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/estree-util-is-identifier-name.git",
+    "commit": "7f6f5cb118512cc846e3ea1c06455d37604a7964",
+    "include": [
+      "index.js",
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 39
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/camelcase.git",
+    "commit": "78cb275991c513b7fc824a4ba8f6a99de021df57",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 37
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/strip-json-comments.git",
+    "commit": "fb80504e71684a1e61eafc619edd8ba357c05470",
+    "include": [
+      "index.js",
+      "package.json",
+      "sample-big.json",
+      "sample.json"
+    ],
+    "tests": {
+      "test.js": 36
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/decamelize.git",
+    "commit": "48866469ca1793e1f163a964fc77e839f5038a3f",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 32
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/trough.git",
+    "commit": "f5b7dbf722a7df379d0247a6ab07bd41d0db376d",
+    "include": [
+      "index.js",
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 32
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/syntax-tree/hast-util-is-element.git",
+    "commit": "e98fc840d5178d57d04ba34894506ca2aa88f78b",
+    "include": [
+      "index.js",
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 32
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/jsdom/xml-name-validator.git",
+    "commit": "71fa144aca11794683b91c271796428a857bda4e",
+    "include": [
+      "lib/xml-name-validator.js",
+      "package.json",
+      "test/cases.json"
+    ],
+    "tests": {
+      "test/test.js": 32
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/words/double-metaphone.git",
+    "commit": "f8f5dea33c9d71843d504349f1d46373ed5b2b74",
+    "include": [
+      "cli.js",
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 28
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/syntax-tree/unist-util-position.git",
+    "commit": "f7e6a973448608b0b9b20fdbc48a7b32f7630644",
+    "include": [
+      "index.js",
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 26
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/syntax-tree/unist-util-is.git",
+    "commit": "82b9c2547dfa52e6078a546ab5a1c64bb9381480",
+    "include": [
+      "index.js",
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/index.js": 24
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/syntax-tree/unist-util-stringify-position.git",
+    "commit": "be908410e4acaca52ea5a723ca7c558fdb269cab",
+    "include": [
+      "index.js",
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 23
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/map-obj.git",
+    "commit": "a5d204c9b9781e057648fad1ae6f5b1f557628ba",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 22
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/indent-string.git",
+    "commit": "4d37be9198352c1ff458e377d60a88797f0cd666",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 15
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/fastify/forwarded.git",
+    "commit": "7f1f2bf87383f6361283fc90abe9c03abd2a6c4c",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/test.js": 13
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/syntax-tree/mdast-util-to-string.git",
+    "commit": "91a3f931b82b5493e4c4e4f4f9e1487a516003d4",
+    "include": [
+      "index.js",
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 13
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/throttleit.git",
+    "commit": "7d05de2bbb1df55b707b10f4b46afd50796b10c5",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 11
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/escape-goat.git",
+    "commit": "4a65718c16a75d2ec92a1275f6c637ed7908ecd4",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 10
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/leven.git",
+    "commit": "0c8c7f459c3bf29fcf4a0c679f7cced3c6c28a53",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 7
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/syntax-tree/unist-util-generated.git",
+    "commit": "9dfe3ada2ac357984035f8715886c9cb6cb6aefe",
+    "include": [
+      "index.js",
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 7
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/sindresorhus/parse-ms.git",
+    "commit": "c065907a36031d0ec5eadd99d93d5a4caf48c376",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 5
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/detab.git",
+    "commit": "be0e301728f13b344fa67d46905960cdf2cad637",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 5
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/npm/abbrev-js.git",
+    "commit": "d7ef5a960c41fd8ae996fd8be697b0f1b90c8c1b",
+    "include": [
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/test.js": 5
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/levenshtein-edit-distance.git",
+    "commit": "1fffec16713ca76c85dcda696abca9d011f9c51b",
+    "include": [
+      "cli.js",
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 4
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/space-separated-tokens.git",
+    "commit": "faaabb2a4d24bf5c61cc7125484ca805ad0aae67",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 3
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/comma-separated-tokens.git",
+    "commit": "1c089f821008a95b4c001b5c288fa705506ea784",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 3
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/words/metaphone.git",
+    "commit": "a50b2d0e9205f45e7aad7e42286dad800bade342",
+    "include": [
+      "cli.js",
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 3
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/trim-lines.git",
+    "commit": "df5611d9af57828d8e25a19ab865869308af34cc",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 2
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/direction.git",
+    "commit": "2318ba66f91ced488253441d9abdcf1748bee1f3",
+    "include": [
+      "cli.js",
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 2
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/words/stemmer.git",
+    "commit": "74966c2bc432fc0f7873142268badded3368f405",
+    "include": [
+      "cli.js",
+      "index.js",
+      "package.json",
+      "test/input.txt",
+      "test/output.txt"
+    ],
+    "tests": {
+      "test/index.js": 2
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/npm/validate-npm-package-name.git",
+    "commit": "833468a110b77156648b78e2bcfd456b6d393289",
+    "include": [
+      "lib/builtin-modules.json",
+      "lib/index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test/index.js": 2
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/character-entities.git",
+    "commit": "8452b1ca9497933737d3ca9328a74f2b2908346c",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/character-entities-legacy.git",
+    "commit": "fa306f00018fe64f87d38d160f5d993ecd0f4386",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/character-entities-html4.git",
+    "commit": "7b87f71df01311e633d373a9f2f0a43a5b2c23c2",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/character-reference-invalid.git",
+    "commit": "b57b21a7a7c5865b2f740dc1fb31e99db3cf55aa",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/html-tag-names.git",
+    "commit": "613212a067e55bf504ac5d9b0a243536d2be5f0b",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/html-void-elements.git",
+    "commit": "e215a52b1af83d8169c379c5051d431810af3d9f",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/svg-tag-names.git",
+    "commit": "c4c80699d7e39c59d8d9cb4d5b644a0b0bfd21f3",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/html-element-attributes.git",
+    "commit": "90784de761f4ef808eb115f1bb14f7b60c91e620",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/is-alphabetical.git",
+    "commit": "45c55a9895926d733230954cb8a19f0d8f9e49d4",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/is-decimal.git",
+    "commit": "edc9aaf05e07857a03654115cf5ae8bf9eb74b95",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/is-hexadecimal.git",
+    "commit": "b178db912b2873e9562aa74726f53c91923fbf58",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/is-whitespace-character.git",
+    "commit": "d28a6fc01ae1d41152b765e9a760a906acaa417c",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/trim-trailing-lines.git",
+    "commit": "ae571d2f802336f332e0250f30e0c00d105c8395",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/bail.git",
+    "commit": "bbed897ee2ef8a05bf4110c6eaa00150ba94f22d",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/ccount.git",
+    "commit": "25cc9b181e7247a906cde41b3a6ebad776f86d08",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/longest-streak.git",
+    "commit": "fe3a930de34ad4a792d343fe6d1bcf390627881f",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/collapse-white-space.git",
+    "commit": "88a5e9b16909e3e5cedd1d0ee446e76e449e9627",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  },
+  {
+    "mode": "suite",
+    "repository": "https://github.com/wooorm/zwitch.git",
+    "commit": "7a4992d2fd34772bf7caf3f755ba9a767cf79771",
+    "include": [
+      "index.js",
+      "package.json"
+    ],
+    "tests": {
+      "test.js": 1
+    },
+    "timeout": 15
+  }
+]

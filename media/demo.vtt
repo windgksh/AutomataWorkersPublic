@@ -1,0 +1,120 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:04.500
+An AI patch passed twice. It still dropped an argument.
+
+2
+00:00:04.500 --> 00:00:12.500
+Qwen fixed the failing test in npm/abbrev-js.
+All five tests passed again in a fresh VM.
+
+3
+00:00:12.500 --> 00:00:19.000
+What if the first argument is an array? We added
+two checks without changing the upstream tests.
+
+4
+00:00:19.000 --> 00:00:26.000
+The patch ignored the second argument. It passed only
+six of seven checks, so the server blocked the download.
+
+5
+00:00:26.000 --> 00:00:31.000
+Watch both hosts compare the
+original, the draft and a correction.
+
+6
+00:00:31.000 --> 00:00:38.000
+Only the correction passed all seven tests twice. The
+download matched the selected patch byte for byte.
+
+7
+00:00:38.000 --> 00:00:47.000
+Each worker captures a running Node.js test harness as a Virtax
+Point. It can prepare a second Point with the fixed tests.
+
+8
+00:00:47.000 --> 00:00:54.500
+Each version gets a private disk. A patch must pass
+again in a fresh VM before we release it for review.
+
+9
+00:00:54.500 --> 00:01:04.000
+Why split the tests? In our experiment, two Node processes shared
+one VM. The second tried to create a file that already existed.
+
+10
+00:01:04.000 --> 00:01:12.500
+We ran the same files in separate Virtax clones. All four
+checks passed, and we kept the original failure on record.
+
+11
+00:01:12.500 --> 00:01:21.000
+Now follow 64 distinct GitHub projects through 16 slots on
+two hosts. This is a real run replayed at normal speed.
+
+12
+00:01:21.000 --> 00:01:28.500
+Each bar follows one task from assignment through
+cleanup. Empty slots take the next project.
+
+13
+00:01:28.500 --> 00:01:36.000
+Two projects missed timing limits. All 64 task
+VMs were reclaimed, including the failures.
+
+14
+00:01:36.000 --> 00:01:44.000
+For one-use suites, we skipped the extra project
+snapshot. Median time fell 28.4% across six paired trials.
+
+15
+00:01:44.000 --> 00:01:51.500
+One failure persisted in three quiet reruns. A Codex
+edit passed the original checks and an extended suite.
+
+16
+00:01:51.500 --> 00:01:59.500
+PostgreSQL keeps the job. Redis queues its ID. A late
+response from an expired lease cannot overwrite a retry.
+
+17
+00:01:59.500 --> 00:02:05.500
+In a separate run, we stopped a VM on host
+2 after the first file of a five-file batch.
+
+18
+00:02:05.500 --> 00:02:12.500
+Host 1 restarted that batch. The other eleven
+ran once. Cleanup covered all thirteen attempts.
+
+19
+00:02:12.500 --> 00:02:19.000
+In a separate lab, the controller accepted a job.
+We dropped the reply and stopped the controller.
+
+20
+00:02:19.000 --> 00:02:26.500
+Host 2 took over. Retrying with the same key returned
+the original job, without creating a duplicate.
+
+21
+00:02:26.500 --> 00:02:34.500
+After four guided rounds, the 7B model passed eight of
+ten suites. One of those patches failed our extra check.
+
+22
+00:02:34.500 --> 00:02:43.000
+In a separate check, all 15 historical fixes passed
+replay. Every exported edit matched the upstream files.
+
+23
+00:02:43.000 --> 00:02:50.500
+Try a real review on a single Virtax host. This
+path needs no controller, database or model.
+
+24
+00:02:50.500 --> 00:02:56.000
+Open the Automata Workers report to inspect
+every project, including the failures.

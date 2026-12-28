@@ -1,0 +1,35 @@
+{
+  "project": "https://github.com/fastify/process-warning.git",
+  "filesPerVm": 5,
+  "passedIncludingTimedFixture": [
+    25,
+    25,
+    26,
+    26
+  ],
+  "attempts": [
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "interruptedAfterFiles": 1,
+  "previousWorker": "worker-2",
+  "retryWorker": "worker-1",
+  "distinctVMs": 13,
+  "reclaimed": 13,
+  "after": {
+    "machines": 0,
+    "writableDisks": 0,
+    "orphanedLeases": 0,
+    "untrackedResources": 0
+  }
+}

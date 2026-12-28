@@ -1,0 +1,5780 @@
+{
+  "measuredAt": "2026-12-27T16:02:49+00:00",
+  "dataNodes": 2,
+  "voters": 3,
+  "thirdVoter": "operator laptop",
+  "worker": "worker-2",
+  "transport": "loopback via pinned SSH",
+  "supervisor": "Automata Workers",
+  "history": [
+    {
+      "fault": "main-crash",
+      "from": 1,
+      "to": 2,
+      "term": 2,
+      "controllerMs": 13602,
+      "workerMs": 16657,
+      "samples": 14,
+      "oldEndpointClosed": true
+    },
+    {
+      "fault": "control-partition",
+      "from": 2,
+      "to": 1,
+      "term": 3,
+      "controllerMs": 13119,
+      "workerMs": 16760,
+      "samples": 13,
+      "oldEndpointClosed": true
+    },
+    {
+      "fault": "quorum-restored",
+      "from": 1,
+      "to": 2,
+      "term": 5,
+      "controllerMs": 12054,
+      "workerMs": 14151,
+      "samples": 13,
+      "oldEndpointClosed": true
+    }
+  ],
+  "workloads": [
+    {
+      "name": "Handoff orders 71",
+      "inputs": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "runtimes": {
+        "rust": 4
+      },
+      "outcomes": {
+        "succeeded": 4
+      }
+    },
+    {
+      "name": "Handoff http 71",
+      "inputs": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "runtimes": {
+        "rust": 4
+      },
+      "outcomes": {
+        "succeeded": 4
+      }
+    },
+    {
+      "name": "Handoff shipping 71",
+      "inputs": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "runtimes": {
+        "rust": 4
+      },
+      "outcomes": {
+        "succeeded": 4
+      }
+    },
+    {
+      "name": "Handoff sensors 71",
+      "inputs": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "runtimes": {
+        "rust": 4
+      },
+      "outcomes": {
+        "succeeded": 4
+      }
+    },
+    {
+      "name": "Handoff support 71",
+      "inputs": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "runtimes": {
+        "python": 4
+      },
+      "outcomes": {
+        "succeeded": 4
+      }
+    },
+    {
+      "name": "Handoff support 91",
+      "inputs": 1,
+      "attempts": 1,
+      "reclaimed": 1,
+      "runtimes": {
+        "python": 1
+      },
+      "outcomes": {
+        "succeeded": 1
+      }
+    },
+    {
+      "name": "Handoff http 92",
+      "inputs": 1,
+      "attempts": 1,
+      "reclaimed": 1,
+      "runtimes": {
+        "rust": 1
+      },
+      "outcomes": {
+        "succeeded": 1
+      }
+    }
+  ],
+  "atCrash": {
+    "active": 2,
+    "waiting": 18,
+    "finished": 0,
+    "jobs": 5
+  },
+  "receipts": {
+    "restored": 5,
+    "duplicateReturnedOriginal": true,
+    "conflict": 409
+  },
+  "rejoins": [
+    {
+      "primary": 2,
+      "term": 2,
+      "elapsedMs": 23595,
+      "observation": {
+        "electedTerm": 2,
+        "samples": 25,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 618,
+            "term": 2
+          }
+        ]
+      }
+    },
+    {
+      "primary": 1,
+      "term": 3,
+      "elapsedMs": 28101,
+      "observation": {
+        "electedTerm": 3,
+        "samples": 26,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 632,
+            "term": 3
+          }
+        ]
+      }
+    },
+    {
+      "primary": 1,
+      "term": 4,
+      "elapsedMs": 15415,
+      "observation": {
+        "electedTerm": null,
+        "samples": 16,
+        "unavailableSamples": 13,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 525,
+            "term": null
+          },
+          {
+            "ms": 13325,
+            "term": 4
+          }
+        ]
+      }
+    },
+    {
+      "primary": 2,
+      "term": 5,
+      "elapsedMs": 17511,
+      "observation": {
+        "electedTerm": 5,
+        "samples": 18,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 775,
+            "term": 5
+          }
+        ]
+      }
+    }
+  ],
+  "staleReplica": {
+    "observedMs": 17308,
+    "samples": 17,
+    "refused": true
+  },
+  "pausedWitness": {
+    "term": 4,
+    "observedMs": 12495,
+    "samples": 13,
+    "renewals": 7,
+    "read": true
+  },
+  "withoutWitness": {
+    "committed": true,
+    "observedMs": 20763,
+    "term": 4,
+    "monitor": {
+      "observedMs": 11252,
+      "samples": 12,
+      "renewals": 8
+    }
+  },
+  "lostQuorum": {
+    "observedMs": 16778,
+    "samples": 17,
+    "refused": true
+  },
+  "returningVoter": {
+    "term": 5,
+    "observedMs": 12489,
+    "samples": 11,
+    "renewals": 9
+  },
+  "final": {
+    "jobs": 7,
+    "inputs": "22",
+    "waiting": 0,
+    "active": 0,
+    "finished": 22,
+    "reclaimed": 22,
+    "retained": 0,
+    "draining": 0,
+    "unresolved": 0
+  },
+  "roleSamples": 215,
+  "dualPrimariesObserved": 0,
+  "controllerEvents": {
+    "1": [
+      {
+        "ms": 0,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 11450,
+        "event": "elected",
+        "term": 1
+      },
+      {
+        "ms": 12371,
+        "event": "primary",
+        "term": 1
+      },
+      {
+        "ms": 12568,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 506,
+          "elapsedMs": 718
+        }
+      },
+      {
+        "ms": 12852,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 13299,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 1350,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 13840,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 574,
+          "elapsedMs": 785
+        }
+      },
+      {
+        "ms": 14286,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 790,
+          "elapsedMs": 1234
+        }
+      },
+      {
+        "ms": 15197,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 723,
+          "elapsedMs": 937
+        }
+      },
+      {
+        "ms": 15709,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 730,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 16454,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 572,
+          "elapsedMs": 990
+        }
+      },
+      {
+        "ms": 16914,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 982,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 17949,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 842,
+          "elapsedMs": 1282
+        }
+      },
+      {
+        "ms": 18116,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 1268,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 18969,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 788,
+          "elapsedMs": 999
+        }
+      },
+      {
+        "ms": 19419,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 1052,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 20021,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 631,
+          "elapsedMs": 844
+        }
+      },
+      {
+        "ms": 20363,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 732,
+          "elapsedMs": 1189
+        }
+      },
+      {
+        "ms": 21282,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 689,
+          "elapsedMs": 901
+        }
+      },
+      {
+        "ms": 21699,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 896,
+          "elapsedMs": 1321
+        }
+      },
+      {
+        "ms": 22858,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 576,
+          "elapsedMs": 1272
+        }
+      },
+      {
+        "ms": 23035,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 846,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 23731,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 628,
+          "elapsedMs": 842
+        }
+      },
+      {
+        "ms": 24207,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 805,
+          "elapsedMs": 1320
+        }
+      },
+      {
+        "ms": 24842,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 532,
+          "elapsedMs": 749
+        }
+      },
+      {
+        "ms": 25466,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 749,
+          "elapsedMs": 1375
+        }
+      },
+      {
+        "ms": 26114,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 593,
+          "elapsedMs": 813
+        }
+      },
+      {
+        "ms": 26749,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 805,
+          "elapsedMs": 1452
+        }
+      },
+      {
+        "ms": 27155,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 435,
+          "elapsedMs": 646
+        }
+      },
+      {
+        "ms": 27701,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 737,
+          "elapsedMs": 1195
+        }
+      },
+      {
+        "ms": 28612,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 690,
+          "elapsedMs": 900
+        }
+      },
+      {
+        "ms": 29161,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 899,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 29674,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 537,
+          "elapsedMs": 759
+        }
+      },
+      {
+        "ms": 30366,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 751,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 30925,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 594,
+          "elapsedMs": 804
+        }
+      },
+      {
+        "ms": 31569,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 1004,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 32389,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 840,
+          "elapsedMs": 1065
+        }
+      },
+      {
+        "ms": 32732,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 957,
+          "elapsedMs": 1410
+        }
+      },
+      {
+        "ms": 33440,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 619,
+          "elapsedMs": 908
+        }
+      },
+      {
+        "ms": 33859,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 909,
+          "elapsedMs": 1330
+        }
+      },
+      {
+        "ms": 34484,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 538,
+          "elapsedMs": 748
+        }
+      },
+      {
+        "ms": 35105,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 748,
+          "elapsedMs": 1369
+        }
+      },
+      {
+        "ms": 35745,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 589,
+          "elapsedMs": 801
+        }
+      },
+      {
+        "ms": 36271,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 803,
+          "elapsedMs": 1331
+        }
+      },
+      {
+        "ms": 36802,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 442,
+          "elapsedMs": 655
+        }
+      },
+      {
+        "ms": 37326,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 747,
+          "elapsedMs": 1181
+        }
+      },
+      {
+        "ms": 38063,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 492,
+          "elapsedMs": 708
+        }
+      },
+      {
+        "ms": 38800,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 802,
+          "elapsedMs": 1448
+        }
+      },
+      {
+        "ms": 39208,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 433,
+          "elapsedMs": 650
+        }
+      },
+      {
+        "ms": 39842,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 665,
+          "elapsedMs": 1286
+        }
+      },
+      {
+        "ms": 40281,
+        "event": "synchronous",
+        "term": 1
+      },
+      {
+        "ms": 40485,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 506,
+          "elapsedMs": 721
+        }
+      },
+      {
+        "ms": 41197,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 731,
+          "elapsedMs": 1435
+        }
+      },
+      {
+        "ms": 41620,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 439,
+          "elapsedMs": 651
+        }
+      },
+      {
+        "ms": 42037,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 649,
+          "elapsedMs": 1071
+        }
+      },
+      {
+        "ms": 42887,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 496,
+          "elapsedMs": 708
+        }
+      },
+      {
+        "ms": 43391,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 706,
+          "elapsedMs": 1215
+        }
+      },
+      {
+        "ms": 44027,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 432,
+          "elapsedMs": 646
+        }
+      },
+      {
+        "ms": 44461,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 635,
+          "elapsedMs": 1082
+        }
+      },
+      {
+        "ms": 45264,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 466,
+          "elapsedMs": 677
+        }
+      },
+      {
+        "ms": 45811,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 676,
+          "elapsedMs": 1226
+        }
+      },
+      {
+        "ms": 46449,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 448,
+          "elapsedMs": 660
+        }
+      },
+      {
+        "ms": 46914,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 657,
+          "elapsedMs": 1127
+        }
+      },
+      {
+        "ms": 47712,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 502,
+          "elapsedMs": 719
+        }
+      },
+      {
+        "ms": 48132,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 709,
+          "elapsedMs": 1140
+        }
+      },
+      {
+        "ms": 49059,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 649,
+          "elapsedMs": 860
+        }
+      },
+      {
+        "ms": 49649,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 871,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 50213,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 522,
+          "elapsedMs": 811
+        }
+      },
+      {
+        "ms": 50835,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 812,
+          "elapsedMs": 1435
+        }
+      },
+      {
+        "ms": 51263,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 440,
+          "elapsedMs": 656
+        }
+      },
+      {
+        "ms": 51692,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 657,
+          "elapsedMs": 1086
+        }
+      },
+      {
+        "ms": 52627,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 604,
+          "elapsedMs": 816
+        }
+      },
+      {
+        "ms": 53150,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 818,
+          "elapsedMs": 1341
+        }
+      },
+      {
+        "ms": 53785,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 559,
+          "elapsedMs": 771
+        }
+      },
+      {
+        "ms": 54421,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 869,
+          "elapsedMs": 1408
+        }
+      },
+      {
+        "ms": 55062,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 617,
+          "elapsedMs": 839
+        }
+      },
+      {
+        "ms": 55671,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 924,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 56210,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 563,
+          "elapsedMs": 782
+        }
+      },
+      {
+        "ms": 56723,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 773,
+          "elapsedMs": 1297
+        }
+      },
+      {
+        "ms": 57357,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 510,
+          "elapsedMs": 722
+        }
+      },
+      {
+        "ms": 57867,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 723,
+          "elapsedMs": 1235
+        }
+      },
+      {
+        "ms": 58509,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 456,
+          "elapsedMs": 668
+        }
+      },
+      {
+        "ms": 58977,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 665,
+          "elapsedMs": 1138
+        }
+      },
+      {
+        "ms": 59772,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 509,
+          "elapsedMs": 724
+        }
+      },
+      {
+        "ms": 60448,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 736,
+          "elapsedMs": 1402
+        }
+      },
+      {
+        "ms": 61140,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 660,
+          "elapsedMs": 887
+        }
+      },
+      {
+        "ms": 61702,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 877,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 62277,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 512,
+          "elapsedMs": 816
+        }
+      },
+      {
+        "ms": 62796,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 817,
+          "elapsedMs": 1337
+        }
+      },
+      {
+        "ms": 63340,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 458,
+          "elapsedMs": 671
+        }
+      },
+      {
+        "ms": 63896,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 778,
+          "elapsedMs": 1228
+        }
+      },
+      {
+        "ms": 64581,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 499,
+          "elapsedMs": 709
+        }
+      },
+      {
+        "ms": 65209,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 714,
+          "elapsedMs": 1339
+        }
+      },
+      {
+        "ms": 65947,
+        "event": "renew-link",
+        "term": 1,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 571,
+          "elapsedMs": 867
+        }
+      },
+      {
+        "ms": 104170,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 105509,
+        "event": "copy",
+        "term": null
+      },
+      {
+        "ms": 121441,
+        "event": "replica",
+        "term": 2
+      },
+      {
+        "ms": 138949,
+        "event": "elected",
+        "term": 3
+      },
+      {
+        "ms": 139564,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 242
+        }
+      },
+      {
+        "ms": 139968,
+        "event": "primary",
+        "term": 3
+      },
+      {
+        "ms": 140082,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 541,
+          "elapsedMs": 759
+        }
+      },
+      {
+        "ms": 140350,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 140929,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 407
+        }
+      },
+      {
+        "ms": 141440,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 617,
+          "elapsedMs": 917
+        }
+      },
+      {
+        "ms": 142073,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 347
+        }
+      },
+      {
+        "ms": 142499,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 560,
+          "elapsedMs": 771
+        }
+      },
+      {
+        "ms": 143227,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 296
+        }
+      },
+      {
+        "ms": 143649,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 505,
+          "elapsedMs": 716
+        }
+      },
+      {
+        "ms": 144592,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 454
+        }
+      },
+      {
+        "ms": 145109,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 677,
+          "elapsedMs": 969
+        }
+      },
+      {
+        "ms": 145743,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 399
+        }
+      },
+      {
+        "ms": 146168,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 609,
+          "elapsedMs": 821
+        }
+      },
+      {
+        "ms": 147320,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 555,
+          "elapsedMs": 766
+        }
+      },
+      {
+        "ms": 147739,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 759,
+          "elapsedMs": 1187
+        }
+      },
+      {
+        "ms": 148580,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 606,
+          "elapsedMs": 819
+        }
+      },
+      {
+        "ms": 149196,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 815,
+          "elapsedMs": 1437
+        }
+      },
+      {
+        "ms": 149621,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 442,
+          "elapsedMs": 652
+        }
+      },
+      {
+        "ms": 150357,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 641,
+          "elapsedMs": 1391
+        }
+      },
+      {
+        "ms": 150879,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 493,
+          "elapsedMs": 704
+        }
+      },
+      {
+        "ms": 151402,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 807,
+          "elapsedMs": 1228
+        }
+      },
+      {
+        "ms": 152035,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 439,
+          "elapsedMs": 652
+        }
+      },
+      {
+        "ms": 152559,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 651,
+          "elapsedMs": 1177
+        }
+      },
+      {
+        "ms": 153405,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 599,
+          "elapsedMs": 814
+        }
+      },
+      {
+        "ms": 153869,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 815,
+          "elapsedMs": 1280
+        }
+      },
+      {
+        "ms": 155073,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 1012,
+          "elapsedMs": 1277
+        }
+      },
+      {
+        "ms": 155245,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 156353,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 1036,
+          "elapsedMs": 1251
+        }
+      },
+      {
+        "ms": 156553,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 1112,
+          "elapsedMs": 1452
+        }
+      },
+      {
+        "ms": 157502,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 873,
+          "elapsedMs": 1094
+        }
+      },
+      {
+        "ms": 157857,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 872,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 159060,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 159060,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 159061,
+        "event": "renew-missed",
+        "term": 3
+      },
+      {
+        "ms": 159716,
+        "event": "renew-overlap",
+        "term": 3
+      },
+      {
+        "ms": 160564,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 160566,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 1301,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 160566,
+        "event": "renew-missed",
+        "term": 3
+      },
+      {
+        "ms": 160617,
+        "event": "renew-overlap",
+        "term": 3
+      },
+      {
+        "ms": 161167,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 161169,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 907,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 161169,
+        "event": "renew-missed",
+        "term": 3
+      },
+      {
+        "ms": 161219,
+        "event": "renew-overlap",
+        "term": 3
+      },
+      {
+        "ms": 161475,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 642,
+          "elapsedMs": 855
+        }
+      },
+      {
+        "ms": 162068,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 1049,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 162106,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 670,
+          "elapsedMs": 885
+        }
+      },
+      {
+        "ms": 162670,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 884,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 163148,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 514,
+          "elapsedMs": 726
+        }
+      },
+      {
+        "ms": 163667,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 727,
+          "elapsedMs": 1247
+        }
+      },
+      {
+        "ms": 164307,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 471,
+          "elapsedMs": 682
+        }
+      },
+      {
+        "ms": 165075,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 774,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 166208,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 1169,
+          "elapsedMs": 1379
+        }
+      },
+      {
+        "ms": 166278,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 1164,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 166916,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 467,
+          "elapsedMs": 683
+        }
+      },
+      {
+        "ms": 167678,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 790,
+          "elapsedMs": 1449
+        }
+      },
+      {
+        "ms": 168182,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 454,
+          "elapsedMs": 748
+        }
+      },
+      {
+        "ms": 168881,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 750,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 169342,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 494,
+          "elapsedMs": 706
+        }
+      },
+      {
+        "ms": 169783,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 691,
+          "elapsedMs": 1150
+        }
+      },
+      {
+        "ms": 170604,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 550,
+          "elapsedMs": 764
+        }
+      },
+      {
+        "ms": 171118,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 758,
+          "elapsedMs": 1281
+        }
+      },
+      {
+        "ms": 171748,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 497,
+          "elapsedMs": 707
+        }
+      },
+      {
+        "ms": 172490,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 1023,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 172900,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 444,
+          "elapsedMs": 657
+        }
+      },
+      {
+        "ms": 173421,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 658,
+          "elapsedMs": 1179
+        }
+      },
+      {
+        "ms": 173939,
+        "event": "synchronous",
+        "term": 3
+      },
+      {
+        "ms": 174157,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 495,
+          "elapsedMs": 709
+        }
+      },
+      {
+        "ms": 174774,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 709,
+          "elapsedMs": 1327
+        }
+      },
+      {
+        "ms": 175412,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 552,
+          "elapsedMs": 762
+        }
+      },
+      {
+        "ms": 176101,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 867,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 176569,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 497,
+          "elapsedMs": 717
+        }
+      },
+      {
+        "ms": 176990,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 718,
+          "elapsedMs": 1139
+        }
+      },
+      {
+        "ms": 177682,
+        "event": "single",
+        "term": 3
+      },
+      {
+        "ms": 177832,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 561,
+          "elapsedMs": 776
+        }
+      },
+      {
+        "ms": 178254,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 776,
+          "elapsedMs": 1201
+        }
+      },
+      {
+        "ms": 178985,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 504,
+          "elapsedMs": 726
+        }
+      },
+      {
+        "ms": 179614,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 727,
+          "elapsedMs": 1356
+        }
+      },
+      {
+        "ms": 180257,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 581,
+          "elapsedMs": 794
+        }
+      },
+      {
+        "ms": 180812,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 788,
+          "elapsedMs": 1351
+        }
+      },
+      {
+        "ms": 181313,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 437,
+          "elapsedMs": 647
+        }
+      },
+      {
+        "ms": 181809,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 637,
+          "elapsedMs": 1144
+        }
+      },
+      {
+        "ms": 182644,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 564,
+          "elapsedMs": 774
+        }
+      },
+      {
+        "ms": 183068,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 772,
+          "elapsedMs": 1199
+        }
+      },
+      {
+        "ms": 183709,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 425,
+          "elapsedMs": 638
+        }
+      },
+      {
+        "ms": 184335,
+        "event": "renew-link",
+        "term": 3,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 736,
+          "elapsedMs": 1265
+        }
+      },
+      {
+        "ms": 203184,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 214317,
+        "event": "elected",
+        "term": 4
+      },
+      {
+        "ms": 215064,
+        "event": "primary",
+        "term": 4
+      },
+      {
+        "ms": 215368,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 521,
+          "elapsedMs": 734
+        }
+      },
+      {
+        "ms": 215447,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 215787,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 735,
+          "elapsedMs": 1155
+        }
+      },
+      {
+        "ms": 216630,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 583,
+          "elapsedMs": 794
+        }
+      },
+      {
+        "ms": 217246,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 793,
+          "elapsedMs": 1412
+        }
+      },
+      {
+        "ms": 217693,
+        "event": "synchronous",
+        "term": 4
+      },
+      {
+        "ms": 217694,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 430,
+          "elapsedMs": 656
+        }
+      },
+      {
+        "ms": 218105,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 640,
+          "elapsedMs": 1068
+        }
+      },
+      {
+        "ms": 219029,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 489,
+          "elapsedMs": 785
+        }
+      },
+      {
+        "ms": 219563,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 700,
+          "elapsedMs": 1322
+        }
+      },
+      {
+        "ms": 220089,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 427,
+          "elapsedMs": 641
+        }
+      },
+      {
+        "ms": 220503,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 635,
+          "elapsedMs": 1057
+        }
+      },
+      {
+        "ms": 221348,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 488,
+          "elapsedMs": 699
+        }
+      },
+      {
+        "ms": 221963,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 699,
+          "elapsedMs": 1316
+        }
+      },
+      {
+        "ms": 222604,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 537,
+          "elapsedMs": 749
+        }
+      },
+      {
+        "ms": 223058,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 745,
+          "elapsedMs": 1206
+        }
+      },
+      {
+        "ms": 224383,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 901,
+          "elapsedMs": 1324
+        }
+      },
+      {
+        "ms": 224513,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 225652,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 753,
+          "elapsedMs": 1185
+        }
+      },
+      {
+        "ms": 225919,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 227022,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 912,
+          "elapsedMs": 1351
+        }
+      },
+      {
+        "ms": 227123,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 228357,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 760,
+          "elapsedMs": 1279
+        }
+      },
+      {
+        "ms": 228532,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 229625,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 818,
+          "elapsedMs": 1241
+        }
+      },
+      {
+        "ms": 229836,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 230950,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 774,
+          "elapsedMs": 1256
+        }
+      },
+      {
+        "ms": 231147,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 232350,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 828,
+          "elapsedMs": 1353
+        }
+      },
+      {
+        "ms": 232450,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 233814,
+        "event": "renew-overlap",
+        "term": 4
+      },
+      {
+        "ms": 233859,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 822,
+          "elapsedMs": 1452
+        }
+      },
+      {
+        "ms": 233859,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 233859,
+        "event": "renew-missed",
+        "term": 4
+      },
+      {
+        "ms": 234415,
+        "event": "renew-overlap",
+        "term": 4
+      },
+      {
+        "ms": 235062,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 719,
+          "elapsedMs": 1248
+        }
+      },
+      {
+        "ms": 235266,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 235710,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 768,
+          "elapsedMs": 1296
+        }
+      },
+      {
+        "ms": 235868,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 236669,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 946
+        }
+      },
+      {
+        "ms": 236882,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 727,
+          "elapsedMs": 1160
+        }
+      },
+      {
+        "ms": 237382,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 450
+        }
+      },
+      {
+        "ms": 238224,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 870,
+          "elapsedMs": 1295
+        }
+      },
+      {
+        "ms": 238642,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 403
+        }
+      },
+      {
+        "ms": 239689,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 833,
+          "elapsedMs": 1452
+        }
+      },
+      {
+        "ms": 239689,
+        "event": "renew-missed",
+        "term": 4
+      },
+      {
+        "ms": 240167,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 416
+        }
+      },
+      {
+        "ms": 240353,
+        "event": "renew-overlap",
+        "term": 4
+      },
+      {
+        "ms": 240585,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 230
+        }
+      },
+      {
+        "ms": 241054,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 839,
+          "elapsedMs": 1306
+        }
+      },
+      {
+        "ms": 241472,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 700,
+          "elapsedMs": 1119
+        }
+      },
+      {
+        "ms": 241893,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 333
+        }
+      },
+      {
+        "ms": 242939,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 755,
+          "elapsedMs": 1379
+        }
+      },
+      {
+        "ms": 243360,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 387
+        }
+      },
+      {
+        "ms": 244382,
+        "event": "renew-overlap",
+        "term": 4
+      },
+      {
+        "ms": 244408,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 808,
+          "elapsedMs": 1437
+        }
+      },
+      {
+        "ms": 244618,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 234
+        }
+      },
+      {
+        "ms": 245465,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 658,
+          "elapsedMs": 1083
+        }
+      },
+      {
+        "ms": 245880,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 288
+        }
+      },
+      {
+        "ms": 246827,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 715,
+          "elapsedMs": 1236
+        }
+      },
+      {
+        "ms": 247141,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 240
+        }
+      },
+      {
+        "ms": 248089,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 762,
+          "elapsedMs": 1190
+        }
+      },
+      {
+        "ms": 248414,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 307
+        }
+      },
+      {
+        "ms": 249447,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 826,
+          "elapsedMs": 1342
+        }
+      },
+      {
+        "ms": 249868,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 356
+        }
+      },
+      {
+        "ms": 250723,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 781,
+          "elapsedMs": 1212
+        }
+      },
+      {
+        "ms": 251223,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 405
+        }
+      },
+      {
+        "ms": 252082,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 840,
+          "elapsedMs": 1265
+        }
+      },
+      {
+        "ms": 252586,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 459
+        }
+      },
+      {
+        "ms": 253429,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 882,
+          "elapsedMs": 1304
+        }
+      },
+      {
+        "ms": 253845,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 316
+        }
+      },
+      {
+        "ms": 254731,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 746,
+          "elapsedMs": 1203
+        }
+      },
+      {
+        "ms": 255130,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 298
+        }
+      },
+      {
+        "ms": 255980,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 726,
+          "elapsedMs": 1149
+        }
+      },
+      {
+        "ms": 256466,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 430
+        }
+      },
+      {
+        "ms": 257306,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 2,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 853,
+          "elapsedMs": 1273
+        }
+      },
+      {
+        "ms": 257642,
+        "event": "renew-link",
+        "term": 4,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 305
+        }
+      },
+      {
+        "ms": 293606,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 294895,
+        "event": "copy",
+        "term": null
+      },
+      {
+        "ms": 305030,
+        "event": "replica",
+        "term": 5
+      }
+    ],
+    "2": [
+      {
+        "ms": 0,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 16366,
+        "event": "copy",
+        "term": null
+      },
+      {
+        "ms": 36756,
+        "event": "replica",
+        "term": 1
+      },
+      {
+        "ms": 78138,
+        "event": "elected",
+        "term": 2
+      },
+      {
+        "ms": 78954,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 497
+        }
+      },
+      {
+        "ms": 78991,
+        "event": "primary",
+        "term": 2
+      },
+      {
+        "ms": 79168,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 497,
+          "elapsedMs": 709
+        }
+      },
+      {
+        "ms": 79374,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 80214,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 555
+        }
+      },
+      {
+        "ms": 80429,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 559,
+          "elapsedMs": 767
+        }
+      },
+      {
+        "ms": 81488,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 622
+        }
+      },
+      {
+        "ms": 81707,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 623,
+          "elapsedMs": 840
+        }
+      },
+      {
+        "ms": 82565,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 493
+        }
+      },
+      {
+        "ms": 82748,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 461,
+          "elapsedMs": 674
+        }
+      },
+      {
+        "ms": 83893,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 615
+        }
+      },
+      {
+        "ms": 84109,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 617,
+          "elapsedMs": 829
+        }
+      },
+      {
+        "ms": 84946,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 461
+        }
+      },
+      {
+        "ms": 85173,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 459,
+          "elapsedMs": 684
+        }
+      },
+      {
+        "ms": 86298,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 603
+        }
+      },
+      {
+        "ms": 86515,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 603,
+          "elapsedMs": 819
+        }
+      },
+      {
+        "ms": 87352,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 450
+        }
+      },
+      {
+        "ms": 87570,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 452,
+          "elapsedMs": 666
+        }
+      },
+      {
+        "ms": 88712,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 602
+        }
+      },
+      {
+        "ms": 88922,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 604,
+          "elapsedMs": 810
+        }
+      },
+      {
+        "ms": 89742,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 426
+        }
+      },
+      {
+        "ms": 89977,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 445,
+          "elapsedMs": 660
+        }
+      },
+      {
+        "ms": 90951,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 431
+        }
+      },
+      {
+        "ms": 91233,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 445,
+          "elapsedMs": 708
+        }
+      },
+      {
+        "ms": 92166,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 439
+        }
+      },
+      {
+        "ms": 92375,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 439,
+          "elapsedMs": 646
+        }
+      },
+      {
+        "ms": 93427,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 492
+        }
+      },
+      {
+        "ms": 93637,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 492,
+          "elapsedMs": 700
+        }
+      },
+      {
+        "ms": 94682,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 535
+        }
+      },
+      {
+        "ms": 94900,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 537,
+          "elapsedMs": 751
+        }
+      },
+      {
+        "ms": 95800,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 449
+        }
+      },
+      {
+        "ms": 96171,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 601,
+          "elapsedMs": 818
+        }
+      },
+      {
+        "ms": 97011,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 453
+        }
+      },
+      {
+        "ms": 97221,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 452,
+          "elapsedMs": 659
+        }
+      },
+      {
+        "ms": 98465,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 699
+        }
+      },
+      {
+        "ms": 98677,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 701,
+          "elapsedMs": 910
+        }
+      },
+      {
+        "ms": 99513,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 543
+        }
+      },
+      {
+        "ms": 99622,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 441,
+          "elapsedMs": 649
+        }
+      },
+      {
+        "ms": 100885,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 711
+        }
+      },
+      {
+        "ms": 101186,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 714,
+          "elapsedMs": 1010
+        }
+      },
+      {
+        "ms": 101817,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 438
+        }
+      },
+      {
+        "ms": 102031,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 438,
+          "elapsedMs": 650
+        }
+      },
+      {
+        "ms": 103066,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 479
+        }
+      },
+      {
+        "ms": 103288,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 481,
+          "elapsedMs": 700
+        }
+      },
+      {
+        "ms": 104231,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 443
+        }
+      },
+      {
+        "ms": 104448,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 444,
+          "elapsedMs": 658
+        }
+      },
+      {
+        "ms": 105923,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 660,
+          "elapsedMs": 929
+        }
+      },
+      {
+        "ms": 106432,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 929,
+          "elapsedMs": 1439
+        }
+      },
+      {
+        "ms": 107085,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 666,
+          "elapsedMs": 890
+        }
+      },
+      {
+        "ms": 107644,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 891,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 108045,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 430,
+          "elapsedMs": 646
+        }
+      },
+      {
+        "ms": 108848,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 833,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 109265,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 453,
+          "elapsedMs": 663
+        }
+      },
+      {
+        "ms": 109908,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 668,
+          "elapsedMs": 1307
+        }
+      },
+      {
+        "ms": 110534,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 518,
+          "elapsedMs": 731
+        }
+      },
+      {
+        "ms": 111198,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 732,
+          "elapsedMs": 1397
+        }
+      },
+      {
+        "ms": 111772,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 558,
+          "elapsedMs": 766
+        }
+      },
+      {
+        "ms": 112316,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 888,
+          "elapsedMs": 1312
+        }
+      },
+      {
+        "ms": 112933,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 518,
+          "elapsedMs": 727
+        }
+      },
+      {
+        "ms": 113656,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 754,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 114089,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 470,
+          "elapsedMs": 679
+        }
+      },
+      {
+        "ms": 114820,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 691,
+          "elapsedMs": 1413
+        }
+      },
+      {
+        "ms": 115249,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 426,
+          "elapsedMs": 636
+        }
+      },
+      {
+        "ms": 116061,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 848,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 116520,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 484,
+          "elapsedMs": 706
+        }
+      },
+      {
+        "ms": 117263,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 798,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 117711,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 484,
+          "elapsedMs": 692
+        }
+      },
+      {
+        "ms": 118383,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 690,
+          "elapsedMs": 1367
+        }
+      },
+      {
+        "ms": 119016,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 578,
+          "elapsedMs": 797
+        }
+      },
+      {
+        "ms": 119576,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 798,
+          "elapsedMs": 1359
+        }
+      },
+      {
+        "ms": 120073,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 433,
+          "elapsedMs": 650
+        }
+      },
+      {
+        "ms": 120872,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 860,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 121335,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 499,
+          "elapsedMs": 710
+        }
+      },
+      {
+        "ms": 121846,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 711,
+          "elapsedMs": 1224
+        }
+      },
+      {
+        "ms": 122484,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 441,
+          "elapsedMs": 656
+        }
+      },
+      {
+        "ms": 122964,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 690,
+          "elapsedMs": 1139
+        }
+      },
+      {
+        "ms": 123755,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 513,
+          "elapsedMs": 725
+        }
+      },
+      {
+        "ms": 124274,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 726,
+          "elapsedMs": 1247
+        }
+      },
+      {
+        "ms": 124886,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 445,
+          "elapsedMs": 653
+        }
+      },
+      {
+        "ms": 125333,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 672,
+          "elapsedMs": 1101
+        }
+      },
+      {
+        "ms": 126160,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 515,
+          "elapsedMs": 727
+        }
+      },
+      {
+        "ms": 126584,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 728,
+          "elapsedMs": 1153
+        }
+      },
+      {
+        "ms": 127406,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 557,
+          "elapsedMs": 771
+        }
+      },
+      {
+        "ms": 127938,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 880,
+          "elapsedMs": 1305
+        }
+      },
+      {
+        "ms": 127942,
+        "event": "synchronous",
+        "term": 2
+      },
+      {
+        "ms": 128553,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 503,
+          "elapsedMs": 712
+        }
+      },
+      {
+        "ms": 128997,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 732,
+          "elapsedMs": 1157
+        }
+      },
+      {
+        "ms": 129253,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 211
+        }
+      },
+      {
+        "ms": 129297,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 251
+        }
+      },
+      {
+        "ms": 129297,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 129554,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 211
+        }
+      },
+      {
+        "ms": 129613,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 266
+        }
+      },
+      {
+        "ms": 129613,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 129858,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 213
+        }
+      },
+      {
+        "ms": 130025,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 377
+        }
+      },
+      {
+        "ms": 130025,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 130261,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 214
+        }
+      },
+      {
+        "ms": 130274,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 225
+        }
+      },
+      {
+        "ms": 130274,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 130762,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 414
+        }
+      },
+      {
+        "ms": 130762,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 413
+        }
+      },
+      {
+        "ms": 130762,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 131076,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 227
+        }
+      },
+      {
+        "ms": 131076,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 226
+        }
+      },
+      {
+        "ms": 131076,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 131379,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 230
+        }
+      },
+      {
+        "ms": 131380,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 227
+        }
+      },
+      {
+        "ms": 131380,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 131660,
+        "event": "seal-retry",
+        "term": 2
+      },
+      {
+        "ms": 131800,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 351
+        }
+      },
+      {
+        "ms": 131800,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 348
+        }
+      },
+      {
+        "ms": 131800,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 132006,
+        "event": "seal-retry",
+        "term": 2
+      },
+      {
+        "ms": 132121,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 271
+        }
+      },
+      {
+        "ms": 132122,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 270
+        }
+      },
+      {
+        "ms": 132122,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 132328,
+        "event": "fenced",
+        "term": 2
+      },
+      {
+        "ms": 132335,
+        "event": "app-exit",
+        "term": null
+      },
+      {
+        "ms": 132368,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 217
+        }
+      },
+      {
+        "ms": 132429,
+        "event": "renew-link",
+        "term": 2,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 275
+        }
+      },
+      {
+        "ms": 132433,
+        "event": "seal-refused",
+        "term": 2
+      },
+      {
+        "ms": 149126,
+        "event": "copy",
+        "term": 2
+      },
+      {
+        "ms": 170369,
+        "event": "replica",
+        "term": 3
+      },
+      {
+        "ms": 286550,
+        "event": "elected",
+        "term": 5
+      },
+      {
+        "ms": 287313,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 604
+        }
+      },
+      {
+        "ms": 287521,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 606,
+          "elapsedMs": 811
+        }
+      },
+      {
+        "ms": 287535,
+        "event": "primary",
+        "term": 5
+      },
+      {
+        "ms": 287936,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 288884,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 970
+        }
+      },
+      {
+        "ms": 288885,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 653,
+          "elapsedMs": 968
+        }
+      },
+      {
+        "ms": 289950,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 831
+        }
+      },
+      {
+        "ms": 290164,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 831,
+          "elapsedMs": 1043
+        }
+      },
+      {
+        "ms": 290985,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 665
+        }
+      },
+      {
+        "ms": 291193,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 665,
+          "elapsedMs": 871
+        }
+      },
+      {
+        "ms": 292029,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 501
+        }
+      },
+      {
+        "ms": 292240,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 503,
+          "elapsedMs": 710
+        }
+      },
+      {
+        "ms": 293299,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 566
+        }
+      },
+      {
+        "ms": 293508,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 566,
+          "elapsedMs": 774
+        }
+      },
+      {
+        "ms": 294455,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 523
+        }
+      },
+      {
+        "ms": 294760,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 619,
+          "elapsedMs": 826
+        }
+      },
+      {
+        "ms": 295798,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 452,
+          "elapsedMs": 660
+        }
+      },
+      {
+        "ms": 296239,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 672,
+          "elapsedMs": 1103
+        }
+      },
+      {
+        "ms": 297175,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 622,
+          "elapsedMs": 833
+        }
+      },
+      {
+        "ms": 297610,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 841,
+          "elapsedMs": 1271
+        }
+      },
+      {
+        "ms": 298215,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 463,
+          "elapsedMs": 671
+        }
+      },
+      {
+        "ms": 298845,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 779,
+          "elapsedMs": 1302
+        }
+      },
+      {
+        "ms": 299464,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 510,
+          "elapsedMs": 718
+        }
+      },
+      {
+        "ms": 300105,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 730,
+          "elapsedMs": 1361
+        }
+      },
+      {
+        "ms": 300728,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 572,
+          "elapsedMs": 779
+        }
+      },
+      {
+        "ms": 301396,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 793,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 301996,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 623,
+          "elapsedMs": 846
+        }
+      },
+      {
+        "ms": 302560,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 745,
+          "elapsedMs": 1413
+        }
+      },
+      {
+        "ms": 303041,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 478,
+          "elapsedMs": 689
+        }
+      },
+      {
+        "ms": 303800,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 907,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 304187,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 424,
+          "elapsedMs": 634
+        }
+      },
+      {
+        "ms": 304822,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 765,
+          "elapsedMs": 1272
+        }
+      },
+      {
+        "ms": 305457,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 494,
+          "elapsedMs": 702
+        }
+      },
+      {
+        "ms": 305915,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 706,
+          "elapsedMs": 1163
+        }
+      },
+      {
+        "ms": 306721,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 551,
+          "elapsedMs": 763
+        }
+      },
+      {
+        "ms": 307407,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 862,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 307867,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 493,
+          "elapsedMs": 707
+        }
+      },
+      {
+        "ms": 308387,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 712,
+          "elapsedMs": 1229
+        }
+      },
+      {
+        "ms": 309016,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 444,
+          "elapsedMs": 652
+        }
+      },
+      {
+        "ms": 309444,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 657,
+          "elapsedMs": 1083
+        }
+      },
+      {
+        "ms": 310480,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 706,
+          "elapsedMs": 914
+        }
+      },
+      {
+        "ms": 310810,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 810,
+          "elapsedMs": 1246
+        }
+      },
+      {
+        "ms": 311425,
+        "event": "synchronous",
+        "term": 5
+      },
+      {
+        "ms": 311431,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 455,
+          "elapsedMs": 662
+        }
+      },
+      {
+        "ms": 312071,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 875,
+          "elapsedMs": 1305
+        }
+      },
+      {
+        "ms": 312275,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 305
+        }
+      },
+      {
+        "ms": 313419,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 833,
+          "elapsedMs": 1451
+        }
+      },
+      {
+        "ms": 313420,
+        "event": "renew-missed",
+        "term": 5
+      },
+      {
+        "ms": 314073,
+        "event": "renew-overlap",
+        "term": 5
+      },
+      {
+        "ms": 314307,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 624,
+          "elapsedMs": 834
+        }
+      },
+      {
+        "ms": 314788,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 505,
+          "elapsedMs": 713
+        }
+      },
+      {
+        "ms": 314914,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 838,
+          "elapsedMs": 1442
+        }
+      },
+      {
+        "ms": 315219,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 716,
+          "elapsedMs": 1146
+        }
+      },
+      {
+        "ms": 316040,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 554,
+          "elapsedMs": 762
+        }
+      },
+      {
+        "ms": 316576,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 872,
+          "elapsedMs": 1301
+        }
+      },
+      {
+        "ms": 317433,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 642,
+          "elapsedMs": 853
+        }
+      },
+      {
+        "ms": 318028,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "timeout",
+          "reused": false,
+          "tlsMs": 854,
+          "elapsedMs": 1450
+        }
+      },
+      {
+        "ms": 318028,
+        "event": "renew-missed",
+        "term": 5
+      },
+      {
+        "ms": 318683,
+        "event": "renew-overlap",
+        "term": 5
+      },
+      {
+        "ms": 318778,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 460,
+          "elapsedMs": 695
+        }
+      },
+      {
+        "ms": 319304,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 696,
+          "elapsedMs": 1222
+        }
+      },
+      {
+        "ms": 319402,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 503,
+          "elapsedMs": 716
+        }
+      },
+      {
+        "ms": 319863,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 738,
+          "elapsedMs": 1180
+        }
+      },
+      {
+        "ms": 320662,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "denied",
+          "reused": false,
+          "tlsMs": 569,
+          "elapsedMs": 777
+        }
+      },
+      {
+        "ms": 321206,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 884,
+          "elapsedMs": 1321
+        }
+      },
+      {
+        "ms": 321923,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 415,
+          "elapsedMs": 633
+        }
+      },
+      {
+        "ms": 322728,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 852,
+          "elapsedMs": 1441
+        }
+      },
+      {
+        "ms": 323201,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 491,
+          "elapsedMs": 709
+        }
+      },
+      {
+        "ms": 323620,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 696,
+          "elapsedMs": 1129
+        }
+      },
+      {
+        "ms": 324338,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 435,
+          "elapsedMs": 645
+        }
+      },
+      {
+        "ms": 324964,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 847,
+          "elapsedMs": 1273
+        }
+      },
+      {
+        "ms": 325588,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 481,
+          "elapsedMs": 690
+        }
+      },
+      {
+        "ms": 326112,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 701,
+          "elapsedMs": 1216
+        }
+      },
+      {
+        "ms": 326731,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 425,
+          "elapsedMs": 632
+        }
+      },
+      {
+        "ms": 326933,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 835
+        }
+      },
+      {
+        "ms": 327719,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 418
+        }
+      },
+      {
+        "ms": 328210,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 624,
+          "elapsedMs": 906
+        }
+      },
+      {
+        "ms": 328741,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 238
+        }
+      },
+      {
+        "ms": 329162,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 447,
+          "elapsedMs": 657
+        }
+      },
+      {
+        "ms": 330038,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 333
+        }
+      },
+      {
+        "ms": 330514,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 597,
+          "elapsedMs": 806
+        }
+      },
+      {
+        "ms": 331250,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 341
+        }
+      },
+      {
+        "ms": 331673,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 552,
+          "elapsedMs": 762
+        }
+      },
+      {
+        "ms": 332403,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 288
+        }
+      },
+      {
+        "ms": 332825,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 498,
+          "elapsedMs": 708
+        }
+      },
+      {
+        "ms": 333732,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 415
+        }
+      },
+      {
+        "ms": 334183,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 656,
+          "elapsedMs": 864
+        }
+      },
+      {
+        "ms": 334793,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 270
+        }
+      },
+      {
+        "ms": 335241,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 505,
+          "elapsedMs": 718
+        }
+      },
+      {
+        "ms": 336111,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 387
+        }
+      },
+      {
+        "ms": 336597,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 592,
+          "elapsedMs": 870
+        }
+      },
+      {
+        "ms": 337214,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 285
+        }
+      },
+      {
+        "ms": 337643,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 491,
+          "elapsedMs": 712
+        }
+      },
+      {
+        "ms": 338375,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 241
+        }
+      },
+      {
+        "ms": 338790,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 445,
+          "elapsedMs": 653
+        }
+      },
+      {
+        "ms": 339739,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 401
+        }
+      },
+      {
+        "ms": 340158,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 609,
+          "elapsedMs": 818
+        }
+      },
+      {
+        "ms": 340790,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "error",
+          "reused": false,
+          "tlsMs": null,
+          "elapsedMs": 249
+        }
+      },
+      {
+        "ms": 341212,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 462,
+          "elapsedMs": 668
+        }
+      },
+      {
+        "ms": 342478,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 3,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 522,
+          "elapsedMs": 731
+        }
+      },
+      {
+        "ms": 343013,
+        "event": "renew-link",
+        "term": 5,
+        "link": {
+          "peer": 1,
+          "outcome": "granted",
+          "reused": false,
+          "tlsMs": 738,
+          "elapsedMs": 1270
+        }
+      }
+    ]
+  },
+  "machinePointDiskCounts": {
+    "before": [
+      0,
+      0,
+      0
+    ],
+    "after": [
+      0,
+      0,
+      0
+    ]
+  }
+}

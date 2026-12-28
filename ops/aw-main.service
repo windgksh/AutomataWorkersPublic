@@ -1,0 +1,29 @@
+[Unit]
+Description=Automata Workers | control plane
+Wants=redis-server.service postgresql@16-main.service aw-model.service
+After=redis-server.service postgresql@16-main.service
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+User=aw-main
+Group=aw-bridge
+SupplementaryGroups=redis aw-main
+WorkingDirectory=/opt/automata-workers/current
+Environment=PGUSER=aw-main
+RuntimeDirectory=aw-main
+RuntimeDirectoryMode=0750
+UMask=0007
+ExecStart=/opt/automata-workers/node/bin/node app/main/server.mjs
+Restart=always
+RestartSec=3s
+PrivateTmp=yes
+PrivateNetwork=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateDevices=yes
+CapabilityBoundingSet=
+MemoryMax=768M
+[Install]
+WantedBy=multi-user.target

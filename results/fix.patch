@@ -1,0 +1,12 @@
+diff --git a/lib/index.js b/lib/index.js
+--- a/lib/index.js
++++ b/lib/index.js
+@@ -1,7 +1,7 @@
+ module.exports = abbrev
+ 
+ function abbrev (...args) {
+-  let list = args.length === 1 || Array.isArray(args[0]) ? args[0] : args
++  let list = args.length === 1 && Array.isArray(args[0]) ? [...args[0]] : args
+ 
+   for (let i = 0, l = list.length; i < l; i++) {
+     list[i] = typeof list[i] === 'string' ? list[i] : String(list[i])

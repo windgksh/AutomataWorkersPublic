@@ -1,0 +1,184 @@
+{
+  "measuredAt": "2026-12-27T09:48:00.131Z",
+  "synthetic": true,
+  "parallel": 1,
+  "rounds": [
+    {
+      "round": 1,
+      "blockSize": 2,
+      "inputs": [
+        {
+          "order": "A",
+          "vm": "VM1",
+          "disk": "D1",
+          "point": "P1",
+          "worker": "W1",
+          "memoryMiB": 128,
+          "pid": 17,
+          "diskBefore": null,
+          "tmpBefore": null
+        },
+        {
+          "order": "B",
+          "vm": "VM1",
+          "disk": "D1",
+          "point": "P1",
+          "worker": "W1",
+          "memoryMiB": 128,
+          "pid": 18,
+          "diskBefore": "A",
+          "tmpBefore": "A"
+        }
+      ],
+      "reclaimed": 1
+    },
+    {
+      "round": 1,
+      "blockSize": 1,
+      "inputs": [
+        {
+          "order": "A",
+          "vm": "VM2",
+          "disk": "D2",
+          "point": "P1",
+          "worker": "W1",
+          "memoryMiB": 128,
+          "pid": 17,
+          "diskBefore": null,
+          "tmpBefore": null
+        },
+        {
+          "order": "B",
+          "vm": "VM3",
+          "disk": "D3",
+          "point": "P1",
+          "worker": "W1",
+          "memoryMiB": 128,
+          "pid": 17,
+          "diskBefore": null,
+          "tmpBefore": null
+        }
+      ],
+      "reclaimed": 2
+    },
+    {
+      "round": 2,
+      "blockSize": 1,
+      "inputs": [
+        {
+          "order": "A",
+          "vm": "VM4",
+          "disk": "D4",
+          "point": "P1",
+          "worker": "W1",
+          "memoryMiB": 128,
+          "pid": 17,
+          "diskBefore": null,
+          "tmpBefore": null
+        },
+        {
+          "order": "B",
+          "vm": "VM5",
+          "disk": "D5",
+          "point": "P1",
+          "worker": "W1",
+          "memoryMiB": 128,
+          "pid": 17,
+          "diskBefore": null,
+          "tmpBefore": null
+        }
+      ],
+      "reclaimed": 2
+    },
+    {
+      "round": 2,
+      "blockSize": 2,
+      "inputs": [
+        {
+          "order": "A",
+          "vm": "VM6",
+          "disk": "D6",
+          "point": "P1",
+          "worker": "W1",
+          "memoryMiB": 128,
+          "pid": 17,
+          "diskBefore": null,
+          "tmpBefore": null
+        },
+        {
+          "order": "B",
+          "vm": "VM6",
+          "disk": "D6",
+          "point": "P1",
+          "worker": "W1",
+          "memoryMiB": 128,
+          "pid": 18,
+          "diskBefore": "A",
+          "tmpBefore": "A"
+        }
+      ],
+      "reclaimed": 1
+    },
+    {
+      "round": 3,
+      "blockSize": 2,
+      "inputs": [
+        {
+          "order": "A",
+          "vm": "VM7",
+          "disk": "D7",
+          "point": "P1",
+          "worker": "W1",
+          "memoryMiB": 128,
+          "pid": 17,
+          "diskBefore": null,
+          "tmpBefore": null
+        },
+        {
+          "order": "B",
+          "vm": "VM7",
+          "disk": "D7",
+          "point": "P1",
+          "worker": "W1",
+          "memoryMiB": 128,
+          "pid": 18,
+          "diskBefore": "A",
+          "tmpBefore": "A"
+        }
+      ],
+      "reclaimed": 1
+    },
+    {
+      "round": 3,
+      "blockSize": 1,
+      "inputs": [
+        {
+          "order": "A",
+          "vm": "VM8",
+          "disk": "D8",
+          "point": "P2",
+          "worker": "W2",
+          "memoryMiB": 128,
+          "pid": 17,
+          "diskBefore": null,
+          "tmpBefore": null
+        },
+        {
+          "order": "B",
+          "vm": "VM9",
+          "disk": "D9",
+          "point": "P2",
+          "worker": "W2",
+          "memoryMiB": 128,
+          "pid": 17,
+          "diskBefore": null,
+          "tmpBefore": null
+        }
+      ],
+      "reclaimed": 2
+    }
+  ],
+  "distinctVMs": 9,
+  "distinctDisks": 9,
+  "allReclaimed": true
+}

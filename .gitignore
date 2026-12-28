@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.aw/
+node_modules/
+.virtax-state/
+*.key
+*.pem
+__pycache__/
+.DS_Store
+app/worker/aw-native

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Automata Workers · Patch review</title>
+    <link rel="icon" href="/logo.svg" />
+    <link rel="stylesheet" href="/review.css" />
+    <script type="module" src="/review.mjs"></script>
+  </head>
+  <body>
+    <a class="skip" href="#record" id="skip">Skip to review</a>
+    <header>
+      <div class="bar">
+        <div class="wordmark">
+          <img src="/logo.svg" alt="" width="33" height="32" />Automata Workers
+        </div>
+        <span id="mode"></span>
+        <div class="actions">
+          <button id="reload" type="button">Refresh</button>
+        </div>
+      </div>
+    </header>
+    <p id="announce" role="status" class="sr"></p>
+    <p id="problem" role="alert"></p>
+    <main>
+      <aside id="queue">
+        <div id="identity"></div>
+        <nav id="inbox"></nav>
+      </aside>
+      <article id="record" tabindex="-1" aria-busy="true"></article>
+    </main>
+    <dialog
+      aria-labelledby="confirm-title"
+      aria-describedby="confirm-hint"
+      id="confirm"
+    >
+      <form method="dialog">
+        <h2 id="confirm-title"></h2>
+        <p id="confirm-hint"></p>
+        <div class="actions">
+          <button value="cancel" id="cancel" autofocus></button>
+          <button value="save" id="save" class="primary"></button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

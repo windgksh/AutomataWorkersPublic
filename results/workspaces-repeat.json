@@ -1,0 +1,453 @@
+{
+  "version": 2,
+  "operator": "test harness",
+  "fieldReviews": 0,
+  "teams": 2,
+  "clients": 5,
+  "commonKeySeparated": true,
+  "enforced": true,
+  "quota": {
+    "jobs": 4,
+    "leases": 2
+  },
+  "activePeak": [
+    2,
+    2
+  ],
+  "checks": {
+    "200": 77,
+    "202": 8,
+    "403": 5,
+    "404": 29,
+    "409": 22,
+    "429": 2
+  },
+  "notes": [
+    {
+      "team": 1,
+      "case": 0,
+      "decision": "unsure",
+      "duplicatePrevented": true,
+      "patch": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab"
+    },
+    {
+      "team": 1,
+      "case": 1,
+      "decision": "unsure",
+      "duplicatePrevented": true,
+      "patch": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab"
+    },
+    {
+      "team": 1,
+      "case": 2,
+      "decision": "correct_block",
+      "duplicatePrevented": true,
+      "patch": null
+    },
+    {
+      "team": 1,
+      "case": 3,
+      "decision": "unsure",
+      "duplicatePrevented": true,
+      "patch": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab"
+    },
+    {
+      "team": 2,
+      "case": 0,
+      "decision": "unsure",
+      "duplicatePrevented": true,
+      "patch": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab"
+    },
+    {
+      "team": 2,
+      "case": 1,
+      "decision": "unsure",
+      "duplicatePrevented": true,
+      "patch": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab"
+    },
+    {
+      "team": 2,
+      "case": 2,
+      "decision": "correct_block",
+      "duplicatePrevented": true,
+      "patch": null
+    },
+    {
+      "team": 2,
+      "case": 3,
+      "decision": "unsure",
+      "duplicatePrevented": true,
+      "patch": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "6c6200441c8fc5aeeed0f0ed0e5bbf5c2f4f06122b1bc5ea4ae628d105d15089",
+      "team": 1,
+      "case": 0,
+      "export": 200,
+      "created": 1,
+      "ended": 12433,
+      "attempts": [
+        {
+          "point": "d60a5791eb899b9fa95c64c6808dea9deecfed6022a5ba82fdfb90f69b69fa7d",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "0120a8306762bd4db7dd5549ade6510855b7d0b02726b36fdede83d5b63fd544",
+          "disk": "75063e85ddbedca1ad14ea411fc70a34cbd59c73ae2b8b349487a61966dd9f84",
+          "worker": "worker-2",
+          "from": 211,
+          "to": 3559,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "7a2cb9c0499c0154758a95296c35ba941f67bf9956b406290bc15bf2eadbbd06",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "96a96843f30d50e6dfc81152daf317325761faa0f67d9ba6011883718fc87eae",
+          "disk": "808c0a7145804475605ef490b4c3a97c3ec630bc2d342979b3b2fee28dec3366",
+          "worker": "worker-1",
+          "from": 238,
+          "to": 3569,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "7a2cb9c0499c0154758a95296c35ba941f67bf9956b406290bc15bf2eadbbd06",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "9ce083252e46cbf7b2ddab72551d52ea47e98b5c999faa52cffacacc9531bbae",
+          "disk": "6f0fcc800b058b6f6c38a731080c2065fe62a21399bb60e2cfd8271f8ec4938d",
+          "worker": "worker-1",
+          "from": 6154,
+          "to": 8138,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "d60a5791eb899b9fa95c64c6808dea9deecfed6022a5ba82fdfb90f69b69fa7d",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "76cf21bf2dde3ba69f2392db80a915ffa10e30d5a06737224ecf6f548c551c23",
+          "disk": "1d56b5440c6e008561de1ab26e406682c1d6026550cf1787fc778d563d78f0aa",
+          "worker": "worker-2",
+          "from": 10505,
+          "to": 12427,
+          "mb": 256,
+          "reclaimed": true
+        }
+      ]
+    },
+    {
+      "id": "cc080de168828df4c289c40f864c85e3842e1b9b4007748c2352221995dde7c5",
+      "team": 1,
+      "case": 1,
+      "export": 200,
+      "created": 303,
+      "ended": 14699,
+      "attempts": [
+        {
+          "point": "7a2cb9c0499c0154758a95296c35ba941f67bf9956b406290bc15bf2eadbbd06",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "229404500e9451b924e9d1e6aff825d95dd897405ac76ed4888e8575749e1518",
+          "disk": "4fb18e80af687faa02a83f4d0cb0f990a5a23dca24d5a9df362dcfedbfc59e38",
+          "worker": "worker-1",
+          "from": 3714,
+          "to": 6127,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "d60a5791eb899b9fa95c64c6808dea9deecfed6022a5ba82fdfb90f69b69fa7d",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "64b63a9624fd9d7c5a13cf765eade0d27ff28725835dad0baf89c90fc8c46f2f",
+          "disk": "04d7062829071d0d88d3c4e3f351f76764d5c2a3dd8edb6912dd4e9afaff68fa",
+          "worker": "worker-2",
+          "from": 8339,
+          "to": 10491,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "7a2cb9c0499c0154758a95296c35ba941f67bf9956b406290bc15bf2eadbbd06",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "36043e622d31849c3febf13e0d70e0ebc3dcfb579f48dd99cdd55dd45817da91",
+          "disk": "4a26591ce9fbe61a7df2490bf526c339579b7a3b2e6fb68500d6412bdc1b821b",
+          "worker": "worker-1",
+          "from": 12559,
+          "to": 14695,
+          "mb": 256,
+          "reclaimed": true
+        }
+      ]
+    },
+    {
+      "id": "e2457e04a16657e05cbc78a2796567ae979f605919d1a0a109b96925c182bc1d",
+      "team": 1,
+      "case": 2,
+      "export": 409,
+      "created": 838,
+      "ended": 15877,
+      "attempts": [
+        {
+          "point": "7a2cb9c0499c0154758a95296c35ba941f67bf9956b406290bc15bf2eadbbd06",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "7221141acb426be0c907d7a15eaea715cfa17506fed0e97c92740ee08e38b168",
+          "disk": "7266166d4537901ea6c04a080f9913477ec89285c433183a5f4156c19f951d8d",
+          "worker": "worker-1",
+          "from": 5761,
+          "to": 7810,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "d60a5791eb899b9fa95c64c6808dea9deecfed6022a5ba82fdfb90f69b69fa7d",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "e02f41ad60ae270b05adba0a740dc95105d829ffc60a6470099ab6707806a6b4",
+          "disk": "cac149bf0018fd3930adaba594894a123c947f89b1140297eff795ca542edac4",
+          "worker": "worker-2",
+          "from": 9915,
+          "to": 11874,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "7a2cb9c0499c0154758a95296c35ba941f67bf9956b406290bc15bf2eadbbd06",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "6fd85eba39fe878417e1981795077fe5a99cf109c3c29e7b5bd4db87a136ccd9",
+          "disk": "fe28e958b12d4ebcff8d8c9384b668b3d5d0960ae8d77d618c6d42588e87c2b8",
+          "worker": "worker-1",
+          "from": 13776,
+          "to": 15874,
+          "mb": 256,
+          "reclaimed": true
+        }
+      ]
+    },
+    {
+      "id": "689011e276795a7f5ab90cf36fa4945e64009843cb8437ecd7ae35561c05f47e",
+      "team": 1,
+      "case": 3,
+      "export": 200,
+      "created": 820,
+      "ended": 13764,
+      "attempts": [
+        {
+          "point": "7a2cb9c0499c0154758a95296c35ba941f67bf9956b406290bc15bf2eadbbd06",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "fc4957c03dcb650bfcf9d3cc8fd70ca495d4a7022f0875c609272a610f9ea74f",
+          "disk": "e0229209076d4674e7c4f94425043ab8697c37fbc172b69960c275bbfb64289a",
+          "worker": "worker-1",
+          "from": 3599,
+          "to": 5742,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "d60a5791eb899b9fa95c64c6808dea9deecfed6022a5ba82fdfb90f69b69fa7d",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "202b5c2497044dd900838789c4662341b39c3f64d7cf8295cfa8f8b6ad33dfd7",
+          "disk": "de7adc8d1070185decae3bac8bc256476c099a718ba6007bf87ed95d963fb552",
+          "worker": "worker-2",
+          "from": 7915,
+          "to": 9899,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "7a2cb9c0499c0154758a95296c35ba941f67bf9956b406290bc15bf2eadbbd06",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "f4d4fe6a7975ffe7f6f977a4f706255aa2c6e9636b5d21a3fc433152aaf7f336",
+          "disk": "3d241a58b8f9e577138d100a5c6f3297dd70a2d85b7c8ee9c73810fc79ce9ff7",
+          "worker": "worker-1",
+          "from": 11925,
+          "to": 13760,
+          "mb": 256,
+          "reclaimed": true
+        }
+      ]
+    },
+    {
+      "id": "0a6e30aeca8921c841be8dfe624d9a967095031202b8c967d5e935696d2be4d4",
+      "team": 2,
+      "case": 0,
+      "export": 200,
+      "created": 0,
+      "ended": 12871,
+      "attempts": [
+        {
+          "point": "656e0658a834cf17a93559d03aadff0ead67d3907f8b27209d52fe7eea92c5c9",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "99e6310822abf11e528500450d9e8c6cb6085d05a2e9ec97e4ae7946af01b34d",
+          "disk": "64739ea079fdb578c909d9c9484a4b6163ddf32fbeb13fbf8b2440912e0c817b",
+          "worker": "worker-2",
+          "from": 216,
+          "to": 3719,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "02dd1e5e08670e27f5dc4ea7dc8db2ae134fbd55a6e26c7aceff7acdf8f5110f",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "be23b4ecd488ba0717d52ce8c041ddd81475f88bbde1de9372f01ea61cd6189d",
+          "disk": "1158ff897cf6debd95863ade66af4a50a934b6b8f94043a1356e66b3043593e0",
+          "worker": "worker-1",
+          "from": 241,
+          "to": 3685,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "02dd1e5e08670e27f5dc4ea7dc8db2ae134fbd55a6e26c7aceff7acdf8f5110f",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "4378cf47a746eb2f47e470877ed7056e89966c8932551a839e148b8e1c6d737b",
+          "disk": "24e9c937fa9218803e0af68516b564b49a0ce8ebfaff8359696a8f0d5fb2cb51",
+          "worker": "worker-1",
+          "from": 6258,
+          "to": 8450,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "656e0658a834cf17a93559d03aadff0ead67d3907f8b27209d52fe7eea92c5c9",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "2fbac40dafc8ba9d740e21790b5dafd90cc35926dd4e98f6f34ad0e3bc18a007",
+          "disk": "f3ec73400a125a51689529d1cf2ca1d222379b10c9ab5734373bc3126f206a16",
+          "worker": "worker-2",
+          "from": 10864,
+          "to": 12868,
+          "mb": 256,
+          "reclaimed": true
+        }
+      ]
+    },
+    {
+      "id": "18b8102e1aaf4e63e58529b90c6e00130841a69ac7506d0ae1f446b2a975bb8e",
+      "team": 2,
+      "case": 1,
+      "export": 200,
+      "created": 304,
+      "ended": 15033,
+      "attempts": [
+        {
+          "point": "02dd1e5e08670e27f5dc4ea7dc8db2ae134fbd55a6e26c7aceff7acdf8f5110f",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "390d0142d2c57a4e086492b8daf183544a65e3a4f1bd9aeaff314ab33dc87af9",
+          "disk": "05873c45618ab9e38a08c945d4ee73fa28384aaa0caddeea23b2dda6dc35db56",
+          "worker": "worker-1",
+          "from": 3721,
+          "to": 6235,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "656e0658a834cf17a93559d03aadff0ead67d3907f8b27209d52fe7eea92c5c9",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "5b475df2be0ae7486108b1fd79172cddb958930ca4b5516633a0f6e8e856122e",
+          "disk": "a07dac438c5bbd77c1480cd9cada32da00e5ef69348abf6f0dc855b42ba1da56",
+          "worker": "worker-2",
+          "from": 8599,
+          "to": 10848,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "02dd1e5e08670e27f5dc4ea7dc8db2ae134fbd55a6e26c7aceff7acdf8f5110f",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "3309b6e8194e2237411e1d1eed9cad7ef164b131866a1ac916f214ffc9818b6a",
+          "disk": "bd3564259611048f2ab310b63a006194cea4271d6db38c5bd8597f00b716b872",
+          "worker": "worker-1",
+          "from": 12927,
+          "to": 15029,
+          "mb": 256,
+          "reclaimed": true
+        }
+      ]
+    },
+    {
+      "id": "62c09268adfbb1b8d9e6c39a64b796e8a9ecf4aaf1b5d2494b32838f5d2260be",
+      "team": 2,
+      "case": 2,
+      "export": 409,
+      "created": 836,
+      "ended": 16587,
+      "attempts": [
+        {
+          "point": "02dd1e5e08670e27f5dc4ea7dc8db2ae134fbd55a6e26c7aceff7acdf8f5110f",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "75df875f184226dc57b1a277fd48578f99ffc0173e43cac56f59b0e4051595c9",
+          "disk": "2dec25134851798fb4d74a0689578f152d2d7cea39ccb639a2519efe06a5e5ea",
+          "worker": "worker-1",
+          "from": 6219,
+          "to": 8472,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "656e0658a834cf17a93559d03aadff0ead67d3907f8b27209d52fe7eea92c5c9",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "5903ce6f6e55b4758b6e749c3009a02ff3a4430ed5edec9efcb51167e6268976",
+          "disk": "8ddf7f8e6c90902e31680f1e06e02027fcbe705dcc75bec76c71e9e5f2c815c0",
+          "worker": "worker-2",
+          "from": 10798,
+          "to": 12812,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "02dd1e5e08670e27f5dc4ea7dc8db2ae134fbd55a6e26c7aceff7acdf8f5110f",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "e675ada365e208c0998a119aebef964ec8253fd55e819134e458f12f0f8aadaf",
+          "disk": "bc89fcc6003d25350587982e2e60fba81c85015b7b89ed7b2a5f564de9682424",
+          "worker": "worker-1",
+          "from": 15056,
+          "to": 16584,
+          "mb": 256,
+          "reclaimed": true
+        }
+      ]
+    },
+    {
+      "id": "98c1cee6f485f4393bf1aae1500106094caf609eb74defb7ff574b54dec9e178",
+      "team": 2,
+      "case": 3,
+      "export": 200,
+      "created": 826,
+      "ended": 15350,
+      "attempts": [
+        {
+          "point": "02dd1e5e08670e27f5dc4ea7dc8db2ae134fbd55a6e26c7aceff7acdf8f5110f",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "d188c9cf02dc0cc526808db789b41d2a52dc2952a59c9db78833b2b4f3e410f7",
+          "disk": "a234468aeea28f5d6535ef03689c1ea0a1e4688a3f15cdf58d5d4040f34b827e",
+          "worker": "worker-1",
+          "from": 3946,
+          "to": 6203,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "656e0658a834cf17a93559d03aadff0ead67d3907f8b27209d52fe7eea92c5c9",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "f7fa7995024be171a3e586ae79e5d7ef08da7c8d575d7cb04dee4fd112659535",
+          "disk": "b344b3e10ccd01bb7992cb9f5490731f088a89e9c0939c169375f6647687224a",
+          "worker": "worker-2",
+          "from": 8604,
+          "to": 10782,
+          "mb": 256,
+          "reclaimed": true
+        },
+        {
+          "point": "02dd1e5e08670e27f5dc4ea7dc8db2ae134fbd55a6e26c7aceff7acdf8f5110f",
+          "source": "8bedf0138eccf94f4f95518b1a9aa3e4c3365381528e4945f339d1f84c2acd78",
+          "vm": "967c09940836e23d619f68739a120e8052888757002d6960838ad539b5826d74",
+          "disk": "6895ae8929ff42172dc6488f95326596719198114719b646603675ec0aac7cd0",
+          "worker": "worker-1",
+          "from": 12932,
+          "to": 15341,
+          "mb": 256,
+          "reclaimed": true
+        }
+      ]
+    }
+  ],
+  "idle": true,
+  "digest": "54de453dc1058bfe62fd4872e2f3dbae0eed86da3e6ea52fd3d27f058fcb0b6e"
+}

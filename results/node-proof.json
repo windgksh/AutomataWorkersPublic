@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "project": "fastify/fastify-error",
+  "hosts": [
+    {
+      "host": 1,
+      "commit": "ceb6cdeff014315755f9e46037ccfb926e05ea0f",
+      "testsAt": "f639471757f4773d6c8db16846bd706fa387d054",
+      "node": "v22.24.0",
+      "image": "docker.io/library/node@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400",
+      "sourceDigest": "3c72878d6993c8807988de7419cda5298b6782c7d2a2ee72858225240f08e5d4",
+      "steps": [
+        {
+          "batch": 1,
+          "phase": "baseline",
+          "version": 0,
+          "passed": 16,
+          "expected": 17,
+          "vm": "7dc2b107965f",
+          "disk": "7fa566d8adaa",
+          "cache": "built"
+        },
+        {
+          "batch": 2,
+          "phase": "candidate",
+          "version": 1,
+          "passed": 15,
+          "expected": 17,
+          "vm": "3c39a2f4d4b6",
+          "disk": "e2a218dd5c89",
+          "cache": "joined"
+        },
+        {
+          "batch": 3,
+          "phase": "candidate",
+          "version": 2,
+          "passed": 17,
+          "expected": 17,
+          "vm": "0cfd40991bd0",
+          "disk": "8efb22cc4525",
+          "cache": "joined"
+        },
+        {
+          "batch": 4,
+          "phase": "replay",
+          "version": 2,
+          "passed": 17,
+          "expected": 17,
+          "vm": "677df3a06f2d",
+          "disk": "c7aa27dba6e5",
+          "cache": "hit"
+        }
+      ],
+      "remaining": {
+        "machines": 0,
+        "points": 0,
+        "disks": 0
+      }
+    },
+    {
+      "host": 2,
+      "commit": "ceb6cdeff014315755f9e46037ccfb926e05ea0f",
+      "testsAt": "f639471757f4773d6c8db16846bd706fa387d054",
+      "node": "v22.24.0",
+      "image": "docker.io/library/node@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400",
+      "sourceDigest": "3c72878d6993c8807988de7419cda5298b6782c7d2a2ee72858225240f08e5d4",
+      "steps": [
+        {
+          "batch": 1,
+          "phase": "baseline",
+          "version": 0,
+          "passed": 16,
+          "expected": 17,
+          "vm": "f5783226f15f",
+          "disk": "da4fae7c05c2",
+          "cache": "built"
+        },
+        {
+          "batch": 2,
+          "phase": "candidate",
+          "version": 1,
+          "passed": 15,
+          "expected": 17,
+          "vm": "b53008f03dc2",
+          "disk": "956a1a381df1",
+          "cache": "joined"
+        },
+        {
+          "batch": 3,
+          "phase": "candidate",
+          "version": 2,
+          "passed": 17,
+          "expected": 17,
+          "vm": "a6f24aa5c21b",
+          "disk": "008c39948f19",
+          "cache": "joined"
+        },
+        {
+          "batch": 4,
+          "phase": "replay",
+          "version": 2,
+          "passed": 17,
+          "expected": 17,
+          "vm": "1641cc48a4d5",
+          "disk": "bb3ff3b099b8",
+          "cache": "hit"
+        }
+      ],
+      "remaining": {
+        "machines": 0,
+        "points": 0,
+        "disks": 0
+      }
+    }
+  ]
+}

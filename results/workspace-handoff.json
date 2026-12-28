@@ -1,0 +1,435 @@
+{
+  "version": 1,
+  "measuredAt": "2026-12-28T14:05:16+00:00",
+  "topology": "two temporary control stacks and one isolated Virtax worker on host 2",
+  "thirdVoter": "operator laptop",
+  "transport": "private loopback via pinned SSH",
+  "slots": 2,
+  "memoryMiB": 256,
+  "defaultServiceIdleAfter": true,
+  "history": [
+    {
+      "fault": "test-controller-stopped",
+      "from": 1,
+      "to": 2,
+      "term": 2,
+      "controllerMs": 13326,
+      "workerMs": 17108,
+      "samples": 13,
+      "oldEndpointClosed": true
+    },
+    {
+      "fault": "test-links-separated",
+      "from": 2,
+      "to": 1,
+      "term": 3,
+      "controllerMs": 12891,
+      "workerMs": 14381,
+      "samples": 13,
+      "oldEndpointClosed": true
+    }
+  ],
+  "beforeStop": {
+    "active": 2,
+    "waiting": 11,
+    "finished": 2,
+    "jobs": 1
+  },
+  "rejoins": [
+    {
+      "primary": 2,
+      "term": 2,
+      "elapsedMs": 22779,
+      "observation": {
+        "electedTerm": 2,
+        "samples": 21,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 813,
+            "term": 2
+          }
+        ]
+      }
+    },
+    {
+      "primary": 1,
+      "term": 3,
+      "elapsedMs": 21305,
+      "observation": {
+        "electedTerm": 3,
+        "samples": 21,
+        "unavailableSamples": 0,
+        "termChanged": false,
+        "transitions": [
+          {
+            "ms": 750,
+            "term": 3
+          }
+        ]
+      }
+    }
+  ],
+  "reviews": [
+    {
+      "name": "fastify",
+      "id": "152b5586151cb8faf81d386882f3258c48cf6c7b9aa823f8a89d357cd4e5b702",
+      "scope": "2da7b4a44a23431338d4fb307f9395ffe92294975a5a3b4a1fcc9ab7f83ed7b1",
+      "receipt": "555c4d86bfdc249f55e1320cd2042ff43d468b53ad4a7823bc32d7956b4caebb",
+      "status": "succeeded",
+      "passed": [
+        24,
+        24,
+        25,
+        25
+      ],
+      "tasks": 20,
+      "attempts": 20,
+      "reclaimed": 20,
+      "machines": [
+        "b919480067a6ced6848f0e0040452b9228310d7a51719a49a77ec6c4345e368d",
+        "44ae8f4e7af59be9c874f26d9542bd6979721e53d9559819f35a9345bcb3af0e",
+        "8415515f2024331a59ad8f67033400ef3baf54cf21163e29c2712094db871daf",
+        "4b957f875adbf89e695dab8243ea8facac35e963e5d1f192232908f90ebe8b3e",
+        "446fe3dc68e8b4a8018d480a1e71d744ae62cc44481d98e8fa1d1870e3494c8b",
+        "b5059032a03746a6296d7aedaa69808460a5ceb8bf46e7bafed4e2b890c4b2c2",
+        "fc136a495bf4a373f2590759c5559821131c2a7c0a1a25183a413231419dba01",
+        "b515ff21b163f8975ad4e28be300432f832f9b48568ef542292f6f7e0aade01f",
+        "bac0367e18894c38cc266f72b118d37a7c6fefc4a8c30c04c22eb683853f4655",
+        "a358436cbfa00f1ff23bd0b952c48221bce21ae33f98f6eb3b7a5ccaf4275fb2",
+        "f2b73749c16e3319a7e9effd45d502eb23734ce6b04cceec3c05565a1ffcd579",
+        "bef0deaac7803846089bafaf9a479250a64f7347469a30af532de99e74261d63",
+        "5bb8588ea67541feb7e3606ce94630279b8b13ba42605f24a83ff97519c3d480",
+        "f15c758494685bac30c6e9e9176fcfeb187978ccd43c97df8dd2313a15cf31bf",
+        "f8a8bd8e6fdfa13dc1e486b1f5cf344aea531dc7a8f55dbff8a331cc58d4d578",
+        "544ac8b585122e8223f5b9ba1bb047490e54b03ebccde724a262cb586482246d",
+        "864353cbc8b5c1f4acda56731c9433c64a92ce0d1bfdaf6bb931006e4fdab034",
+        "58773cc05da5f0647dd817e0bfab6976518f1010a89de79e08e8cea834b9fc3e",
+        "abdc21ecf26a3d62936432631ce4c741b85837d066e9cebd25f0c9f3e138c15c",
+        "2f479ed0cba87413465d649b77caecf80065687015206842d036282a5efd1d25"
+      ],
+      "disks": [
+        "5dcf900c1e864768897bee9bd70da0047eeb9dcd0b922a192adf4fd549aee82c",
+        "5b2d9e0ba963f312ce73a21ad6a69c7c4549c15e578644403257909ff0d0e802",
+        "99ffed1b26f0e0bae51620cf20400e143282b7acfc79f19b9a25212a1c5fdf7e",
+        "a977496061e194dc1cbc77d3ce02fb83565412bddb384b6439d92f1e5703a497",
+        "af978bc3a78d0d323b383945e87aa68b2bd5b38c1ad65f0c87e9b2681954c0b1",
+        "ce5514b982f598e3627d5b24f92a0c763d07a8cc2be291775b0281d734c1fad4",
+        "3c783e66981120b249c9cd848a45723db7a7b36bb097e24ed66d8deaa812e4dd",
+        "bc0814e2fc7de59dda9f9f6c9b3d8a132f1fdbd559bedb11ec7b2c044b9264f7",
+        "7e962d7835decafeea4f62f52349c82aec3cfa5f386393b2acaf6f11702f968c",
+        "1aa51e5a21ee8fcef4989b0fc5c398e05a07021298e0535e9aeb254826f44d79",
+        "f056f4e3efe8ee6a2f2af61a1553c26ebcc974132c06d355d2f657cf7cb4d542",
+        "ac5dd039a1180bab4c7f8979a1b70ac10547246e58c32aa104bee4a275c0e268",
+        "525c8557295fabbd077346a5dfa1076e5be005ff90a9e0e78d65d8773a36a46b",
+        "60e34ae9bf5bdfeb6a4ecdc0b71e0ca4d7c1d06dd46f253944791434c9ef0691",
+        "e970e05335b3a0a049e0bdf030e87a5a466065daf401793887c96c02c1c1bea4",
+        "697fcd6e128ae70d544661f60ad9eb6e773a085731c99bf0f0c601a12eff711c",
+        "f239efa2e8cdc34db72b5aa80f5de8550d14babf8657018103593ede21755d2c",
+        "6bd36d998624bc66c89c92f6c51211ca0b80a72a91ce879dcf383933390ebe96",
+        "6720086ad4747b1b0e0ee8fc0863feafb0cb458e5b1ea22e6fb98ca1b8d0763b",
+        "9a6fea37985dac3413fa530c4fc82110358ded20f3658cfa1afa5fb7bb0b19f2"
+      ],
+      "patchHash": "9adb13334982f0ca1bfa708e3ed8c49e15efd005bc97da105213d313e250bc3b",
+      "noteHash": "1bcb4c9b618a82869b70ca6d60602de3ace2b0c06755ca5d6ecf9354490de10f",
+      "download": 200,
+      "usage": "27652de63e69119595446196f4e451791f4379b06e78184646337200846d1af9"
+    },
+    {
+      "name": "rejected",
+      "id": "74841283f5a5b28ea48138aeed0cd978ecce0a47fe333414164c6464352a4407",
+      "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+      "receipt": "bf8a5326c5fb430d895c35141fcc1b66f926e4280f9706e35403234fa3c0eef9",
+      "status": "failed",
+      "passed": [
+        4,
+        6
+      ],
+      "tasks": 2,
+      "attempts": 2,
+      "reclaimed": 2,
+      "machines": [
+        "0e286a83afe14f2d26081b5cd3250ea1e01e48c18c6e03007ba12d965b23d904",
+        "81aef89ae7929325471cef21dbf85a3ada35af7d36ad8918d9f9e97365a78b56"
+      ],
+      "disks": [
+        "74705bf4eb5f4636cac00030f3361cdaf3304b869f6ed4b2b2f6ff1f4c7f617a",
+        "892860e0500ebed0e24f03cdba94c9db05ed55d2f1cdcd25e2b8b3c4f63a4e01"
+      ],
+      "patchHash": null,
+      "noteHash": null,
+      "download": 409,
+      "usage": "0f67804565093afefd72829c1b16af2ffcadb58cab87ddb46866d83400a36626"
+    },
+    {
+      "name": "corrected",
+      "id": "2bab0afd97957294fd7676f18e0ffccd438fbd2795121258f8910a4ab8134985",
+      "scope": "887f9cd165c99717bcecf95b69658cef45547f6b9a7c067b683b2a759d6938fe",
+      "receipt": "caacbca12687d173ccda1bc5ab97602051712c404b0af266a98ba964a5a1fd4f",
+      "status": "succeeded",
+      "passed": [
+        4,
+        6,
+        7,
+        7
+      ],
+      "tasks": 4,
+      "attempts": 4,
+      "reclaimed": 4,
+      "machines": [
+        "93cfebd8c8d9dbaa5ec677a9c3558a0ac94b99a427cdd26c7090ef1280795948",
+        "c97a61419e5432d8e100a35bc4d5763868dd9dd32cffd91b1036010a823c473b",
+        "0e2dacf0ee89564611e247d6664bd1556407d87c958607daf79b514115f849cf",
+        "67d1754b8c169c354cd04a85f9b5e2dd18b0c0fbfc53f3f69c08059642e83271"
+      ],
+      "disks": [
+        "2ad4c882b22d9396f2baf8ff0b058cfb4ae9c0243b2209bbf188fd43c1831a0b",
+        "a906c200d7a3e89320ec7bbe1ec4f8907d15cd94ed59431a6f1620903b3ce16b",
+        "dfb43cf7e123545b2e22df73303b47b89dd3618bf4660a2dcc97eca99744e908",
+        "9d59cb6853d3263b7a09df3a8ee38e154f2f5b4b120832d94983c82bfa43de87"
+      ],
+      "patchHash": "9896b111474d5180c11c6a0a9a7b9c51fcf900a3e4ce38de17762b4d633f2aab",
+      "noteHash": "b221d6515607ca0c614219e20fb143b09cf81d33c14bb04a5622b31fa7f29f0c",
+      "download": 200,
+      "usage": "29b87099581c3fd28901305eb7f02398736787db61b071bc49d94d3313b5f931"
+    }
+  ],
+  "duplicateReturnedOriginal": true,
+  "changedRequest": 409,
+  "restoredReviews": 3,
+  "receiptsUnchanged": true,
+  "observedDualPrimaries": 0,
+  "samples": 68,
+  "final": {
+    "jobs": 3,
+    "inputs": "52",
+    "waiting": 0,
+    "active": 0,
+    "finished": 26,
+    "reclaimed": 26,
+    "retained": 0,
+    "draining": 0,
+    "unresolved": 0
+  },
+  "workspace": {
+    "transport": "mTLS",
+    "sameGatewayAndClients": true,
+    "committedRepliesDropped": [
+      [
+        1,
+        202
+      ],
+      [
+        2,
+        200
+      ]
+    ],
+    "memberErrors": [
+      503,
+      503
+    ],
+    "decisions": [
+      {
+        "review": "ed782cbc4ce5498c79c403d0975006b3b18d542de9e5d4fa1d7f0d9cbd9511c0",
+        "decision": "unsure",
+        "recovered": true,
+        "eventCount": 1,
+        "replacement": 409
+      },
+      {
+        "review": "11eca571dc15c55d41e03cb5d4b55386a34bf78673d26199524b41e2868d00b7",
+        "decision": "correct_block",
+        "recovered": true,
+        "eventCount": 1,
+        "replacement": 409
+      },
+      {
+        "review": "36f8c1f5b5fbcac764e6c6e991b784dacfe08de59c2370edaa8350b03cb7cfca",
+        "decision": "unsure",
+        "recovered": true,
+        "eventCount": 1,
+        "replacement": 409
+      }
+    ],
+    "foreignReceipt": 404,
+    "foreignPatch": 404,
+    "foreignUsage": 404,
+    "fieldReviews": 0
+  },
+  "controllerEvents": {
+    "1": [
+      {
+        "ms": 0,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 9447,
+        "event": "elected",
+        "term": 1
+      },
+      {
+        "ms": 9964,
+        "event": "primary",
+        "term": 1
+      },
+      {
+        "ms": 10648,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 31655,
+        "event": "synchronous",
+        "term": 1
+      },
+      {
+        "ms": 121566,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 122748,
+        "event": "copy",
+        "term": null
+      },
+      {
+        "ms": 137744,
+        "event": "replica",
+        "term": 2
+      },
+      {
+        "ms": 215037,
+        "event": "elected",
+        "term": 3
+      },
+      {
+        "ms": 215690,
+        "event": "primary",
+        "term": 3
+      },
+      {
+        "ms": 216321,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 240729,
+        "event": "synchronous",
+        "term": 3
+      }
+    ],
+    "2": [
+      {
+        "ms": 0,
+        "event": "boot",
+        "term": null
+      },
+      {
+        "ms": 12556,
+        "event": "copy",
+        "term": null
+      },
+      {
+        "ms": 27393,
+        "event": "replica",
+        "term": 1
+      },
+      {
+        "ms": 84457,
+        "event": "elected",
+        "term": 2
+      },
+      {
+        "ms": 85086,
+        "event": "primary",
+        "term": 2
+      },
+      {
+        "ms": 85507,
+        "event": "app-ready",
+        "term": null
+      },
+      {
+        "ms": 144541,
+        "event": "synchronous",
+        "term": 2
+      },
+      {
+        "ms": 207507,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 207825,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 208294,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 208510,
+        "event": "seal-retry",
+        "term": 2
+      },
+      {
+        "ms": 208564,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 208818,
+        "event": "seal-retry",
+        "term": 2
+      },
+      {
+        "ms": 208929,
+        "event": "renew-missed",
+        "term": 2
+      },
+      {
+        "ms": 209137,
+        "event": "fenced",
+        "term": 2
+      },
+      {
+        "ms": 209153,
+        "event": "app-exit",
+        "term": null
+      },
+      {
+        "ms": 209243,
+        "event": "seal-refused",
+        "term": 2
+      },
+      {
+        "ms": 222566,
+        "event": "copy",
+        "term": 2
+      },
+      {
+        "ms": 237459,
+        "event": "replica",
+        "term": 3
+      }
+    ]
+  },
+  "dropSealReplies": false,
+  "dropRenewReplies": false,
+  "machinePointDiskCounts": {
+    "before": [
+      0,
+      0,
+      0
+    ],
+    "after": [
+      0,
+      0,
+      0
+    ]
+  }
+}
