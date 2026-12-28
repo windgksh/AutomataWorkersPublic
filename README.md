@@ -2,7 +2,8 @@
 
 **An execution platform for AI agents on Virtax.** We start each test batch in a fresh VM, recover a lost batch on another host and let a teammate inspect the result. Our first use case is a coding agent whose patch passed every upstream test and still dropped an argument.
 
-[![Watch the Automata Workers demonstration with English narration](media/cover.png)](media/demo.mp4)
+https://github.com/user-attachments/assets/41b4da48-20bb-4224-9ce3-917d03c1063e
+
 
 [Watch the 2 min 56 s demo](media/demo.mp4) · [Player and transcript](index.html) · [English captions](media/demo.vtt)
 
