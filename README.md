@@ -4,8 +4,9 @@
 
 https://github.com/user-attachments/assets/41b4da48-20bb-4224-9ce3-917d03c1063e
 
+**2 min 56 s** · Unmute for English narration · [Download MP4](https://raw.githubusercontent.com/windgksh/AutomataWorkersPublic/main/media/demo.mp4) · [English captions](media/demo.vtt)
 
-[Watch the 2 min 56 s demo](media/demo.mp4) · [Player and transcript](index.html) · [English captions](media/demo.vtt)
+For chapters and a transcript, [download the ZIP](https://github.com/windgksh/AutomataWorkersPublic/archive/refs/heads/main.zip) and open `index.html` locally.
 
 [Try a patch review offline](docs/patch-review.html) · [64-project run](docs/node-matrix.html) · [Evidence and reproduction](EVIDENCE.md)
 
